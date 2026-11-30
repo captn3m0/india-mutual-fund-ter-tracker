@@ -1567,7 +1567,7 @@
 "NIMF/O/O/DIN/26/02/0167","Nippon India CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",0.19,0.01,0.0,0.03,0.23,0.09,0.01,0.0,0.02,0.12
 "NIMF/O/O/FOD/20/01/0104","Nippon India Diversified Equity Flexicap Passive FoF",0.48,0.0,0.0,0.09,0.57,0.17,0.0,0.0,0.03,0.2
 "NIMF/O/D/DBF/04/04/0018","Nippon India Dynamic Term Fund",0.62,0.0,0.0,0.11,0.73,0.3,0.0,0.0,0.05,0.35
-"NIMF/O/E/ELS/05/07/0027","Nippon India ELSS Tax Saver Fund",1.45,0.03,0.0,0.3,1.78,0.86,0.03,0.0,0.21,1.1
+"NIMF/O/E/ELS/05/07/0027","Nippon India ELSS Tax Saver Fund",1.44,0.03,0.0,0.3,1.77,0.85,0.03,0.0,0.21,1.09
 "NIMF/O/H/ESF/14/12/0055","Nippon India Equity Savings Fund (Existing Number of Segregated Portfolios - 2)",1.28,0.08,0.02,0.62,2.0,0.43,0.08,0.02,0.47,1.0
 "NIMF/O/O/EET/14/08/0054","Nippon India ETF BSE SENSEX",0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,0.01,0.04
 "NIMF/O/O/EET/19/07/0101","Nippon India ETF BSE SENSEX Next 50",0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0,0.09,0.29
@@ -1592,20 +1592,20 @@
 "NIMF/C/D/FTP/21/06/0117","Nippon India Fixed Maturity Plan - Xliii - Series 5",0.3,0.0,0.0,0.05,0.35,0.13,0.0,0.0,0.02,0.15
 "NIMF/C/D/FTP/22/05/0124","Nippon India Fixed Maturity Plan - Xliv - Series 1",0.32,0.0,0.0,0.05,0.37,0.15,0.0,0.0,0.02,0.17
 "NIMF/C/D/FTP/23/01/0139","Nippon India Fixed Maturity Plan - Xlv - Series 5",0.32,0.0,0.0,0.06,0.38,0.09,0.0,0.0,0.01,0.1
-"NIMF/O/E/FCF/21/06/0115","Nippon India Flexi Cap Fund",1.5,0.03,0.0,0.29,1.82,0.48,0.03,0.0,0.14,0.65
+"NIMF/O/E/FCF/21/06/0115","Nippon India Flexi Cap Fund",1.5,0.03,0.0,0.29,1.82,0.47,0.03,0.0,0.14,0.64
 "NIMF/O/D/FLF/04/08/0021","Nippon India Floating Interest Rates Fund",0.55,0.0,0.0,0.1,0.65,0.3,0.0,0.0,0.05,0.35
-"NIMF/O/E/FOC/18/04/0064","Nippon India Focused Fund",1.52,0.09,0.01,0.45,2.07,0.95,0.09,0.01,0.36,1.41
+"NIMF/O/E/FOC/18/04/0064","Nippon India Focused Fund",1.51,0.09,0.01,0.45,2.06,0.95,0.09,0.01,0.35,1.4
 "NIMF/O/D/GIL/03/05/0012","Nippon India Gilt Fund",1.0,0.0,0.01,0.18,1.19,0.42,0.0,0.01,0.08,0.51
 "NIMF/O/O/FOD/11/01/0045","Nippon India Gold Savings Fund",0.21,0.0,0.0,0.04,0.25,0.1,0.0,0.0,0.02,0.12
-"NIMF/O/E/MIF/95/08/0001","Nippon India Growth Mid Cap Fund",1.23,0.03,0.0,0.27,1.53,0.58,0.03,0.0,0.17,0.78
+"NIMF/O/E/MIF/95/08/0001","Nippon India Growth Mid Cap Fund",1.22,0.03,0.0,0.27,1.52,0.58,0.03,0.0,0.17,0.78
 "NIMF/O/H/FOD/25/05/0159","Nippon India Income Plus Arbitrage Active Fund of Fund",0.24,0.0,0.0,0.04,0.28,0.06,0.0,0.0,0.01,0.07
 "NIMF/O/H/FOD/26/07/0168","Nippon India Income Plus Arbitrage Omni Fund of Fund",0.5,0.0,0.0,0.12,0.62,0.05,0.0,0.0,0.04,0.09
 "NIMF/O/O/EIN/10/03/0041","Nippon India Index Fund - BSE SENSEX Plan",0.42,0.0,0.0,0.09,0.51,0.17,0.0,0.0,0.04,0.21
 "NIMF/O/O/EIN/10/03/0040","Nippon India Index Fund - Nifty 50 Plan",0.35,0.01,0.0,0.13,0.49,0.06,0.01,0.0,0.08,0.15
-"NIMF/O/E/THE/23/02/0140","Nippon India Innovation Fund",1.67,0.06,0.0,0.36,2.09,0.62,0.06,0.0,0.23,0.91
+"NIMF/O/E/THE/23/02/0140","Nippon India Innovation Fund",1.67,0.06,0.0,0.36,2.09,0.61,0.06,0.0,0.23,0.9
 "NIMF/I/D/XXX/07/02/0035","Nippon India Interval Fund-Quarterly Interval Fund Serie-Ii",0.13,0.0,0.0,0.03,0.16,0.1,0.0,0.0,0.02,0.12
 "NIMF/O/E/THE/14/06/0051","Nippon India Japan Equity Fund",2.08,0.08,0.0,0.33,2.49,1.2,0.08,0.0,0.21,1.49
-"NIMF/O/E/LCF/06/01/0028","Nippon India Large Cap Fund",1.2,0.05,0.0,0.32,1.57,0.55,0.05,0.0,0.21,0.81
+"NIMF/O/E/LCF/06/01/0028","Nippon India Large Cap Fund",1.19,0.05,0.0,0.32,1.56,0.55,0.05,0.0,0.21,0.81
 "NIMF/O/D/LIF/00/12/0005","Nippon India Liquid Fund",0.32,0.0,0.0,0.06,0.38,0.17,0.0,0.0,0.03,0.2
 "NIMF/O/D/MDF/14/03/0050","Nippon India Medium Term Fund (Existing Number of Segregated Portfolios - 1)",0.92,0.0,0.0,0.16,1.08,0.43,0.0,0.0,0.07,0.5
 "NIMF/O/D/MLD/97/12/0003","Nippon India Medium to Long Term Fund",1.21,0.0,0.0,0.21,1.42,0.57,0.0,0.0,0.1,0.67
@@ -1644,15 +1644,15 @@
 "NIMF/O/E/SEC/04/03/0015","Nippon India Power & Infra Fund",1.53,0.05,0.0,0.36,1.94,0.8,0.05,0.0,0.25,1.1
 "NIMF/O/E/THE/04/07/0020","Nippon India Quant Fund",0.82,0.09,0.01,0.36,1.28,0.45,0.09,0.01,0.29,0.84
 "NIMF/O/S/RET/14/07/0053","Nippon India Retirement Fund- Income Generation Scheme",1.79,0.0,0.0,0.32,2.11,0.83,0.0,0.0,0.15,0.98
-"NIMF/O/S/RET/14/07/0052","Nippon India Retirement Fund- Wealth Creation Scheme",1.67,0.08,0.0,0.46,2.21,0.85,0.08,0.0,0.32,1.25
+"NIMF/O/S/RET/14/07/0052","Nippon India Retirement Fund- Wealth Creation Scheme",1.66,0.08,0.0,0.46,2.2,0.85,0.08,0.0,0.32,1.25
 "NIMF/O/D/SDF/02/10/0008","Nippon India Short Term Fund",0.79,0.01,0.0,0.14,0.94,0.33,0.01,0.0,0.06,0.4
 "NIMF/O/O/OET/21/12/0121","Nippon India Silver ETF",0.0,0.0,0.0,0.0,0.0,0.49,0.0,0.0,0.09,0.58
 "NIMF/O/O/FOD/21/12/0120","Nippon India Silver ETF FoF",0.41,0.0,0.0,0.08,0.49,0.18,0.0,0.0,0.04,0.22
 "NIMF/O/E/SCF/10/07/0044","Nippon India Small Cap Fund",1.13,0.02,0.0,0.24,1.39,0.52,0.02,0.0,0.14,0.68
-"NIMF/O/E/THE/21/10/0118","Nippon India Taiwan Equity Fund",2.03,0.05,0.0,0.39,2.47,0.96,0.05,0.0,0.24,1.25
+"NIMF/O/E/THE/21/10/0118","Nippon India Taiwan Equity Fund",2.01,0.05,0.0,0.39,2.45,0.93,0.05,0.0,0.23,1.21
 "NIMF/O/D/USD/00/12/0006","Nippon India Ultra Short Term Fund",0.87,0.0,0.0,0.15,1.02,0.28,0.0,0.0,0.05,0.33
 "NIMF/O/D/LOW/06/10/0029","Nippon India Ultra Short to Short Term Fund",0.82,0.0,0.0,0.14,0.96,0.32,0.0,0.0,0.06,0.38
-"NIMF/O/E/THE/15/01/0056","Nippon India US Equity Opportunities Fund",2.03,0.02,0.0,0.36,2.41,1.11,0.02,0.0,0.2,1.33
+"NIMF/O/E/THE/15/01/0056","Nippon India US Equity Opportunities Fund",2.02,0.02,0.0,0.36,2.4,1.11,0.02,0.0,0.2,1.33
 "NIMF/O/E/VAF/04/11/0023","Nippon India Value Fund",1.51,0.06,0.0,0.39,1.96,0.89,0.06,0.0,0.29,1.24
 "NIMF/O/E/LMF/95/08/0002","Nippon India Vision Large & Mid Cap Fund",1.53,0.13,0.01,0.54,2.21,0.88,0.13,0.01,0.45,1.47
 "NJMF/O/H/ARB/22/02/0003","NJ Arbitrage Fund",0.75,0.11,0.04,0.76,1.66,0.25,0.11,0.04,0.67,1.07
