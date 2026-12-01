@@ -537,7 +537,7 @@
 "DSPM/O/D/LOW/14/11/0029","DSP Ultra Short to Short Term Fund",0.52,0.01,0.01,0.09,0.63,0.25,0.01,0.01,0.04,0.31
 "DSPM/O/O/FOO/24/01/0072","DSP US Specific Debt Passive FoF",0.21,0.02,0.0,0.02,0.25,0.16,0.02,0.0,0.01,0.19
 "DSPM/O/O/FOO/12/05/0024","DSP US Specific Equity Omni FoF",2.1,0.0,0.0,0.24,2.34,1.4,0.0,0.0,0.11,1.51
-"DSPM/O/E/VAF/19/11/0042","DSP Value Fund",1.7,0.07,0.01,0.56,2.34,0.94,0.07,0.01,0.42,1.44
+"DSPM/O/E/VAF/19/11/0042","DSP Value Fund",1.69,0.07,0.01,0.56,2.33,0.93,0.07,0.01,0.42,1.43
 "DSPM/O/O/FOO/07/07/0018","DSP World Gold Mining Overseas Equity Omni FoF",2.1,0.0,0.0,0.21,2.31,1.63,0.0,0.0,0.13,1.76
 "DSPM/O/O/FOO/09/06/0021","DSP World Mining Overseas Equity Omni FoF",2.09,0.0,0.0,0.19,2.28,1.61,0.0,0.0,0.1,1.71
 "EDEL/O/H/AHF/09/04/0007","Edelweiss Aggressive Hybrid Fund",1.61,0.06,0.01,0.42,2.1,0.42,0.06,0.01,0.23,0.72
@@ -1794,11 +1794,11 @@
 "SBIM/O/E/DYF/23/01/0168","SBI Dividend Yield Fund",1.52,0.06,0.01,0.45,2.04,0.73,0.06,0.01,0.31,1.11
 "SBIM/O/O/FOD/25/04/0195","SBI Dynamic Asset Allocation Active FoF",1.16,0.0,0.0,0.18,1.34,0.25,0.0,0.0,0.05,0.3
 "SBIM/O/D/DBF/04/01/0022","SBI Dynamic Term Fund",1.15,0.01,0.01,0.19,1.36,0.53,0.01,0.01,0.09,0.64
-"SBIM/O/E/ELS/99/09/0014","SBI ELSS Tax Saver Fund",1.34,0.06,0.01,0.42,1.83,0.82,0.06,0.01,0.34,1.23
+"SBIM/O/E/ELS/99/09/0014","SBI ELSS Tax Saver Fund",1.33,0.06,0.01,0.42,1.82,0.81,0.06,0.01,0.34,1.22
 "SBIM/O/E/THE/24/01/0177","SBI Energy Opportunities Fund",1.53,0.03,0.0,0.33,1.89,0.71,0.03,0.0,0.2,0.94
 "SBIM/O/E/THE/18/09/0058","SBI Equity Minimum Variance Fund",0.64,0.01,0.0,0.2,0.85,0.36,0.01,0.0,0.15,0.52
 "SBIM/O/H/ESF/15/01/0045","SBI Equity Savings Fund",1.26,0.08,0.02,0.64,2.0,0.78,0.08,0.02,0.55,1.43
-"SBIM/O/E/THE/97/01/0001","SBI ESG Exclusionary Strategy Fund",1.59,0.03,0.0,0.38,2.0,1.1,0.03,0.0,0.29,1.42
+"SBIM/O/E/THE/97/01/0001","SBI ESG Exclusionary Strategy Fund",1.58,0.03,0.0,0.38,1.99,1.09,0.03,0.0,0.29,1.41
 "SBIM/C/D/FTP/19/03/0075","SBI Fixed Maturity Plan (Fmp) - Series 1 (3668 Days)",0.16,0.0,0.0,0.03,0.19,0.11,0.0,0.0,0.02,0.13
 "SBIM/C/D/FTP/19/12/0110","SBI Fixed Maturity Plan (Fmp) - Series 34 (3682 Days)",0.27,0.0,0.0,0.04,0.31,0.11,0.0,0.0,0.02,0.13
 "SBIM/C/D/FTP/21/08/0134","SBI Fixed Maturity Plan (Fmp) - Series 51 (1846 Days)",0.17,0.0,0.0,0.03,0.2,0.08,0.0,0.0,0.01,0.09
@@ -1813,16 +1813,16 @@
 "SBIM/C/D/FTP/21/12/0145","SBI Fixed Maturity Plan (Fmp) - Series 61 (1927 Days)",0.25,0.0,0.0,0.04,0.29,0.18,0.0,0.0,0.03,0.21
 "SBIM/O/E/FCF/05/07/0026","SBI Flexicap Fund",1.39,0.09,0.01,0.54,2.03,0.71,0.09,0.01,0.42,1.23
 "SBIM/O/D/FLF/20/07/0119","SBI Floating Interest Rates Fund",0.33,0.01,0.01,0.06,0.41,0.22,0.01,0.01,0.04,0.28
-"SBIM/O/E/FOC/99/04/0010","SBI Focused Fund",1.22,0.03,0.0,0.3,1.55,0.6,0.03,0.0,0.19,0.82
+"SBIM/O/E/FOC/99/04/0010","SBI Focused Fund",1.21,0.03,0.0,0.3,1.54,0.59,0.03,0.0,0.19,0.81
 "SBIM/O/D/GIL/00/11/0015","SBI Gilt Fund",0.81,0.01,0.02,0.15,0.99,0.4,0.01,0.02,0.07,0.5
 "SBIM/O/O/GET/09/01/0032","SBI Gold ETF",0.55,0.0,0.0,0.1,0.65,0.0,0.0,0.0,0.0,0.0
 "SBIM/O/O/FOD/11/08/0036","SBI Gold Fund",0.35,0.0,0.0,0.07,0.42,0.2,0.0,0.0,0.04,0.24
 "SBIM/O/E/SEC/99/04/0008","SBI Healthcare Opportunities Fund",1.55,0.04,0.0,0.38,1.97,0.69,0.04,0.0,0.22,0.95
 "SBIM/O/O/FOD/25/03/0190","SBI Income Plus Arbitrage Active FoF",0.17,0.0,0.0,0.04,0.21,0.09,0.0,0.0,0.03,0.12
-"SBIM/O/E/SEC/07/04/0029","SBI Infrastructure Fund",1.61,0.04,0.0,0.43,2.08,0.83,0.04,0.0,0.29,1.16
+"SBIM/O/E/SEC/07/04/0029","SBI Infrastructure Fund",1.6,0.04,0.0,0.43,2.07,0.83,0.04,0.0,0.29,1.16
 "SBIM/O/E/THE/24/05/0182","SBI Innovative Opportunities Fund",1.59,0.04,0.0,0.37,2.0,0.76,0.04,0.0,0.23,1.03
-"SBIM/O/E/LMF/98/04/0003","SBI Large & Midcap Fund",1.28,0.03,0.0,0.33,1.64,0.62,0.03,0.0,0.21,0.86
-"SBIM/O/E/LCF/05/12/0027","SBI Large Cap Fund",1.21,0.01,0.0,0.26,1.48,0.65,0.01,0.0,0.16,0.82
+"SBIM/O/E/LMF/98/04/0003","SBI Large & Midcap Fund",1.28,0.03,0.0,0.32,1.63,0.62,0.03,0.0,0.21,0.86
+"SBIM/O/E/LCF/05/12/0027","SBI Large Cap Fund",1.2,0.01,0.0,0.26,1.47,0.64,0.01,0.0,0.16,0.81
 "SBIM/O/D/LIF/03/11/0021","SBI Liquid Fund",0.25,0.0,0.0,0.04,0.29,0.17,0.0,0.0,0.03,0.2
 "SBIM/C/E/ELS/16/12/0049","SBI Long Term Advantage Fund - Series Iv",1.0,0.06,0.01,0.36,1.43,0.83,0.06,0.01,0.33,1.23
 "SBIM/C/E/ELS/17/12/0050","SBI Long Term Advantage Fund - Series V",1.0,0.05,0.0,0.3,1.35,0.91,0.05,0.0,0.29,1.25
@@ -1831,7 +1831,7 @@
 "SBIM/O/D/MDF/03/11/0020","SBI Medium Term Fund",1.03,0.0,0.0,0.18,1.21,0.61,0.0,0.0,0.11,0.72
 "SBIM/O/D/MLD/98/09/0004","SBI Medium to Long Term Fund",1.26,0.0,0.0,0.22,1.48,0.66,0.0,0.0,0.12,0.78
 "SBIM/O/E/MIF/05/01/0023","SBI Midcap Fund",1.39,0.04,0.0,0.37,1.8,0.73,0.04,0.0,0.25,1.02
-"SBIM/O/E/THE/99/08/0013","SBI MNC Fund",1.56,0.05,0.0,0.41,2.02,0.93,0.05,0.0,0.29,1.27
+"SBIM/O/E/THE/99/08/0013","SBI MNC Fund",1.55,0.05,0.0,0.41,2.01,0.92,0.05,0.0,0.29,1.26
 "SBIM/O/D/MMF/98/11/0005","SBI Money Market Fund",0.56,0.0,0.0,0.09,0.65,0.22,0.0,0.0,0.04,0.26
 "SBIM/O/H/MAA/05/06/0025","SBI Multi Asset Allocation Fund",1.09,0.02,0.0,0.26,1.37,0.49,0.02,0.0,0.16,0.67
 "SBIM/O/E/MCF/21/11/0144","SBI Multicap Fund",1.38,0.05,0.0,0.39,1.82,0.72,0.05,0.0,0.28,1.05
@@ -1867,17 +1867,17 @@
 "SBIM/O/O/EIN/24/01/0175","SBI Nifty50 Equal Weight Index Fund",0.79,0.0,0.0,0.19,0.98,0.38,0.0,0.0,0.12,0.5
 "SBIM/O/D/ONF/99/05/0011","SBI Overnight Fund",0.12,0.0,0.01,0.02,0.15,0.07,0.0,0.01,0.01,0.09
 "SBIM/O/E/SEC/10/02/0035","SBI PSU Fund",1.55,0.03,0.0,0.37,1.95,0.72,0.03,0.0,0.22,0.97
-"SBIM/O/E/THE/25/09/0196","SBI Quality Fund",1.68,0.11,0.01,0.64,2.44,0.72,0.11,0.01,0.49,1.33
+"SBIM/O/E/THE/25/09/0196","SBI Quality Fund",1.67,0.11,0.01,0.64,2.43,0.71,0.11,0.01,0.49,1.32
 "SBIM/O/E/THE/24/06/0185","SBI Quant Fund",1.69,0.04,0.02,0.87,2.62,0.8,0.04,0.02,0.72,1.58
 "SBIM/O/S/RET/20/01/0112","SBI Retirement Benefit Fund - Aggressive Hybrid Plan",1.72,0.03,0.0,0.39,2.14,0.9,0.03,0.0,0.24,1.17
-"SBIM/O/S/RET/20/01/0111","SBI Retirement Benefit Fund - Aggressive Plan",1.66,0.03,0.0,0.38,2.07,0.82,0.03,0.0,0.24,1.09
+"SBIM/O/S/RET/20/01/0111","SBI Retirement Benefit Fund - Aggressive Plan",1.65,0.03,0.0,0.38,2.06,0.81,0.03,0.0,0.24,1.08
 "SBIM/O/S/RET/20/01/0113","SBI Retirement Benefit Fund - Conservative Hybrid Plan",1.45,0.01,0.0,0.3,1.76,1.02,0.01,0.0,0.22,1.25
 "SBIM/O/S/RET/20/01/0114","SBI Retirement Benefit Fund - Conservative Plan",1.18,0.01,0.01,0.23,1.43,0.79,0.01,0.01,0.16,0.97
 "SBIM/O/D/SDF/07/08/0031","SBI Short Term Fund",0.72,0.01,0.0,0.13,0.86,0.35,0.01,0.0,0.06,0.42
 "SBIM/O/O/OET/24/05/0179","SBI Silver ETF",0.35,0.0,0.0,0.06,0.41,0.0,0.0,0.0,0.0,0.0
 "SBIM/O/O/FOD/24/05/0180","SBI Silver ETF Fund of Fund",0.55,0.0,0.0,0.1,0.65,0.27,0.0,0.0,0.05,0.32
 "SBIM/O/E/SCF/09/08/0033","SBI Small Cap Fund",1.28,0.02,0.0,0.28,1.58,0.62,0.02,0.0,0.17,0.81
-"SBIM/O/E/SEC/99/04/0007","SBI Technology Opportunities Fund",1.62,0.02,0.0,0.34,1.98,0.81,0.02,0.0,0.2,1.03
+"SBIM/O/E/SEC/99/04/0007","SBI Technology Opportunities Fund",1.61,0.02,0.0,0.34,1.97,0.8,0.02,0.0,0.2,1.02
 "SBIM/O/D/USD/99/05/0012","SBI Ultra Short Term Fund",0.5,0.0,0.0,0.09,0.59,0.3,0.0,0.0,0.05,0.35
 "SBIM/O/D/LOW/07/08/0030","SBI Ultra Short to Short Term Fund",0.77,0.01,0.0,0.13,0.91,0.37,0.01,0.0,0.06,0.44
 "SBIM/O/O/FOO/20/04/0115","SBI US Specific Equity Active FoF",1.4,0.0,0.0,0.25,1.65,0.86,0.0,0.0,0.15,1.01
