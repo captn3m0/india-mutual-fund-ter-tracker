@@ -434,10 +434,10 @@
 "CANA/O/D/USD/03/03/0007","Canara Robeco Ultra Short Term Fund",0.8,0.0,0.0,0.12,0.92,0.27,0.0,0.0,0.04,0.31
 "CANA/O/D/LOW/04/12/0009","Canara Robeco Ultra Short to Short Term Fund",0.43,0.0,0.0,0.07,0.5,0.18,0.0,0.0,0.03,0.21
 "CANA/O/E/VAF/21/02/0021","Canara Robeco Value Fund",1.85,0.03,0.0,0.38,2.26,0.63,0.03,0.0,0.18,0.84
-"CMND/O/H/ARB/26/01/0004","Capitalmind Arbitrage Fund",0.86,0.12,0.07,0.98,2.03,0.18,0.12,0.07,0.88,1.25
-"CMND/O/E /FCF/25/06/0001","Capitalmind Flexi Cap Fund",2.1,0.12,0.02,0.97,3.21,0.85,0.12,0.02,0.77,1.76
-"CMND/O/D/LIF/25/11/0002","Capitalmind Liquid Fund",0.25,0.0,0.0,0.04,0.29,0.08,0.0,0.0,0.01,0.09
-"CMND/O/H/MAA/26/01/0003","Capitalmind Multi Asset Allocation Fund",1.8,0.09,0.02,0.73,2.64,0.5,0.09,0.02,0.54,1.15
+"CMND/O/H/ARB/26/01/0004","Capitalmind Arbitrage Fund",0.86,0.14,0.08,1.16,2.24,0.18,0.14,0.08,1.05,1.45
+"CMND/O/E /FCF/25/06/0001","Capitalmind Flexi Cap Fund",2.1,0.11,0.02,0.93,3.16,0.85,0.11,0.02,0.74,1.72
+"CMND/O/D/LIF/25/11/0002","Capitalmind Liquid Fund",0.25,0.0,0.01,0.04,0.3,0.08,0.0,0.01,0.01,0.1
+"CMND/O/H/MAA/26/01/0003","Capitalmind Multi Asset Allocation Fund",1.8,0.09,0.02,0.71,2.62,0.5,0.09,0.02,0.51,1.12
 "CARN/O/D/LIF/26/09/0001","Carnelian Liquid Fund",0.18,0.0,0.04,0.03,0.25,0.12,0.0,0.04,0.02,0.18
 "Carnelian Liquid Fund","Carnelian Liquid Fund",0.18,0.0,0.04,0.03,0.25,0.12,0.0,0.04,0.02,0.18
 "CARN/O/E/SCF/26/09/0002","Carnelian Small Cap Fund",1.99,0.38,0.06,2.25,4.68,0.78,0.38,0.06,2.03,3.25
@@ -1326,94 +1326,94 @@
 "MAHM/O/E/VAF/24/12/0024","Mahindra Manulife Value Fund",1.9,0.12,0.01,0.51,2.54,0.56,0.12,0.01,0.34,1.03
 "MAHM/O/E/SEC/25/05/0025","Mahindramanulife Banking & Financial Services Fund",2.1,0.12,0.01,0.54,2.77,0.67,0.12,0.01,0.35,1.15
 "MIRA/O/H/AHF/15/05/0006","Mirae Asset Aggressive Hybrid Fund",1.5,0.04,0.0,0.37,1.91,0.4,0.04,0.0,0.18,0.62
-"MIRA/O/H/ARB/20/04/0019","Mirae Asset Arbitrage Fund",0.78,0.2,0.09,2.12,3.19,0.13,0.2,0.09,2.01,2.43
-"MIRA/O/H/BAF/22/05/0038","Mirae Asset Balanced Advantage Fund",1.73,0.05,0.01,0.47,2.26,0.62,0.05,0.01,0.27,0.95
-"MIRA/O/E/SEC/20/09/0024","Mirae Asset Banking and Financial Services Fund",1.71,0.03,0.0,0.38,2.12,0.55,0.03,0.0,0.17,0.75
+"MIRA/O/H/ARB/20/04/0019","Mirae Asset Arbitrage Fund",0.78,0.19,0.09,2.08,3.14,0.13,0.19,0.09,1.96,2.37
+"MIRA/O/H/BAF/22/05/0038","Mirae Asset Balanced Advantage Fund",1.73,0.05,0.01,0.46,2.25,0.62,0.05,0.01,0.26,0.94
+"MIRA/O/E/SEC/20/09/0024","Mirae Asset Banking and Financial Services Fund",1.71,0.03,0.0,0.39,2.13,0.55,0.03,0.0,0.18,0.76
 "MIRA/O/D/BPF/20/03/0018","Mirae Asset Banking and PSU Debt Fund",0.69,0.01,0.0,0.12,0.82,0.31,0.01,0.0,0.05,0.37
-"MIRA/O/O/EET/24/12/0078","Mirae Asset BSE 200 Equal Weight ETF",0.27,0.01,0.0,0.21,0.49,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/24/12/0078","Mirae Asset BSE 200 Equal Weight ETF",0.27,0.01,0.0,0.19,0.47,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/24/12/0079","Mirae Asset BSE 200 Equal Weight ETF Fund of Fund",0.53,0.0,0.0,0.1,0.63,0.08,0.0,0.0,0.02,0.1
-"MIRA/O/O/OET/25/07/0092","Mirae Asset BSE 500 Dividend Leaders 50 ETF",0.23,0.01,0.01,0.27,0.52,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/25/09/0097","Mirae Asset BSE India Defence ETF",0.28,0.01,0.01,0.29,0.59,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/FOD/25/10/0095","Mirae Asset BSE India Defence ETF FoF",0.56,0.02,0.01,0.12,0.71,0.11,0.02,0.01,0.03,0.17
-"MIRA/O/O/OIN/26/08/0106","Mirae Asset BSE Information Technology Index Fund",0.9,0.06,0.03,1.4,2.39,0.18,0.06,0.03,1.27,1.54
-"MIRA/O/O/EET/26/07/0105","Mirae Asset BSE Largemid (60:40) Stable Dividend 50 ETF",0.09,0.03,0.02,0.67,0.81,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/26/06/0102","Mirae Asset BSE Midcap 150 Momentum 30 ETF",0.3,0.04,0.03,0.99,1.36,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/FOD/26/06/0101","Mirae Asset BSE Midcap 150 Momentum 30 ETF FoF",0.6,0.06,0.02,0.15,0.83,0.05,0.06,0.02,0.05,0.18
-"MIRA/O/O/EET/24/12/0080","Mirae Asset BSE Select IPO ETF",0.31,0.01,0.01,0.24,0.57,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/25/07/0092","Mirae Asset BSE 500 Dividend Leaders 50 ETF",0.23,0.01,0.01,0.24,0.49,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/25/09/0097","Mirae Asset BSE India Defence ETF",0.28,0.01,0.01,0.25,0.55,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/FOD/25/10/0095","Mirae Asset BSE India Defence ETF FoF",0.56,0.02,0.01,0.11,0.7,0.11,0.02,0.01,0.03,0.17
+"MIRA/O/O/OIN/26/08/0106","Mirae Asset BSE Information Technology Index Fund",0.9,0.03,0.02,0.82,1.77,0.18,0.03,0.02,0.69,0.92
+"MIRA/O/O/EET/26/07/0105","Mirae Asset BSE Largemid (60:40) Stable Dividend 50 ETF",0.09,0.02,0.01,0.48,0.6,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/26/06/0102","Mirae Asset BSE Midcap 150 Momentum 30 ETF",0.3,0.03,0.02,0.71,1.06,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/FOD/26/06/0101","Mirae Asset BSE Midcap 150 Momentum 30 ETF FoF",0.6,0.05,0.01,0.14,0.8,0.05,0.05,0.01,0.04,0.15
+"MIRA/O/O/EET/24/12/0080","Mirae Asset BSE Select IPO ETF",0.31,0.01,0.0,0.22,0.54,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/24/12/0081","Mirae Asset BSE Select IPO ETF Fund of Fund",0.53,0.01,0.0,0.1,0.64,0.09,0.01,0.0,0.02,0.12
-"MIRA/O/O/EET/23/08/0056","Mirae Asset BSE SENSEX ETF",0.05,0.0,0.0,0.06,0.11,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/23/08/0056","Mirae Asset BSE SENSEX ETF",0.05,0.0,0.0,0.05,0.1,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/D/CBF/21/01/0025","Mirae Asset Corporate Bond Fund",0.57,0.01,0.0,0.1,0.68,0.23,0.01,0.0,0.04,0.28
 "MIRA/O/O/DIN/22/09/0042","Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund",0.38,0.0,0.0,0.07,0.45,0.15,0.0,0.0,0.03,0.18
-"MIRA/O/O/DIN/25/05/0083","Mirae Asset CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",0.24,0.03,0.0,0.05,0.32,0.07,0.03,0.0,0.02,0.12
+"MIRA/O/O/DIN/25/05/0083","Mirae Asset CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",0.24,0.02,0.0,0.05,0.31,0.07,0.02,0.0,0.02,0.11
 "MIRA/O/O/FOD/20/08/0021","Mirae Asset Diversified Equity Allocator Passive FoF",0.08,0.0,0.0,0.02,0.1,0.03,0.0,0.0,0.01,0.04
-"MIRA/O/D/DBF/17/01/0008","Mirae Asset Dynamic Term Fund",0.84,0.0,0.0,0.15,0.99,0.14,0.0,0.0,0.02,0.16
-"MIRA/O/E/ELS/15/10/0007","Mirae Asset ELSS Tax Saver Fund",1.37,0.1,0.01,0.46,1.94,0.58,0.1,0.01,0.32,1.01
-"MIRA/O/H/ESF/18/05/0011","Mirae Asset Equity Savings Fund",1.16,0.06,0.02,0.48,1.72,0.31,0.06,0.02,0.33,0.72
-"MIRA/C/D/FTP/26/09/0108","Mirae Asset Fixed Maturity Plan - Series Vi- 3 to 6 Months",0.15,0.11,0.0,0.05,0.31,0.05,0.11,0.0,0.03,0.19
+"MIRA/O/D/DBF/17/01/0008","Mirae Asset Dynamic Term Fund",0.84,0.0,0.01,0.15,1.0,0.14,0.0,0.01,0.02,0.17
+"MIRA/O/E/ELS/15/10/0007","Mirae Asset ELSS Tax Saver Fund",1.37,0.1,0.01,0.46,1.94,0.58,0.1,0.01,0.31,1.0
+"MIRA/O/H/ESF/18/05/0011","Mirae Asset Equity Savings Fund",1.16,0.07,0.02,0.48,1.73,0.31,0.07,0.02,0.33,0.73
+"MIRA/C/D/FTP/26/09/0108","Mirae Asset Fixed Maturity Plan - Series Vi- 3 to 6 Months",0.15,0.01,0.0,0.03,0.19,0.05,0.01,0.0,0.01,0.07
 "MIRA/O/E/FCF/23/01/0044","Mirae Asset Flexi Cap Fund",1.61,0.05,0.0,0.43,2.09,0.45,0.05,0.0,0.22,0.72
-"MIRA/O/E/FOC/19/03/0014","Mirae Asset Focused Fund",1.54,0.1,0.01,0.48,2.13,0.55,0.1,0.01,0.3,0.96
+"MIRA/O/E/FOC/19/03/0014","Mirae Asset Focused Fund",1.55,0.09,0.01,0.48,2.13,0.55,0.09,0.01,0.3,0.95
 "MIRA/O/O/FOO/22/05/0039","Mirae Asset Global Electric & Autonomous Vehicles Equity Passive FoF",0.37,0.0,0.0,0.06,0.43,0.09,0.0,0.0,0.01,0.1
 "MIRA/O/O/FOO/22/07/0040","Mirae Asset Global X Artificial Intelligence & Technology ETF Fund of Fund",0.22,0.0,0.0,0.04,0.26,0.1,0.0,0.0,0.01,0.11
 "MIRA/O/O/GET/23/01/0045","Mirae Asset Gold ETF",0.3,0.0,0.0,0.05,0.35,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/24/09/0072","Mirae Asset Gold ETF Fund of Fund",0.57,0.01,0.0,0.11,0.69,0.08,0.01,0.0,0.02,0.11
 "MIRA/O/O/FOD/25/07/0087","Mirae Asset Gold Silver Passive FoF",0.57,0.01,0.0,0.11,0.69,0.09,0.01,0.0,0.02,0.12
-"MIRA/O/E/SEC/09/08/0004","Mirae Asset Great Consumer Fund",1.61,0.05,0.0,0.4,2.06,0.43,0.05,0.0,0.19,0.67
-"MIRA/O/O/EET/21/10/0033","Mirae Asset Hang Seng Tech ETF",0.5,0.02,0.0,0.13,0.65,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/E/SEC/09/08/0004","Mirae Asset Great Consumer Fund",1.61,0.04,0.0,0.39,2.04,0.43,0.04,0.0,0.18,0.65
+"MIRA/O/O/EET/21/10/0033","Mirae Asset Hang Seng Tech ETF",0.5,0.02,0.0,0.12,0.64,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/21/10/0032","Mirae Asset Hang Seng Tech ETF Fund of Fund",0.4,0.0,0.0,0.07,0.47,0.03,0.0,0.0,0.01,0.04
-"MIRA/O/E/SEC/18/05/0010","Mirae Asset Healthcare Fund",1.63,0.02,0.0,0.35,2.0,0.43,0.02,0.0,0.14,0.59
+"MIRA/O/E/SEC/18/05/0010","Mirae Asset Healthcare Fund",1.63,0.03,0.0,0.36,2.02,0.43,0.03,0.0,0.14,0.6
 "MIRA/O/H/FOD/25/05/0084","Mirae Asset Income Plus Arbitrage Active FoF",0.29,0.0,0.0,0.05,0.34,0.11,0.0,0.0,0.02,0.13
-"MIRA/O/E/THE/25/09/0088","Mirae Asset Infrastructure Fund",2.1,0.04,0.0,0.49,2.63,0.56,0.04,0.0,0.21,0.81
-"MIRA/O/E/LMF/09/11/0005","Mirae Asset Large & Midcap Fund",1.25,0.08,0.0,0.4,1.73,0.49,0.08,0.0,0.27,0.84
-"MIRA/O/E/LCF/08/02/0001","Mirae Asset Large Cap Fund",1.29,0.05,0.0,0.33,1.67,0.51,0.05,0.0,0.19,0.75
-"MIRA/O/L/LCY/26/07/0107","Mirae Asset Life Cycle Fund 2056",2.08,0.75,0.08,2.82,5.73,0.38,0.75,0.08,2.51,3.72
+"MIRA/O/E/THE/25/09/0088","Mirae Asset Infrastructure Fund",2.1,0.04,0.0,0.49,2.63,0.55,0.04,0.0,0.21,0.8
+"MIRA/O/E/LMF/09/11/0005","Mirae Asset Large & Midcap Fund",1.25,0.08,0.0,0.4,1.73,0.49,0.08,0.0,0.26,0.83
+"MIRA/O/E/LCF/08/02/0001","Mirae Asset Large Cap Fund",1.29,0.04,0.0,0.33,1.66,0.51,0.04,0.0,0.19,0.74
+"MIRA/O/L/LCY/26/07/0107","Mirae Asset Life Cycle Fund 2056",2.08,0.26,0.03,1.19,3.56,0.38,0.26,0.03,0.89,1.56
 "MIRA/O/D/LIF/08/09/0003","Mirae Asset Liquid Fund",0.17,0.0,0.0,0.03,0.2,0.08,0.0,0.0,0.01,0.09
 "MIRA/O/D/LON/24/10/0074","Mirae Asset Long Term Fund",0.66,0.0,0.0,0.12,0.78,0.17,0.0,0.0,0.03,0.2
 "MIRA/O/E/MIF/19/05/0015","Mirae Asset Midcap Fund",1.41,0.1,0.01,0.48,2.0,0.52,0.1,0.01,0.32,0.95
 "MIRA/O/D/MMF/21/06/0029","Mirae Asset Money Market Fund",0.35,0.01,0.0,0.06,0.42,0.09,0.01,0.0,0.01,0.11
 "MIRA/O/H/MAA/23/12/0059","Mirae Asset Multi Asset Allocation Fund",1.62,0.05,0.01,0.45,2.13,0.35,0.05,0.01,0.22,0.63
-"MIRA/O/O/FOD/25/06/0086","Mirae Asset Multi Factor Passive FoF",0.44,0.02,0.01,0.09,0.56,0.04,0.02,0.01,0.02,0.09
-"MIRA/O/E/MCF/23/01/0052","Mirae Asset Multicap Fund",1.58,0.11,0.01,0.53,2.23,0.41,0.11,0.01,0.32,0.85
+"MIRA/O/O/FOD/25/06/0086","Mirae Asset Multi Factor Passive FoF",0.44,0.03,0.01,0.1,0.58,0.04,0.03,0.01,0.02,0.1
+"MIRA/O/E/MCF/23/01/0052","Mirae Asset Multicap Fund",1.58,0.11,0.01,0.52,2.22,0.41,0.11,0.01,0.31,0.84
 "MIRA/O/O/EET/20/08/0022","Mirae Asset Nifty 100 ESG Sector Leaders ETF",0.35,0.0,0.0,0.09,0.44,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/20/09/0023","Mirae Asset Nifty 100 ESG Sector Leaders Fund of Fund",0.4,0.0,0.0,0.07,0.47,0.08,0.0,0.0,0.02,0.1
-"MIRA/O/O/EET/22/11/0047","Mirae Asset Nifty 100 Low Volatility 30 ETF",0.3,0.01,0.0,0.16,0.47,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/22/11/0047","Mirae Asset Nifty 100 Low Volatility 30 ETF",0.3,0.01,0.0,0.14,0.45,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/OET/24/10/0073","Mirae Asset Nifty 1D Rate Liquid ETF - Growth",0.14,0.0,0.01,0.06,0.21,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/DET/23/02/0055","Mirae Asset Nifty 1D Rate Liquid ETF-Idcw",0.25,0.0,0.01,0.1,0.36,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/EET/23/09/0057","Mirae Asset Nifty 200 Alpha 30 ETF",0.38,0.02,0.01,0.33,0.74,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/EET/18/09/0012","Mirae Asset Nifty 50 ETF",0.04,0.0,0.0,0.04,0.08,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OIN/24/05/0069","Mirae Asset Nifty 50 Index Fund",0.6,0.01,0.0,0.22,0.83,0.09,0.01,0.0,0.13,0.23
-"MIRA/O/O/OET/25/12/0094","Mirae Asset Nifty 500 Healthcare ETF",0.15,0.01,0.0,0.15,0.31,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/EET/25/10/0100","Mirae Asset Nifty 500 Value 50 ETF",0.2,0.04,0.02,0.65,0.91,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/DET/23/03/0050","Mirae Asset Nifty 8-13 Yr G-SEC ETF",0.09,0.0,0.01,0.02,0.12,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/EET/23/06/0054","Mirae Asset Nifty Bank ETF",0.09,0.0,0.0,0.08,0.17,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/25/08/0089","Mirae Asset Nifty Energy ETF",0.29,0.01,0.0,0.16,0.46,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/24/06/0065","Mirae Asset Nifty Ev and New Age Automotive ETF",0.35,0.01,0.0,0.13,0.49,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/EET/21/06/0028","Mirae Asset Nifty Financial Services ETF",0.11,0.01,0.0,0.07,0.19,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/25/08/0096","Mirae Asset Nifty India Infrastructure & Logistics ETF",0.22,0.0,0.0,0.12,0.34,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/25/05/0085","Mirae Asset Nifty India Internet ETF",0.29,0.01,0.0,0.16,0.46,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/EET/21/10/0034","Mirae Asset Nifty India Manufacturing ETF",0.36,0.01,0.0,0.14,0.51,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/DET/23/02/0055","Mirae Asset Nifty 1D Rate Liquid ETF-Idcw",0.25,0.0,0.01,0.09,0.35,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/23/09/0057","Mirae Asset Nifty 200 Alpha 30 ETF",0.38,0.02,0.01,0.3,0.71,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/18/09/0012","Mirae Asset Nifty 50 ETF",0.04,0.0,0.0,0.03,0.07,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OIN/24/05/0069","Mirae Asset Nifty 50 Index Fund",0.6,0.01,0.0,0.21,0.82,0.09,0.01,0.0,0.12,0.22
+"MIRA/O/O/OET/25/12/0094","Mirae Asset Nifty 500 Healthcare ETF",0.15,0.01,0.0,0.13,0.29,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/25/10/0100","Mirae Asset Nifty 500 Value 50 ETF",0.2,0.04,0.02,0.59,0.85,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/DET/23/03/0050","Mirae Asset Nifty 8-13 Yr G-SEC ETF",0.09,0.0,0.0,0.02,0.11,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/23/06/0054","Mirae Asset Nifty Bank ETF",0.09,0.0,0.0,0.07,0.16,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/25/08/0089","Mirae Asset Nifty Energy ETF",0.28,0.01,0.0,0.15,0.44,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/24/06/0065","Mirae Asset Nifty Ev and New Age Automotive ETF",0.35,0.0,0.0,0.12,0.47,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/21/06/0028","Mirae Asset Nifty Financial Services ETF",0.11,0.0,0.0,0.06,0.17,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/25/08/0096","Mirae Asset Nifty India Infrastructure & Logistics ETF",0.22,0.0,0.0,0.11,0.33,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/25/05/0085","Mirae Asset Nifty India Internet ETF",0.29,0.01,0.0,0.15,0.45,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/21/10/0034","Mirae Asset Nifty India Manufacturing ETF",0.36,0.01,0.0,0.13,0.5,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/21/11/0035","Mirae Asset Nifty India Manufacturing ETF Fund of Fund",0.36,0.0,0.0,0.07,0.43,0.05,0.0,0.0,0.01,0.06
-"MIRA/O/O/EET/24/11/0076","Mirae Asset Nifty India New Age Consumption ETF",0.29,0.01,0.0,0.14,0.44,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/24/11/0076","Mirae Asset Nifty India New Age Consumption ETF",0.29,0.01,0.0,0.13,0.43,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/24/11/0077","Mirae Asset Nifty India New Age Consumption ETF Fund of Fund",0.47,0.01,0.0,0.09,0.57,0.1,0.01,0.0,0.02,0.13
-"MIRA/O/O/EET/23/09/0058","Mirae Asset Nifty IT ETF",0.09,0.03,0.01,0.24,0.37,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OIN/24/06/0070","Mirae Asset Nifty Largemidcap 250 Index Fund",0.78,0.01,0.0,0.23,1.02,0.27,0.01,0.0,0.14,0.42
-"MIRA/O/O/OET/24/08/0068","Mirae Asset Nifty Metal ETF",0.31,0.01,0.0,0.19,0.51,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/FOD/26/01/0098","Mirae Asset Nifty Metal ETF FoF",0.58,0.02,0.0,0.12,0.72,0.13,0.02,0.0,0.03,0.18
-"MIRA/O/O/EET/22/01/0036","Mirae Asset Nifty Midcap 150 ETF",0.05,0.01,0.0,0.1,0.16,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/EET/24/03/0063","Mirae Asset Nifty Midsmallcap400 Momentum Quality 100 ETF",0.37,0.01,0.0,0.23,0.61,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/23/09/0058","Mirae Asset Nifty IT ETF",0.09,0.02,0.01,0.22,0.34,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OIN/24/06/0070","Mirae Asset Nifty Largemidcap 250 Index Fund",0.78,0.01,0.0,0.23,1.02,0.27,0.01,0.0,0.13,0.41
+"MIRA/O/O/OET/24/08/0068","Mirae Asset Nifty Metal ETF",0.31,0.01,0.0,0.18,0.5,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/FOD/26/01/0098","Mirae Asset Nifty Metal ETF FoF",0.58,0.02,0.0,0.11,0.71,0.13,0.02,0.0,0.03,0.18
+"MIRA/O/O/EET/22/01/0036","Mirae Asset Nifty Midcap 150 ETF",0.05,0.01,0.0,0.09,0.15,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/24/03/0063","Mirae Asset Nifty Midsmallcap400 Momentum Quality 100 ETF",0.37,0.01,0.0,0.21,0.59,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/24/03/0062","Mirae Asset Nifty Midsmallcap400 Momentum Quality 100 ETF Fund of Fund",0.52,0.0,0.0,0.1,0.62,0.05,0.0,0.0,0.01,0.06
-"MIRA/O/O/EET/19/11/0017","Mirae Asset Nifty Next 50 ETF",0.05,0.01,0.0,0.12,0.18,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/24/08/0067","Mirae Asset Nifty PSU Bank ETF",0.17,0.01,0.0,0.11,0.29,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/EET/19/11/0017","Mirae Asset Nifty Next 50 ETF",0.05,0.01,0.0,0.1,0.16,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/24/08/0067","Mirae Asset Nifty PSU Bank ETF",0.17,0.01,0.0,0.1,0.28,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/DIN/22/03/0037","Mirae Asset Nifty SDL JUN 2027 Index Fund",0.32,0.0,0.0,0.06,0.38,0.2,0.0,0.0,0.04,0.24
 "MIRA/O/O/DIN/23/03/0048","Mirae Asset Nifty SDL June 2028 Index Fund",0.47,0.0,0.0,0.08,0.55,0.16,0.0,0.0,0.03,0.19
-"MIRA/O/O/OET/25/09/0090","Mirae Asset Nifty Smallcap 250 ETF",0.14,0.01,0.0,0.18,0.33,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OET/24/01/0060","Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF",0.39,0.02,0.01,0.28,0.7,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/25/09/0090","Mirae Asset Nifty Smallcap 250 ETF",0.14,0.01,0.0,0.16,0.31,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OET/24/01/0060","Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF",0.39,0.01,0.01,0.25,0.66,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/24/01/0061","Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF Fund of Fund",0.5,0.0,0.0,0.09,0.59,0.07,0.0,0.0,0.01,0.08
-"MIRA/O/O/OET/25/06/0093","Mirae Asset Nifty Top 20 Equal Weight ETF",0.09,0.01,0.0,0.17,0.27,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/O/OIN/24/05/0071","Mirae Asset Nifty Total Market Index Fund",0.8,0.01,0.0,0.24,1.05,0.26,0.01,0.0,0.15,0.42
+"MIRA/O/O/OET/25/06/0093","Mirae Asset Nifty Top 20 Equal Weight ETF",0.09,0.01,0.0,0.15,0.25,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/O/OIN/24/05/0071","Mirae Asset Nifty Total Market Index Fund",0.8,0.01,0.0,0.24,1.05,0.26,0.01,0.0,0.14,0.41
 "MIRA/O/O/FOD/24/02/0064","Mirae Asset Nifty200 Alpha 30 ETF Fund of Fund",0.52,0.0,0.0,0.1,0.62,0.06,0.0,0.0,0.01,0.07
-"MIRA/O/E/OET/26/06/0104","Mirae Asset Nifty200 Momentum 30 Plus 8-13 Yr G-SEC 50:50 ETF",0.12,0.01,0.01,0.31,0.45,0.0,0.0,0.0,0.0,0.0
-"MIRA/O/E/OIN/26/06/0103","Mirae Asset Nifty200 Momentum 30 Plus 8-13Yr G-SEC 75:25 Index Fund",0.86,0.04,0.02,0.73,1.65,0.26,0.04,0.02,0.63,0.95
-"MIRA/O/O/EET/25/04/0082","Mirae Asset Nifty50 Equal Weight ETF",0.08,0.02,0.01,0.21,0.32,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/E/OET/26/06/0104","Mirae Asset Nifty200 Momentum 30 Plus 8-13 Yr G-SEC 50:50 ETF",0.12,0.01,0.01,0.24,0.38,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/E/OIN/26/06/0103","Mirae Asset Nifty200 Momentum 30 Plus 8-13Yr G-SEC 75:25 Index Fund",0.86,0.03,0.02,0.68,1.59,0.26,0.03,0.02,0.57,0.88
+"MIRA/O/O/EET/25/04/0082","Mirae Asset Nifty50 Equal Weight ETF",0.08,0.02,0.0,0.18,0.28,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/OET/24/02/0066","Mirae Asset Nifty500 Multicap 50:25:25 ETF",0.13,0.01,0.0,0.11,0.25,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/21/03/0027","Mirae Asset NYSE FANG + ETF Fund of Fund",0.35,0.0,0.0,0.06,0.41,0.03,0.0,0.0,0.01,0.04
 "MIRA/O/O/EET/21/02/0026","Mirae Asset NYSE FANG+ ETF",0.55,0.01,0.0,0.1,0.66,0.0,0.0,0.0,0.0,0.0
@@ -1423,8 +1423,8 @@
 "MIRA/O/D/SDF/17/12/0009","Mirae Asset Short Term Fund",0.86,0.02,0.0,0.16,1.04,0.19,0.02,0.0,0.04,0.25
 "MIRA/O/O/OET/22/11/0051","Mirae Asset Silver ETF",0.3,0.0,0.0,0.05,0.35,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/26/01/0099","Mirae Asset Silver ETF FoF",0.59,0.04,0.01,0.13,0.77,0.12,0.04,0.01,0.04,0.21
-"MIRA/O/E/SCF/24/10/0075","Mirae Asset Small Cap Fund",1.57,0.06,0.0,0.46,2.09,0.36,0.06,0.0,0.24,0.66
-"MIRA/O/D/LOW/08/02/0002","Mirae Asset Ultra Short to Short Term Fund",0.72,0.02,0.0,0.13,0.87,0.16,0.02,0.0,0.03,0.21
+"MIRA/O/E/SCF/24/10/0075","Mirae Asset Small Cap Fund",1.57,0.06,0.0,0.45,2.08,0.36,0.06,0.0,0.23,0.65
+"MIRA/O/D/LOW/08/02/0002","Mirae Asset Ultra Short to Short Term Fund",0.72,0.01,0.0,0.13,0.86,0.16,0.01,0.0,0.03,0.2
 "MIRA/O/D/USD/20/07/0020","Mirae Asset Ultra Short-Term Fund",0.57,0.01,0.0,0.1,0.68,0.18,0.01,0.0,0.03,0.22
 "MNMF/O/D/ONF/26/08/0001","Monarch Overnight Fund",0.2,0.0,0.06,0.04,0.3,0.15,0.0,0.06,0.03,0.24
 "MOTO/O/O/FOD/21/08/0026","Motilal Oswal 5 Year G-SEC Fund of Fund",0.2,0.01,0.0,0.04,0.25,0.13,0.01,0.0,0.03,0.17
@@ -1753,7 +1753,7 @@
 "SAMC/O/E/LMF/25/03/0011","Samco Large & Mid Cap Fund",2.1,0.27,0.06,1.37,3.8,0.74,0.27,0.06,1.25,2.32
 "SAMC/O/E/LCF/24/12/0010","Samco Large Cap Fund",2.1,0.22,0.06,1.27,3.65,0.71,0.22,0.06,1.12,2.11
 "SAMC/O/E/MIF/25/10/0013","Samco Mid Cap Fund",2.1,0.17,0.02,0.97,3.26,0.81,0.17,0.02,0.84,1.84
-"SAMC/O/H/MAA/24/10/0009","Samco Multi Asset Allocation Fund",1.96,0.29,0.05,1.4,3.7,0.64,0.29,0.05,1.23,2.21
+"SAMC/O/H/MAA/24/10/0009","Samco Multi Asset Allocation Fund",1.96,0.27,0.05,1.33,3.61,0.64,0.27,0.05,1.17,2.13
 "SAMC/O/E/MCF/24/07/0007","Samco Multi Cap Fund",2.1,0.26,0.04,1.35,3.75,0.77,0.26,0.04,1.2,2.27
 "SAMC/O/D/ONF/22/05/0002","Samco Overnight Fund",0.34,0.0,0.02,0.06,0.42,0.17,0.0,0.02,0.03,0.22
 "SAMC/O/E/SCF/25/06/0012","Samco Small Cap Fund",2.1,0.19,0.03,1.05,3.37,0.79,0.19,0.03,0.92,1.93
