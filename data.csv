@@ -609,7 +609,7 @@
 "EDEL/O/D/LOW/25/02/0068","Edelweiss Ultra Short to Short Term Fund",0.86,0.01,0.0,0.13,1.0,0.21,0.01,0.0,0.03,0.25
 "EDEL/O/O/FOO/19/12/0029","Edelweiss US Technology Equity Fund of Fund",1.31,0.0,0.0,0.23,1.54,0.61,0.0,0.0,0.11,0.72
 "EDEL/O/O/FOO/13/07/0011","Edelweiss US Value Equity Offshore Fund",1.35,0.0,0.0,0.24,1.59,0.69,0.0,0.0,0.12,0.81
-"FTMF/O/E/THE/07/08/0027","Franklin Asian Equity Fund",1.95,0.04,0.06,0.42,2.47,0.86,0.04,0.06,0.24,1.2
+"FTMF/O/E/THE/07/08/0027","Franklin Asian Equity Fund",1.95,0.05,0.07,0.43,2.5,0.86,0.05,0.07,0.25,1.23
 "FTMF/O/E/THE/09/06/0028","Franklin Build India Fund",1.67,0.05,0.0,0.4,2.12,0.8,0.05,0.0,0.27,1.12
 "FTMF/O/H/AHF/00/05/0012","Franklin India Aggressive Hybrid Fund",1.72,0.06,0.0,0.45,2.23,0.75,0.06,0.0,0.29,1.1
 "FTMF/O/H/ARB/24/10/0049","Franklin India Arbitrage Fund",0.89,0.11,0.06,1.03,2.09,0.23,0.11,0.06,0.93,1.33
@@ -617,7 +617,7 @@
 "FTMF/O/D/BPF/14/01/0030","Franklin India Banking & PSU Debt Fund",0.41,0.01,0.0,0.07,0.49,0.19,0.01,0.0,0.03,0.23
 "FTMF/O/H/CHF/00/09/0014","Franklin India Conservative Hybrid Fund",1.14,0.02,0.0,0.23,1.39,0.64,0.02,0.0,0.15,0.81
 "FTMF/O/D/CBF/97/06/0006","Franklin India Corporate Bond Fund",0.65,0.01,0.0,0.11,0.77,0.21,0.01,0.0,0.04,0.26
-"FTMF/O/E/DYF/06/03/0025","Franklin India Dividend Yield Fund",1.73,0.04,0.01,0.4,2.18,1.01,0.04,0.01,0.29,1.35
+"FTMF/O/E/DYF/06/03/0025","Franklin India Dividend Yield Fund",1.73,0.04,0.02,0.39,2.18,1.01,0.04,0.02,0.28,1.35
 "FTMF/O/O/FOD/03/10/0017","Franklin India Dynamic Asset Allocation Active Fund of Funds",1.62,0.0,0.0,0.28,1.9,0.87,0.0,0.0,0.16,1.03
 "FTMF/O/E/ELS/99/04/0009","Franklin India ELSS Tax Saver Fund",1.56,0.03,0.0,0.31,1.9,0.88,0.03,0.0,0.21,1.12
 "FTMF/O/H/ESF/18/05/0034","Franklin India Equity Savings Fund",1.0,0.07,0.03,0.51,1.61,0.32,0.07,0.03,0.4,0.82
@@ -637,7 +637,7 @@
 "FTMF/O/E/MCF/25/05/0044","Franklin India Multi Cap Fund",1.6,0.13,0.01,0.58,2.32,0.43,0.13,0.01,0.4,0.97
 "FTMF/O/E /THE/25/08/0052","Franklin India Multi-Factor Fund",2.05,0.03,0.01,0.7,2.79,0.59,0.03,0.01,0.5,1.13
 "FTMF/O/O/OIN/00/05/0013","Franklin India NSE Nifty 50 Index Fund",0.55,0.0,0.0,0.13,0.68,0.24,0.0,0.0,0.07,0.31
-"FTMF/O/E/THE/00/02/0011","Franklin India Opportunities Fund",1.5,0.09,0.01,0.47,2.07,0.46,0.09,0.01,0.31,0.87
+"FTMF/O/E/THE/00/02/0011","Franklin India Opportunities Fund",1.5,0.11,0.01,0.51,2.13,0.46,0.11,0.01,0.35,0.93
 "FTMF/O/D/ONF/19/03/0042","Franklin India Overnight Fund",0.1,0.0,0.0,0.01,0.11,0.06,0.0,0.0,0.01,0.07
 "FTMF/O/S/RET/97/03/0005","Franklin India Retirement Fund",1.84,0.03,0.0,0.38,2.25,1.21,0.03,0.0,0.28,1.52
 "FTMF/O/D /STF/26/06/0053","Franklin India Short Term Fund",0.8,0.02,0.0,0.13,0.95,0.26,0.02,0.0,0.05,0.33
@@ -1662,12 +1662,12 @@
 "OLDB/O/H/ARB/25/10/0002","Old Bridge Arbitrage Fund",0.84,0.11,0.04,0.89,1.88,0.12,0.11,0.04,0.76,1.03
 "OLDB/O/E/FCF/25/11/0003","Old Bridge Flexi Cap Fund",2.08,0.14,0.02,0.77,3.01,0.98,0.14,0.02,0.57,1.71
 "OLDB/O/E/MCF/23/11/0001","Old Bridge Focused Fund",1.6,0.05,0.01,0.41,2.07,0.84,0.05,0.01,0.28,1.18
-"PPFA/O/H/ARB/23/09/0005","Parag Parikh Arbitrage Fund",0.53,0.1,0.09,0.67,1.39,0.19,0.1,0.09,0.61,0.99
+"PPFA/O/H/ARB/23/09/0005","Parag Parikh Arbitrage Fund",0.53,0.11,0.1,0.73,1.47,0.19,0.11,0.1,0.67,1.07
 "PPFA/O/H/CHF/21/04/0004","Parag Parikh Conservative Hybrid Fund",0.54,0.01,0.0,0.11,0.66,0.24,0.01,0.0,0.06,0.31
-"PPFA/O/H/DAA/24/01/0006","Parag Parikh Dynamic Asset Allocation Fund",0.53,0.02,0.02,0.18,0.75,0.23,0.02,0.02,0.13,0.4
-"PPFA/O/E/ELS/19/02/0003","Parag Parikh ELSS Tax Saver Fund",1.54,0.0,0.0,0.29,1.83,0.54,0.0,0.0,0.11,0.65
+"PPFA/O/H/DAA/24/01/0006","Parag Parikh Dynamic Asset Allocation Fund",0.53,0.02,0.01,0.18,0.74,0.23,0.02,0.01,0.13,0.39
+"PPFA/O/E/ELS/19/02/0003","Parag Parikh ELSS Tax Saver Fund",1.54,0.01,0.0,0.29,1.84,0.54,0.01,0.0,0.11,0.66
 "PPFA/O/E/FCF/13/04/0001","Parag Parikh Flexi Cap Fund",1.04,0.01,0.0,0.24,1.29,0.52,0.01,0.0,0.15,0.68
-"PPFA/O/E/LCF/25/11/0007","Parag Parikh Large Cap Fund",0.48,0.02,0.0,0.21,0.71,0.14,0.02,0.0,0.15,0.31
+"PPFA/O/E/LCF/25/11/0007","Parag Parikh Large Cap Fund",0.48,0.02,0.0,0.2,0.7,0.14,0.02,0.0,0.14,0.3
 "PPFA/O/D/LIF/18/04/0002","Parag Parikh Liquid Fund",0.17,0.0,0.01,0.03,0.21,0.09,0.0,0.01,0.01,0.11
 "PGIM/O/H/AHF/04/01/0006","PGIM India Aggressive Hybrid Equity Fund",2.09,0.03,0.0,0.44,2.56,0.85,0.03,0.0,0.22,1.1
 "PGIM/O/H/ARB/14/06/0016","PGIM India Arbitrage Fund",0.89,0.12,0.04,0.96,2.01,0.31,0.12,0.04,0.85,1.32
@@ -1732,17 +1732,17 @@
 "QTMM/O/E/FOD/09/05/0006","Quantum Diversified Equity All Cap Active FoF",1.19,0.0,0.0,0.22,1.41,0.34,0.0,0.0,0.07,0.41
 "QTMM/O/D/DBF/15/03/0009","Quantum Dynamic Term Fund",0.84,0.0,0.02,0.15,1.01,0.41,0.0,0.02,0.07,0.5
 "QTMM/O/E/ELS/08/11/0005","Quantum ELSS Tax Saver Fund",1.78,0.03,0.0,0.37,2.18,0.76,0.03,0.0,0.18,0.97
-"QTMM/O/E/OES/19/03/0010","Quantum ESG Best In Class Strategy Fund",1.85,0.02,0.0,0.38,2.25,0.63,0.02,0.0,0.16,0.81
-"QTMM/O/E/THE/24/10/0014","Quantum Ethical Fund",1.85,0.04,0.0,0.42,2.31,0.64,0.04,0.0,0.2,0.88
-"QTMM/O/E/FCF/26/06/0015","Quantum Flexi Cap Fund",2.0,0.38,0.03,1.16,3.57,0.47,0.38,0.03,0.88,1.76
+"QTMM/O/E/OES/19/03/0010","Quantum ESG Best In Class Strategy Fund",1.85,0.04,0.0,0.4,2.29,0.63,0.04,0.0,0.18,0.85
+"QTMM/O/E/THE/24/10/0014","Quantum Ethical Fund",1.85,0.05,0.0,0.42,2.32,0.64,0.05,0.0,0.2,0.89
+"QTMM/O/E/FCF/26/06/0015","Quantum Flexi Cap Fund",2.0,0.28,0.02,0.94,3.24,0.47,0.28,0.02,0.66,1.43
 "QTMM/O/D/GET/07/12/0003","Quantum Gold ETF",0.0,0.0,0.0,0.0,0.0,0.52,0.0,0.0,0.09,0.61
 "QTMM/O/E/FOD/11/03/0007","Quantum Gold ETF FoF",0.37,0.01,0.0,0.08,0.46,0.03,0.01,0.0,0.02,0.06
 "QTMM/O/O/LIF/06/03/0002","Quantum Liquid Fund",0.22,0.0,0.0,0.04,0.26,0.13,0.0,0.0,0.02,0.15
 "QTMM/O/E/FOD/12/05/0008","Quantum Multi Asset Active FoF",0.4,0.01,0.0,0.08,0.49,0.08,0.01,0.0,0.03,0.12
 "QTMM/O/H/MAA/23/09/0013","Quantum Multi Asset Allocation Fund",1.69,0.01,0.0,0.33,2.03,0.34,0.01,0.0,0.09,0.44
-"QTMM/O/E/EET/07/12/0004","Quantum Nifty 50 ETF",0.0,0.0,0.0,0.0,0.0,0.05,0.01,0.0,0.03,0.09
+"QTMM/O/E/EET/07/12/0004","Quantum Nifty 50 ETF",0.0,0.0,0.0,0.0,0.0,0.05,0.01,0.0,0.02,0.08
 "QTMM/O/O/FOD/22/02/0011","Quantum Nifty 50 ETF FoF",0.1,0.01,0.0,0.02,0.13,0.02,0.01,0.0,0.0,0.03
-"QTMM/O/E/SCF/23/09/0012","Quantum Small Cap Fund",1.84,0.04,0.01,0.42,2.31,0.59,0.04,0.01,0.19,0.83
+"QTMM/O/E/SCF/23/09/0012","Quantum Small Cap Fund",1.84,0.05,0.01,0.43,2.33,0.59,0.05,0.01,0.2,0.85
 "QTMM/O/E/OES/06/02/0001","Quantum Value Fund",1.79,0.03,0.0,0.38,2.2,0.92,0.03,0.0,0.22,1.17
 "SAMC/O/E/THE/23/04/0004","Samco Active Momentum Fund",2.0,0.21,0.03,1.08,3.32,0.82,0.21,0.03,0.94,2.0
 "SAMC/O/H/ARB/24/07/0008","Samco Arbitrage Fund",1.55,0.12,0.04,0.96,2.67,0.32,0.12,0.04,0.74,1.22
