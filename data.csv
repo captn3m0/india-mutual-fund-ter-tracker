@@ -637,7 +637,7 @@
 "FTMF/O/E/MCF/25/05/0044","Franklin India Multi Cap Fund",1.6,0.13,0.01,0.58,2.32,0.44,0.13,0.01,0.4,0.98
 "FTMF/O/E /THE/25/08/0052","Franklin India Multi-Factor Fund",2.05,0.03,0.01,0.7,2.79,0.59,0.03,0.01,0.5,1.13
 "FTMF/O/O/OIN/00/05/0013","Franklin India NSE Nifty 50 Index Fund",0.55,0.0,0.0,0.13,0.68,0.24,0.0,0.0,0.07,0.31
-"FTMF/O/E/THE/00/02/0011","Franklin India Opportunities Fund",1.51,0.11,0.01,0.51,2.14,0.46,0.11,0.01,0.35,0.93
+"FTMF/O/E/THE/00/02/0011","Franklin India Opportunities Fund",1.5,0.11,0.01,0.51,2.13,0.46,0.11,0.01,0.35,0.93
 "FTMF/O/D/ONF/19/03/0042","Franklin India Overnight Fund",0.1,0.0,0.0,0.01,0.11,0.06,0.0,0.0,0.01,0.07
 "FTMF/O/S/RET/97/03/0005","Franklin India Retirement Fund",1.84,0.03,0.0,0.38,2.25,1.21,0.03,0.0,0.28,1.52
 "FTMF/O/D /STF/26/06/0053","Franklin India Short Term Fund",0.8,0.02,0.0,0.13,0.95,0.26,0.02,0.0,0.05,0.33
@@ -1452,22 +1452,22 @@
 "MOTO/O/O/FOO/23/07/0042","Motilal Oswal Developed Market Ex US Etfs Overseas Equity Passive FoF",0.48,0.0,0.0,0.09,0.57,0.04,0.0,0.0,0.01,0.05
 "MOTO/O/E/THE/24/07/0057","Motilal Oswal Digital India Fund",1.92,0.1,0.01,0.59,2.62,0.74,0.1,0.01,0.38,1.23
 "MOTO/O/O/FOD/25/09/0088","Motilal Oswal Diversified Equity Flexicap Passive Fund of Funds",0.58,0.0,0.0,0.11,0.69,0.09,0.0,0.0,0.02,0.11
-"MOTO/O/E/ELS/14/12/0008","Motilal Oswal ELSS Tax Saver Fund",1.61,0.06,0.0,0.43,2.1,0.6,0.06,0.0,0.25,0.91
+"MOTO/O/E/ELS/14/12/0008","Motilal Oswal ELSS Tax Saver Fund",1.6,0.06,0.0,0.43,2.09,0.59,0.06,0.0,0.25,0.9
 "MOTO/O/E/SEC/25/12/0089","Motilal Oswal Financial Services Fund",2.1,0.12,0.01,0.71,2.94,0.78,0.12,0.01,0.48,1.39
 "MOTO/O/E/FCF/14/02/0007","Motilal Oswal Flexi Cap Fund",1.44,0.07,0.01,0.45,1.97,0.71,0.07,0.01,0.32,1.11
-"MOTO/O/E/FOC/13/03/0004","Motilal Oswal Focused Fund",1.76,0.19,0.01,0.8,2.76,0.79,0.19,0.01,0.63,1.62
+"MOTO/O/E/FOC/13/03/0004","Motilal Oswal Focused Fund",1.75,0.19,0.01,0.8,2.75,0.78,0.19,0.01,0.63,1.61
 "MOTO/O/O/FOD/22/08/0038","Motilal Oswal Gold and Silver Passive Fund of Funds",0.39,0.0,0.0,0.08,0.47,0.15,0.0,0.0,0.03,0.18
 "MOTO/O/O/GET/25/06/0080","Motilal Oswal Gold ETF",0.5,0.0,0.0,0.09,0.59,0.0,0.0,0.0,0.0,0.0
 "MOTO/O/E/THE/24/12/0068","Motilal Oswal Infrastructure Fund",2.1,0.14,0.01,0.78,3.03,0.76,0.14,0.01,0.54,1.45
-"MOTO/O/E/THE/24/11/0065","Motilal Oswal Innovation Opportunities Fund",1.95,0.14,0.01,0.73,2.83,0.66,0.14,0.01,0.5,1.31
-"MOTO/O/E/LMF/19/03/0013","Motilal Oswal Large and Midcap Fund",1.4,0.05,0.0,0.39,1.84,0.61,0.05,0.0,0.25,0.91
+"MOTO/O/E/THE/24/11/0065","Motilal Oswal Innovation Opportunities Fund",1.94,0.14,0.01,0.73,2.82,0.66,0.14,0.01,0.5,1.31
+"MOTO/O/E/LMF/19/03/0013","Motilal Oswal Large and Midcap Fund",1.4,0.05,0.0,0.39,1.84,0.61,0.05,0.0,0.24,0.9
 "MOTO/O/E/LCF/23/12/0045","Motilal Oswal Large Cap Fund",1.66,0.06,0.0,0.43,2.15,0.67,0.06,0.0,0.25,0.98
 "MOTO/O/D/LIF/18/11/0012","Motilal Oswal Liquid Fund",0.35,0.0,0.0,0.06,0.41,0.17,0.0,0.0,0.03,0.2
 "MOTO/O/E/THE/24/06/0052","Motilal Oswal Manufacturing Fund",2.04,0.2,0.02,0.94,3.2,0.85,0.2,0.02,0.72,1.79
 "MOTO/O/E/MIF/14/01/0006","Motilal Oswal Midcap Fund",1.27,0.04,0.0,0.31,1.62,0.65,0.04,0.0,0.2,0.89
 "MOTO/O/H/FOD/26/07/0102","Motilal Oswal Multi Asset - Omni Fund of Funds",0.9,0.03,0.02,0.32,1.27,0.02,0.03,0.02,0.16,0.23
 "MOTO/O/O/FOD/20/09/0023","Motilal Oswal Multi Asset Passive Fund of Fund",0.5,0.08,0.02,0.16,0.76,0.09,0.08,0.02,0.09,0.28
-"MOTO/O/E/MCF/23/12/0048","Motilal Oswal Multi Cap Fund",1.6,0.12,0.01,0.61,2.34,0.61,0.12,0.01,0.43,1.17
+"MOTO/O/E/MCF/23/12/0048","Motilal Oswal Multi Cap Fund",1.59,0.12,0.01,0.6,2.32,0.6,0.12,0.01,0.43,1.16
 "MOTO/O/O /FOD/26/01/0090","Motilal Oswal Multi Factor Passive Fund of Funds",0.57,0.01,0.0,0.12,0.7,0.05,0.01,0.0,0.03,0.09
 "MOTO/O/O/FOD/26/01/0090","Motilal Oswal Multi Factor Passive Fund of Funds",0.57,0.01,0.0,0.12,0.7,0.05,0.01,0.0,0.02,0.08
 "MOTO/O/O/EET/11/03/0003","Motilal Oswal NASDAQ 100 ETF",0.5,0.0,0.0,0.09,0.59,0.0,0.0,0.0,0.0,0.0
@@ -1506,7 +1506,7 @@
 "MOTO/O/O /OIN/24/06/0061","Motilal Oswal Nifty Midsmall IT and Telecom Index Fund",0.9,0.04,0.01,0.36,1.31,0.55,0.04,0.01,0.3,0.9
 "MOTO/O/O/EET/25/09/0085","Motilal Oswal Nifty MNC ETF",0.45,0.01,0.0,0.14,0.6,0.0,0.0,0.0,0.0,0.0
 "MOTO/O/O/OET/25/04/0069","Motilal Oswal Nifty Next 50 ETF",0.18,0.07,0.02,0.66,0.93,0.0,0.0,0.0,0.0,0.0
-"MOTO/O/O/EIN/19/09/0019","Motilal Oswal Nifty Next 50 Index Fund",0.9,0.02,0.0,0.24,1.16,0.27,0.02,0.0,0.13,0.42
+"MOTO/O/O/EIN/19/09/0019","Motilal Oswal Nifty Next 50 Index Fund",0.9,0.02,0.0,0.25,1.17,0.27,0.02,0.0,0.13,0.42
 "MOTO/O/O/EET/26/07/0096","Motilal Oswal Nifty Oil & Gas ETF",0.35,0.29,0.06,2.22,2.92,0.0,0.0,0.0,0.0,0.0
 "MOTO/O/O/EET/26/09/0103","Motilal Oswal Nifty Private Bank ETF",0.35,0.32,0.11,4.0,4.78,0.0,0.0,0.0,0.0,0.0
 "MOTO/O/O/EET/25/04/0075","Motilal Oswal Nifty Pse ETF",0.45,0.02,0.0,0.23,0.7,0.0,0.0,0.0,0.0,0.0
@@ -1930,21 +1930,21 @@
 "TATA/O/H/AHF/95/07/0003","Tata Aggressive Hybrid Fund",1.59,0.07,0.01,0.43,2.1,0.73,0.07,0.01,0.29,1.1
 "TATA/O/H/ARB/18/06/0030","Tata Arbitrage Fund",0.91,0.14,0.05,1.1,2.2,0.26,0.14,0.05,1.07,1.52
 "TATA/O/H/BAF/18/07/0031","Tata Balanced Advantage Fund",1.51,0.02,0.0,0.32,1.85,0.51,0.02,0.0,0.18,0.71
-"TATA/O/E/SEC/15/10/0024","Tata Banking & Financial Services Fund",1.64,0.1,0.01,0.45,2.2,0.49,0.1,0.01,0.31,0.91
+"TATA/O/E/SEC/15/10/0024","Tata Banking & Financial Services Fund",1.65,0.1,0.01,0.45,2.21,0.5,0.1,0.01,0.31,0.92
 "TATA/O/O/OIN/25/11/0079","Tata BSE Multicap Consumption 50:30:20 Index Fund",0.9,0.02,0.0,0.25,1.17,0.24,0.02,0.0,0.19,0.45
 "TATA/O/O/OIN/25/02/0075","Tata BSE Quality Index Fund",0.9,0.02,0.0,0.25,1.17,0.3,0.02,0.0,0.18,0.5
 "TATA/O/O/OIN/24/11/0073","Tata BSE Select Business Groups Index Fund",0.9,0.01,0.0,0.15,1.06,0.25,0.01,0.0,0.14,0.4
 "TATA/O/O/EIN/02/11/0015","Tata BSE SENSEX Index Fund",0.51,0.0,0.0,0.07,0.58,0.27,0.0,0.0,0.06,0.33
-"TATA/O/E/THE/21/06/0045","Tata Business Cycle Fund",1.7,0.06,0.0,0.42,2.18,0.62,0.06,0.0,0.25,0.93
+"TATA/O/E/THE/21/06/0045","Tata Business Cycle Fund",1.7,0.06,0.0,0.42,2.18,0.63,0.06,0.0,0.25,0.94
 "TATA/O/S/CHI/95/07/0004","Tata Childrens Fund",2.08,0.01,0.0,0.38,2.47,1.56,0.01,0.0,0.29,1.86
 "TATA/O/D/CBF/21/05/0044","Tata Corporate Bond Fund",0.74,0.01,0.0,0.07,0.82,0.26,0.01,0.0,0.05,0.32
 "TATA/O/O/OIN/26/08/0081","Tata CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.3,0.01,0.0,0.02,0.33,0.07,0.01,0.0,0.02,0.1
 "TATA/O/E/SEC/15/10/0025","Tata Digital India Fund",1.49,0.04,0.0,0.25,1.78,0.5,0.04,0.0,0.17,0.71
-"TATA/O/E/DYF/21/03/0042","Tata Dividend Yield Fund",1.86,0.03,0.0,0.39,2.28,0.57,0.03,0.0,0.18,0.78
+"TATA/O/E/DYF/21/03/0042","Tata Dividend Yield Fund",1.86,0.03,0.0,0.39,2.28,0.56,0.03,0.0,0.18,0.77
 "TATA/O/E/ELS/95/11/0005","Tata ELSS - Tax Saver Fund",1.6,0.02,0.0,0.29,1.91,0.68,0.02,0.0,0.17,0.87
 "TATA/O/E/THE/96/02/0006","Tata Ethical Fund",1.62,0.03,0.0,0.29,1.94,0.6,0.03,0.0,0.18,0.81
 "TATA/O/E/FCF/18/05/0029","Tata Flexi Cap Fund",1.63,0.06,0.0,0.41,2.1,0.58,0.06,0.0,0.24,0.88
-"TATA/O/D/FLF/21/04/0043","Tata Floating Interest Rates Fund",0.62,0.0,0.0,0.08,0.7,0.26,0.0,0.0,0.05,0.31
+"TATA/O/D/FLF/21/04/0043","Tata Floating Interest Rates Fund",0.62,0.0,0.0,0.09,0.71,0.26,0.0,0.0,0.05,0.31
 "TATA/O/E/FOC/19/10/0040","Tata Focused Fund",1.78,0.06,0.0,0.43,2.27,0.63,0.06,0.0,0.23,0.92
 "TATA/O/D/GIL/99/07/0011","Tata Gilt Fund",1.18,0.0,0.01,0.13,1.32,0.24,0.0,0.01,0.05,0.3
 "TATA/O/O/FOD/23/12/0057","Tata Gold ETF Fund of Fund",0.57,0.0,0.0,0.07,0.64,0.21,0.0,0.0,0.04,0.25
@@ -1960,7 +1960,7 @@
 "TATA/O/D/LIF/03/11/0017","Tata Liquid Fund",0.29,0.0,0.0,0.03,0.32,0.15,0.0,0.0,0.03,0.18
 "TATA/O/E/MIF/94/05/0002","Tata Mid Cap Fund",1.55,0.05,0.0,0.38,1.98,0.53,0.05,0.0,0.21,0.79
 "TATA/O/D/MMF/98/07/0010","Tata Money Market Fund",0.37,0.0,0.0,0.03,0.4,0.15,0.0,0.0,0.03,0.18
-"TATA/O/H/MAA/19/09/0039","Tata Multi Asset Allocation Fund",1.57,0.03,0.01,0.34,1.95,0.44,0.03,0.01,0.16,0.64
+"TATA/O/H/MAA/19/09/0039","Tata Multi Asset Allocation Fund",1.56,0.03,0.01,0.34,1.94,0.44,0.03,0.01,0.16,0.64
 "TATA/O/O/FOD/26/02/0080","Tata Multi Sector Passive FoF",0.51,0.02,0.0,0.11,0.64,0.17,0.02,0.0,0.06,0.25
 "TATA/O/E /MCF/22/10/0053","Tata Multicap Fund",1.63,0.09,0.01,0.46,2.19,0.48,0.09,0.01,0.27,0.85
 "TATA/O/O/OET/18/09/0034","Tata Nifty 50 Exchange Traded Fund",0.0,0.0,0.0,0.0,0.0,0.07,0.0,0.0,0.04,0.11
@@ -2149,7 +2149,7 @@
 "UTIM/O/D/USD/03/08/0018","UTI Ultra Short Term Fund",0.88,0.01,0.0,0.11,1.0,0.3,0.01,0.0,0.05,0.36
 "UTIM/O/D/LOW/99/07/0010","UTI Ultra Short to Short Term Fund",0.55,0.01,0.0,0.09,0.65,0.31,0.01,0.0,0.05,0.37
 "UTIM/O/E/VAF/05/06/0025","UTI Value Fund",1.5,0.03,0.0,0.31,1.84,1.04,0.03,0.0,0.25,1.32
-"WHIT/O/H/AHF/26/05/0023","WhiteOak Capital Aggressive Hybrid Fund",2.03,0.09,0.01,0.66,2.79,0.52,0.09,0.01,0.39,1.01
+"WHIT/O/H/AHF/26/05/0023","WhiteOak Capital Aggressive Hybrid Fund",2.03,0.09,0.01,0.66,2.79,0.51,0.09,0.01,0.38,0.99
 "WHIT/O/H/ARB/24/05/0017","WhiteOak Capital Arbitrage Fund",1.03,0.17,0.07,1.7,2.97,0.37,0.17,0.07,1.58,2.19
 "WHIT/O/H/BAF/22/10/0008","WhiteOak Capital Balanced Advantage Fund",1.72,0.04,0.01,0.47,2.24,0.52,0.04,0.01,0.26,0.83
 "WHIT/O/H/BHF/23/08/0012","WhiteOak Capital Balanced Hybrid Fund",1.85,0.02,0.0,0.39,2.26,0.54,0.02,0.0,0.15,0.71
@@ -2168,7 +2168,7 @@
 "WHIT/O/E/MIF/22/05/0005","WhiteOak Capital Mid Cap Fund",1.52,0.08,0.02,0.62,2.24,0.42,0.08,0.02,0.42,0.94
 "WHIT/O/H/MAA/23/02/0010","WhiteOak Capital Multi Asset Allocation Fund",1.23,0.04,0.01,0.37,1.65,0.37,0.04,0.01,0.21,0.63
 "WHIT/O/E/MCF/23/08/0011","WhiteOak Capital Multi Cap Fund",1.61,0.06,0.01,0.53,2.21,0.49,0.06,0.01,0.33,0.89
-"WHIT/O/E/SEC/23/12/0015","WhiteOak Capital Pharma and Healthcare Fund",1.9,0.12,0.01,0.64,2.67,0.5,0.12,0.01,0.39,1.02
+"WHIT/O/E/SEC/23/12/0015","WhiteOak Capital Pharma and Healthcare Fund",1.89,0.12,0.01,0.64,2.66,0.49,0.12,0.01,0.39,1.01
 "WHIT/O/E/THE/24/11/0020","WhiteOak Capital Quality Equity Fund",2.07,0.04,0.01,0.53,2.65,0.68,0.04,0.01,0.28,1.01
 "WHIT/O/E/THE/24/04/0016","WhiteOak Capital Special Opportunities Fund",1.73,0.22,0.02,0.91,2.88,0.51,0.22,0.02,0.69,1.44
 "WHIT/O/D/USD/18/11/0002","WhiteOak Capital Ultra Short Term Fund",0.69,0.01,0.0,0.12,0.82,0.23,0.01,0.0,0.04,0.28
