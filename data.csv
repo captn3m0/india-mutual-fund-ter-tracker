@@ -435,7 +435,7 @@
 "CANA/O/D/LOW/04/12/0009","Canara Robeco Ultra Short to Short Term Fund",0.43,0.0,0.0,0.07,0.5,0.18,0.0,0.0,0.03,0.21
 "CANA/O/E/VAF/21/02/0021","Canara Robeco Value Fund",1.85,0.03,0.0,0.38,2.26,0.63,0.03,0.0,0.18,0.84
 "CMND/O/H/ARB/26/01/0004","Capitalmind Arbitrage Fund",0.86,0.14,0.08,1.16,2.24,0.18,0.14,0.08,1.05,1.45
-"CMND/O/E /FCF/25/06/0001","Capitalmind Flexi Cap Fund",2.1,0.11,0.02,0.93,3.16,0.85,0.11,0.02,0.74,1.72
+"CMND/O/E /FCF/25/06/0001","Capitalmind Flexi Cap Fund",2.09,0.11,0.02,0.93,3.15,0.84,0.11,0.02,0.74,1.71
 "CMND/O/D/LIF/25/11/0002","Capitalmind Liquid Fund",0.25,0.0,0.01,0.04,0.3,0.08,0.0,0.01,0.01,0.1
 "CMND/O/H/MAA/26/01/0003","Capitalmind Multi Asset Allocation Fund",1.8,0.09,0.02,0.71,2.62,0.5,0.09,0.02,0.51,1.12
 "CARN/O/D/LIF/26/09/0001","Carnelian Liquid Fund",0.18,0.0,0.04,0.03,0.25,0.12,0.0,0.04,0.02,0.18
@@ -609,7 +609,7 @@
 "EDEL/O/D/LOW/25/02/0068","Edelweiss Ultra Short to Short Term Fund",0.86,0.01,0.0,0.13,1.0,0.21,0.01,0.0,0.03,0.25
 "EDEL/O/O/FOO/19/12/0029","Edelweiss US Technology Equity Fund of Fund",1.31,0.0,0.0,0.23,1.54,0.61,0.0,0.0,0.11,0.72
 "EDEL/O/O/FOO/13/07/0011","Edelweiss US Value Equity Offshore Fund",1.35,0.0,0.0,0.24,1.59,0.69,0.0,0.0,0.12,0.81
-"FTMF/O/E/THE/07/08/0027","Franklin Asian Equity Fund",1.95,0.05,0.07,0.43,2.5,0.86,0.05,0.07,0.25,1.23
+"FTMF/O/E/THE/07/08/0027","Franklin Asian Equity Fund",1.96,0.05,0.07,0.43,2.51,0.87,0.05,0.07,0.25,1.24
 "FTMF/O/E/THE/09/06/0028","Franklin Build India Fund",1.67,0.05,0.0,0.4,2.12,0.8,0.05,0.0,0.27,1.12
 "FTMF/O/H/AHF/00/05/0012","Franklin India Aggressive Hybrid Fund",1.72,0.06,0.0,0.45,2.23,0.75,0.06,0.0,0.29,1.1
 "FTMF/O/H/ARB/24/10/0049","Franklin India Arbitrage Fund",0.89,0.11,0.06,1.03,2.09,0.23,0.11,0.06,0.93,1.33
@@ -2150,7 +2150,7 @@
 "UTIM/O/D/USD/03/08/0018","UTI Ultra Short Term Fund",0.88,0.01,0.0,0.11,1.0,0.3,0.01,0.0,0.05,0.36
 "UTIM/O/D/LOW/99/07/0010","UTI Ultra Short to Short Term Fund",0.55,0.01,0.0,0.09,0.65,0.31,0.01,0.0,0.05,0.37
 "UTIM/O/E/VAF/05/06/0025","UTI Value Fund",1.5,0.03,0.0,0.31,1.84,1.04,0.03,0.0,0.25,1.32
-"WHIT/O/H/AHF/26/05/0023","WhiteOak Capital Aggressive Hybrid Fund",2.03,0.09,0.01,0.66,2.79,0.51,0.09,0.01,0.38,0.99
+"WHIT/O/H/AHF/26/05/0023","WhiteOak Capital Aggressive Hybrid Fund",2.02,0.09,0.01,0.66,2.78,0.51,0.09,0.01,0.38,0.99
 "WHIT/O/H/ARB/24/05/0017","WhiteOak Capital Arbitrage Fund",1.03,0.17,0.07,1.7,2.97,0.37,0.17,0.07,1.58,2.19
 "WHIT/O/H/BAF/22/10/0008","WhiteOak Capital Balanced Advantage Fund",1.72,0.04,0.01,0.47,2.24,0.52,0.04,0.01,0.26,0.83
 "WHIT/O/H/BHF/23/08/0012","WhiteOak Capital Balanced Hybrid Fund",1.85,0.02,0.0,0.39,2.26,0.54,0.02,0.0,0.15,0.71
