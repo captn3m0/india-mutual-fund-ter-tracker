@@ -1931,9 +1931,9 @@
 "TATA/O/H/AHF/95/07/0003","Tata Aggressive Hybrid Fund",1.59,0.07,0.01,0.43,2.1,0.73,0.07,0.01,0.29,1.1
 "TATA/O/H/ARB/18/06/0030","Tata Arbitrage Fund",0.91,0.14,0.05,1.1,2.2,0.26,0.14,0.05,1.07,1.52
 "TATA/O/H/BAF/18/07/0031","Tata Balanced Advantage Fund",1.51,0.02,0.0,0.32,1.85,0.51,0.02,0.0,0.18,0.71
-"TATA/O/E/SEC/15/10/0024","Tata Banking & Financial Services Fund",1.65,0.1,0.01,0.45,2.21,0.5,0.1,0.01,0.31,0.92
+"TATA/O/E/SEC/15/10/0024","Tata Banking & Financial Services Fund",1.64,0.1,0.01,0.45,2.2,0.49,0.1,0.01,0.31,0.91
 "TATA/O/O/OIN/25/11/0079","Tata BSE Multicap Consumption 50:30:20 Index Fund",0.9,0.02,0.0,0.25,1.17,0.24,0.02,0.0,0.19,0.45
-"TATA/O/O/OIN/25/02/0075","Tata BSE Quality Index Fund",0.9,0.02,0.0,0.25,1.17,0.3,0.02,0.0,0.18,0.5
+"TATA/O/O/OIN/25/02/0075","Tata BSE Quality Index Fund",0.9,0.02,0.0,0.25,1.17,0.29,0.02,0.0,0.18,0.49
 "TATA/O/O/OIN/24/11/0073","Tata BSE Select Business Groups Index Fund",0.9,0.01,0.0,0.15,1.06,0.25,0.01,0.0,0.14,0.4
 "TATA/O/O/EIN/02/11/0015","Tata BSE SENSEX Index Fund",0.51,0.0,0.0,0.07,0.58,0.27,0.0,0.0,0.06,0.33
 "TATA/O/E/THE/21/06/0045","Tata Business Cycle Fund",1.7,0.06,0.0,0.42,2.18,0.63,0.06,0.0,0.25,0.94
@@ -1961,14 +1961,14 @@
 "TATA/O/D/LIF/03/11/0017","Tata Liquid Fund",0.29,0.0,0.0,0.03,0.32,0.15,0.0,0.0,0.03,0.18
 "TATA/O/E/MIF/94/05/0002","Tata Mid Cap Fund",1.55,0.05,0.0,0.38,1.98,0.53,0.05,0.0,0.21,0.79
 "TATA/O/D/MMF/98/07/0010","Tata Money Market Fund",0.37,0.0,0.0,0.03,0.4,0.15,0.0,0.0,0.03,0.18
-"TATA/O/H/MAA/19/09/0039","Tata Multi Asset Allocation Fund",1.56,0.03,0.01,0.34,1.94,0.44,0.03,0.01,0.16,0.64
+"TATA/O/H/MAA/19/09/0039","Tata Multi Asset Allocation Fund",1.57,0.03,0.01,0.34,1.95,0.44,0.03,0.01,0.16,0.64
 "TATA/O/O/FOD/26/02/0080","Tata Multi Sector Passive FoF",0.51,0.02,0.0,0.11,0.64,0.17,0.02,0.0,0.06,0.25
 "TATA/O/E /MCF/22/10/0053","Tata Multicap Fund",1.63,0.09,0.01,0.46,2.19,0.48,0.09,0.01,0.27,0.85
 "TATA/O/O/OET/18/09/0034","Tata Nifty 50 Exchange Traded Fund",0.0,0.0,0.0,0.0,0.0,0.07,0.0,0.0,0.04,0.11
 "TATA/O/O/EIN/02/11/0014","Tata Nifty 50 Index Fund",0.45,0.0,0.0,0.08,0.53,0.19,0.0,0.0,0.07,0.26
 "TATA/O/O/OIN/24/02/0063","Tata Nifty Auto Index Fund",0.9,0.01,0.0,0.16,1.07,0.4,0.01,0.0,0.12,0.53
 "TATA/O/O/OIN/24/09/0071","Tata Nifty Capital Markets Index Fund",0.9,0.02,0.0,0.27,1.19,0.34,0.02,0.0,0.22,0.58
-"TATA/O/O/OIN/24/02/0062","Tata Nifty Financial Services Index Fund",0.9,0.01,0.0,0.2,1.11,0.36,0.01,0.0,0.15,0.52
+"TATA/O/O/OIN/24/02/0062","Tata Nifty Financial Services Index Fund",0.9,0.01,0.0,0.19,1.1,0.36,0.01,0.0,0.15,0.52
 "TATA/O/O/DIN/22/12/0055","Tata Nifty G-SEC DEC 2026 Index Fund",0.36,0.0,0.0,0.04,0.4,0.14,0.0,0.0,0.03,0.17
 "TATA/O/O /DIN/22/11/0054","Tata Nifty G-SEC DEC 2029 Index Fund",0.38,0.0,0.0,0.04,0.42,0.15,0.0,0.0,0.03,0.18
 "TATA/O/O/FOD/22/03/0048","Tata Nifty India Digital ETF Fund of Fund",0.43,0.01,0.0,0.05,0.49,0.15,0.01,0.0,0.03,0.19
@@ -1987,13 +1987,13 @@
 "TATA/O/D/ONF/19/03/0036","Tata Overnight Fund",0.16,0.0,0.02,0.02,0.2,0.05,0.0,0.02,0.01,0.08
 "TATA/O/E/SEC/15/10/0028","Tata Resources & Energy Fund",1.83,0.05,0.0,0.36,2.24,0.61,0.05,0.0,0.22,0.88
 "TATA/O/S/RET/11/06/0021","Tata Retirement Savings Fund-Conservative Plan",1.83,0.01,0.0,0.32,2.16,0.85,0.01,0.0,0.19,1.05
-"TATA/O/S/RET/11/06/0022","Tata Retirement Savings Fund-Moderate Plan",1.73,0.05,0.0,0.38,2.16,0.58,0.05,0.0,0.2,0.83
-"TATA/O/S/RET/11/06/0023","Tata Retirement Savings Fund-Progressive Plan",1.73,0.05,0.0,0.4,2.18,0.54,0.05,0.0,0.21,0.8
+"TATA/O/S/RET/11/06/0022","Tata Retirement Savings Fund-Moderate Plan",1.73,0.05,0.0,0.38,2.16,0.57,0.05,0.0,0.2,0.82
+"TATA/O/S/RET/11/06/0023","Tata Retirement Savings Fund-Progressive Plan",1.72,0.05,0.0,0.4,2.17,0.54,0.05,0.0,0.21,0.8
 "TATA/O/D/SDF/02/07/0012","Tata Short Term Fund",1.02,0.01,0.0,0.08,1.11,0.3,0.01,0.0,0.06,0.37
 "TATA/O/O/FOD/23/12/0056","Tata Silver ETF Fund of Fund",0.51,0.0,0.0,0.07,0.58,0.18,0.0,0.0,0.04,0.22
 "TATA/O/O/OET/23/12/0059","Tata Silver Exchange Traded Fund",0.0,0.0,0.0,0.0,0.0,0.39,0.0,0.0,0.07,0.46
 "TATA/O/E/SCF/18/08/0033","Tata Small Cap Fund",1.46,0.01,0.0,0.22,1.69,0.42,0.01,0.0,0.1,0.53
-"TATA/O/D/USD/18/11/0035","Tata Ultra Short Term Fund",1.0,0.02,0.0,0.09,1.11,0.26,0.02,0.0,0.05,0.33
+"TATA/O/D/USD/18/11/0035","Tata Ultra Short Term Fund",1.0,0.02,0.0,0.1,1.12,0.26,0.02,0.0,0.05,0.33
 "TATA/O/D/LOW/05/08/0020","Tata Ultra Short to Short Term Fund",0.5,0.02,0.0,0.05,0.57,0.21,0.02,0.0,0.04,0.27
 "TATA/O/E/VAF/04/02/0018","Tata Value Fund",1.51,0.07,0.0,0.39,1.97,0.69,0.07,0.0,0.28,1.04
 "TAUR/O/E/SEC/11/11/0008","Taurus Banking & Financial Services Fund",2.08,0.04,0.0,0.41,2.53,1.43,0.04,0.0,0.33,1.8
