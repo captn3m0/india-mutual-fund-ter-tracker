@@ -708,9 +708,9 @@
 "GROW/O/O/FOD/25/04/0031","Groww Silver ETF FoF",0.45,0.0,0.0,0.07,0.52,0.15,0.0,0.0,0.03,0.18
 "GROW/O/E /SCF/25/10/0051","Groww Small Cap Fund",1.88,0.14,0.01,0.55,2.58,0.46,0.14,0.01,0.37,0.98
 "INDB/O/E/VAF/15/08/0005","Groww Value Fund",2.09,0.15,0.01,0.61,2.86,0.88,0.15,0.01,0.46,1.5
-"HDFC/O/H/AHF/18/03/0034","HDFC Aggressive Hybrid Fund",1.39,0.02,0.0,0.31,1.72,0.89,0.02,0.0,0.22,1.13
+"HDFC/O/H/AHF/18/03/0034","HDFC Aggressive Hybrid Fund",1.39,0.02,0.0,0.3,1.71,0.89,0.02,0.0,0.21,1.12
 "HDFC/O/H/ARB/07/08/0017","HDFC Arbitrage Fund",0.76,0.08,0.06,1.1,2.0,0.34,0.08,0.06,1.03,1.51
-"HDFC/O/H/BAF/18/03/0043","HDFC Balanced Advantage Fund",1.08,0.0,0.0,0.2,1.28,0.63,0.0,0.0,0.13,0.76
+"HDFC/O/H/BAF/18/03/0043","HDFC Balanced Advantage Fund",1.08,0.0,0.0,0.2,1.28,0.63,0.0,0.0,0.12,0.75
 "HDFC/O/E/SEC/21/02/0076","HDFC Banking & Financial Services Fund",1.61,0.02,0.0,0.35,1.98,0.76,0.02,0.0,0.2,0.98
 "HDFC/O/D/BPF/14/03/0023","HDFC Banking and PSU Debt Fund",0.58,0.0,0.0,0.1,0.68,0.3,0.0,0.0,0.05,0.35
 "HDFC/O/O/EET/22/10/0111","HDFC BSE 500 ETF",0.25,0.0,0.0,0.07,0.32,0.0,0.0,0.0,0.0,0.0
@@ -724,7 +724,7 @@
 "HDFC/C/D/FTP/26/10/0155","HDFC Charity Fund For Cancer Cure (FEB 2030)",0.03,0.0,0.0,0.01,0.04,0.03,0.0,0.0,0.01,0.04
 "HDFC/O/S/CHI/01/01/0007","HDFC Children's Fund",1.49,0.01,0.0,0.29,1.79,0.83,0.01,0.0,0.18,1.02
 "HDFC/O/H/CHF/03/10/0011","HDFC Conservative Hybrid Fund",1.44,0.01,0.0,0.26,1.71,1.0,0.01,0.0,0.19,1.2
-"HDFC/O/E/THE/23/04/0124","HDFC Consumption Fund",1.91,0.04,0.01,0.45,2.41,1.02,0.04,0.01,0.31,1.38
+"HDFC/O/E/THE/23/04/0124","HDFC Consumption Fund",1.91,0.04,0.01,0.44,2.4,1.02,0.04,0.01,0.31,1.38
 "HDFC/O/D/CBF/18/03/0040","HDFC Corporate Bond Fund",0.53,0.0,0.0,0.1,0.63,0.32,0.0,0.0,0.06,0.38
 "HDFC/O/D/CRF/18/03/0042","HDFC Credit Risk Fund",1.29,0.0,0.0,0.23,1.52,0.89,0.0,0.0,0.16,1.05
 "HDFC/O/O/DIN/25/03/0140","HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.2,0.01,0.0,0.04,0.25,0.07,0.01,0.0,0.01,0.09
@@ -763,7 +763,7 @@
 "HDFC/O/E/THE/22/08/0114","HDFC MNC Fund",2.08,0.1,0.03,0.65,2.86,1.18,0.1,0.03,0.51,1.82
 "HDFC/O/D/MMF/18/03/0033","HDFC Money Market Fund",0.32,0.0,0.0,0.06,0.38,0.19,0.0,0.0,0.03,0.22
 "HDFC/O/H/MAA/18/03/0037","HDFC Multi Asset Allocation Fund",1.57,0.03,0.01,0.41,2.02,0.72,0.03,0.01,0.26,1.02
-"HDFC/O/E/MCF/21/10/0080","HDFC Multi Cap Fund",1.41,0.03,0.01,0.32,1.77,0.7,0.03,0.01,0.2,0.94
+"HDFC/O/E/MCF/21/10/0080","HDFC Multi Cap Fund",1.41,0.03,0.01,0.33,1.78,0.7,0.03,0.01,0.2,0.94
 "HDFC/O/O/FOD/07/06/0016","HDFC Multi-Asset Active FoF",0.95,0.0,0.0,0.17,1.12,0.12,0.0,0.0,0.02,0.14
 "HDFC/O/O/EIN/21/12/0082","HDFC Nifty 100 Equal Weight Index Fund",0.75,0.01,0.0,0.25,1.01,0.36,0.01,0.0,0.19,0.56
 "HDFC/O/O/OET/21/12/0087","HDFC Nifty 100 ETF",0.25,0.0,0.0,0.06,0.31,0.0,0.0,0.0,0.0,0.0
@@ -1447,11 +1447,11 @@
 "MOTO/O/O/OIN/22/03/0037","Motilal Oswal BSE Quality Index Fund",0.9,0.02,0.0,0.26,1.18,0.35,0.02,0.0,0.16,0.53
 "MOTO/O/O/EET/25/10/0086","Motilal Oswal BSE Select IPO ETF",0.45,0.02,0.0,0.21,0.68,0.0,0.0,0.0,0.0,0.0
 "MOTO/O/O/EET/26/03/0091","Motilal Oswal BSE Top 10 Banks ETF",0.1,0.04,0.01,0.54,0.69,0.0,0.0,0.0,0.0,0.0
-"MOTO/O/E/THE/24/06/0053","Motilal Oswal Business Cycle Fund",1.82,0.11,0.01,0.62,2.56,0.88,0.11,0.01,0.45,1.45
+"MOTO/O/E/THE/24/06/0053","Motilal Oswal Business Cycle Fund",1.81,0.11,0.01,0.62,2.55,0.87,0.11,0.01,0.45,1.44
 "MOTO/O/E/THE/25/04/0082","Motilal Oswal Consumption Fund",1.87,0.07,0.01,0.52,2.47,0.51,0.07,0.01,0.27,0.86
 "MOTO/O/E/COF/26/02/0092","Motilal Oswal Contra Fund",2.1,0.3,0.02,1.2,3.62,0.61,0.3,0.02,0.93,1.86
 "MOTO/O/O/FOO/23/07/0042","Motilal Oswal Developed Market Ex US Etfs Overseas Equity Passive FoF",0.48,0.0,0.0,0.09,0.57,0.04,0.0,0.0,0.01,0.05
-"MOTO/O/E/THE/24/07/0057","Motilal Oswal Digital India Fund",1.92,0.1,0.01,0.59,2.62,0.74,0.1,0.01,0.38,1.23
+"MOTO/O/E/THE/24/07/0057","Motilal Oswal Digital India Fund",1.91,0.1,0.01,0.59,2.61,0.73,0.1,0.01,0.38,1.22
 "MOTO/O/O/FOD/25/09/0088","Motilal Oswal Diversified Equity Flexicap Passive Fund of Funds",0.58,0.0,0.0,0.11,0.69,0.09,0.0,0.0,0.02,0.11
 "MOTO/O/E/ELS/14/12/0008","Motilal Oswal ELSS Tax Saver Fund",1.6,0.06,0.0,0.43,2.09,0.59,0.06,0.0,0.25,0.9
 "MOTO/O/E/SEC/25/12/0089","Motilal Oswal Financial Services Fund",2.1,0.12,0.01,0.71,2.94,0.78,0.12,0.01,0.48,1.39
@@ -1462,11 +1462,11 @@
 "MOTO/O/E/THE/24/12/0068","Motilal Oswal Infrastructure Fund",2.1,0.14,0.01,0.78,3.03,0.76,0.14,0.01,0.54,1.45
 "MOTO/O/E/THE/24/11/0065","Motilal Oswal Innovation Opportunities Fund",1.94,0.14,0.01,0.73,2.82,0.66,0.14,0.01,0.5,1.31
 "MOTO/O/E/LMF/19/03/0013","Motilal Oswal Large and Midcap Fund",1.4,0.05,0.0,0.39,1.84,0.61,0.05,0.0,0.24,0.9
-"MOTO/O/E/LCF/23/12/0045","Motilal Oswal Large Cap Fund",1.66,0.06,0.0,0.43,2.15,0.67,0.06,0.0,0.25,0.98
+"MOTO/O/E/LCF/23/12/0045","Motilal Oswal Large Cap Fund",1.66,0.06,0.0,0.43,2.15,0.66,0.06,0.0,0.25,0.97
 "MOTO/O/D/LIF/18/11/0012","Motilal Oswal Liquid Fund",0.35,0.0,0.0,0.06,0.41,0.17,0.0,0.0,0.03,0.2
 "MOTO/O/E/THE/24/06/0052","Motilal Oswal Manufacturing Fund",2.04,0.2,0.02,0.94,3.2,0.85,0.2,0.02,0.72,1.79
 "MOTO/O/E/MIF/14/01/0006","Motilal Oswal Midcap Fund",1.27,0.04,0.0,0.31,1.62,0.65,0.04,0.0,0.2,0.89
-"MOTO/O/H/FOD/26/07/0102","Motilal Oswal Multi Asset - Omni Fund of Funds",0.9,0.03,0.02,0.32,1.27,0.02,0.03,0.02,0.16,0.23
+"MOTO/O/H/FOD/26/07/0102","Motilal Oswal Multi Asset - Omni Fund of Funds",1.25,0.03,0.02,0.38,1.68,0.1,0.03,0.02,0.18,0.33
 "MOTO/O/O/FOD/20/09/0023","Motilal Oswal Multi Asset Passive Fund of Fund",0.5,0.08,0.02,0.16,0.76,0.09,0.08,0.02,0.09,0.28
 "MOTO/O/E/MCF/23/12/0048","Motilal Oswal Multi Cap Fund",1.59,0.12,0.01,0.6,2.32,0.6,0.12,0.01,0.43,1.16
 "MOTO/O/O /FOD/26/01/0090","Motilal Oswal Multi Factor Passive Fund of Funds",0.57,0.01,0.0,0.12,0.7,0.05,0.01,0.0,0.03,0.09
