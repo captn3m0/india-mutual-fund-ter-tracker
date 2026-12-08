@@ -602,7 +602,7 @@
 "EDEL/O/D/ONF/19/03/0024","Edelweiss Overnight Fund",0.1,0.0,0.04,0.02,0.16,0.06,0.0,0.04,0.01,0.11
 "EDEL/O/E/OES/17/12/0021","Edelweiss Recently Listed IPO Fund",1.83,0.14,0.01,0.64,2.62,0.78,0.14,0.01,0.46,1.39
 "EDEL/O/O/OET/23/10/0057","Edelweiss Silver ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
-"EDEL/O/O/FOD/25/11/0077","Edelweiss Silver ETF Fund of Fund",0.48,0.0,0.0,0.08,0.56,0.1,0.0,0.0,0.03,0.13
+"EDEL/O/O/FOD/25/11/0077","Edelweiss Silver ETF Fund of Fund",0.48,0.0,0.0,0.08,0.56,0.09,0.0,0.0,0.03,0.12
 "EDEL/O/E/SCF/18/08/0022","Edelweiss Small Cap Fund",1.54,0.04,0.0,0.37,1.95,0.43,0.04,0.0,0.17,0.64
 "EDEL/O/E/THE/23/11/0058","Edelweiss Technology Fund",1.99,0.03,0.0,0.38,2.4,0.64,0.03,0.0,0.16,0.83
 "EDEL/O/D/UST/26/07/0085","Edelweiss Ultra Short Term Fund",0.55,0.01,0.0,0.1,0.66,0.15,0.01,0.0,0.02,0.18
@@ -1672,7 +1672,7 @@
 "PPFA/O/E/FCF/13/04/0001","Parag Parikh Flexi Cap Fund",1.04,0.01,0.0,0.24,1.29,0.52,0.01,0.0,0.15,0.68
 "PPFA/O/E/LCF/25/11/0007","Parag Parikh Large Cap Fund",0.48,0.02,0.0,0.2,0.7,0.14,0.02,0.0,0.14,0.3
 "PPFA/O/D/LIF/18/04/0002","Parag Parikh Liquid Fund",0.17,0.0,0.01,0.03,0.21,0.09,0.0,0.01,0.01,0.11
-"PGIM/O/H/AHF/04/01/0006","PGIM India Aggressive Hybrid Equity Fund",2.1,0.03,0.0,0.44,2.57,0.85,0.03,0.0,0.22,1.1
+"PGIM/O/H/AHF/04/01/0006","PGIM India Aggressive Hybrid Equity Fund",2.09,0.03,0.0,0.44,2.56,0.85,0.03,0.0,0.22,1.1
 "PGIM/O/H/ARB/14/06/0016","PGIM India Arbitrage Fund",0.89,0.12,0.04,0.96,2.01,0.31,0.12,0.04,0.85,1.32
 "PGIM/O/H/BAF/20/09/0022","PGIM India Balanced Advantage Fund",2.04,0.05,0.0,0.46,2.55,0.68,0.05,0.0,0.22,0.95
 "PGIM/O/D/CBF/02/12/0002","PGIM India Corporate Bond Fund",0.88,0.0,0.01,0.16,1.05,0.31,0.0,0.01,0.05,0.37
@@ -1691,7 +1691,7 @@
 "PGIM/O/D/LIF/02/12/0001","PGIM India Liquid Fund",0.19,0.0,0.0,0.03,0.22,0.1,0.0,0.0,0.01,0.11
 "PGIM/O/E/MIF/13/08/0014","PGIM India Midcap Fund",1.48,0.08,0.0,0.41,1.97,0.49,0.08,0.0,0.23,0.8
 "PGIM/O/D/MMF/19/12/0021","PGIM India Money Market Fund",0.33,0.0,0.0,0.06,0.39,0.15,0.0,0.0,0.02,0.17
-"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",1.99,0.06,0.01,0.51,2.57,0.51,0.06,0.01,0.25,0.83
+"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",1.99,0.06,0.01,0.52,2.58,0.51,0.06,0.01,0.25,0.83
 "PGIM/O/E/MCF/24/07/0028","PGIM India Multi Cap Fund",2.09,0.05,0.0,0.46,2.6,0.6,0.05,0.0,0.19,0.84
 "PGIM/O/D/ONF/19/02/0020","PGIM India Overnight Fund",0.14,0.0,0.03,0.03,0.2,0.12,0.0,0.03,0.03,0.18
 "PGIM/O/S/RET/23/09/0027","PGIM India Retirement Fund",2.1,0.04,0.0,0.44,2.58,0.86,0.04,0.0,0.22,1.12
