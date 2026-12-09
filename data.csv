@@ -171,10 +171,10 @@
 "AXIS/O/O/FOO/20/02/0043","Axis Greater China Equity Fund of Fund",1.35,0.0,0.0,0.24,1.59,0.5,0.0,0.0,0.09,0.59
 "AXIS/O/O/FOD/19/07/0041","Axis Income Plus Arbitrage Omni FoF",0.45,0.0,0.0,0.09,0.54,0.05,0.0,0.0,0.01,0.06
 "AXIS/O/O/FOD/25/09/0101","Axis Income Plus Arbitrage Passive FoF",0.35,0.0,0.0,0.06,0.41,0.05,0.0,0.0,0.01,0.06
-"AXIS/O/E/THE/23/09/0079","Axis India Manufacturing Fund",1.58,0.06,0.0,0.39,2.03,0.6,0.06,0.0,0.23,0.89
+"AXIS/O/E/THE/23/09/0079","Axis India Manufacturing Fund",1.57,0.06,0.0,0.39,2.02,0.59,0.06,0.0,0.23,0.88
 "AXIS/O/E/THE/20/07/0046","Axis Innovation Fund",1.82,0.06,0.0,0.41,2.29,1.01,0.06,0.0,0.27,1.34
 "AXIS/O/E/LMF/18/05/0028","Axis Large & Mid Cap Fund",1.42,0.06,0.0,0.35,1.83,0.53,0.06,0.0,0.2,0.79
-"AXIS/O/E/LCF/09/10/0003","Axis Large Cap Fund",1.33,0.05,0.0,0.34,1.72,0.62,0.05,0.0,0.22,0.89
+"AXIS/O/E/LCF/09/10/0003","Axis Large Cap Fund",1.32,0.05,0.0,0.34,1.71,0.61,0.05,0.0,0.22,0.88
 "AXIS/O/D/LIF/09/09/0002","Axis Liquid Fund",0.22,0.0,0.0,0.04,0.26,0.13,0.0,0.0,0.02,0.15
 "AXIS/O/D/LON/22/11/0068","Axis Long Term Fund",0.66,0.0,0.0,0.11,0.77,0.28,0.0,0.0,0.05,0.33
 "AXIS/O/D/MDF/11/09/0012","Axis Medium Term Fund",1.12,0.0,0.0,0.2,1.32,0.6,0.0,0.0,0.11,0.71
@@ -184,7 +184,7 @@
 "AXIS/O/H/MAA/10/05/0007","Axis Multi Asset Allocation Fund",1.58,0.14,0.0,0.53,2.25,0.66,0.14,0.0,0.39,1.19
 "AXIS/O/O/FOD/21/07/0056","Axis Multi Factor Passive FoF",0.55,0.0,0.0,0.1,0.65,0.05,0.0,0.0,0.01,0.06
 "AXIS/O/O/FOD/25/09/0102","Axis Multi-Asset Omni FoF",1.04,0.01,0.0,0.18,1.23,0.12,0.01,0.0,0.03,0.16
-"AXIS/O/E/MCF/21/09/0058","Axis Multicap Fund",1.46,0.08,0.0,0.41,1.95,0.57,0.08,0.0,0.26,0.91
+"AXIS/O/E/MCF/21/09/0058","Axis Multicap Fund",1.46,0.08,0.0,0.4,1.94,0.57,0.08,0.0,0.26,0.91
 "AXIS/O/O/FOO/22/09/0066","Axis NASDAQ 100 US Specific Equity Passive FoF",0.54,0.0,0.0,0.09,0.63,0.25,0.0,0.0,0.04,0.29
 "AXIS/O/O/EIN/19/07/0040","Axis Nifty 100 Index Fund",0.79,0.01,0.0,0.17,0.97,0.18,0.01,0.0,0.06,0.25
 "AXIS/O/O/EET/17/01/0022","Axis Nifty 50 ETF",0.03,0.01,0.0,0.08,0.12,0.0,0.0,0.0,0.0,0.0
@@ -251,7 +251,7 @@
 "BFAM/O/D /LOW/25/12/0023","Bajaj Finserv Ultra Short to Short Term Fund",0.85,0.02,0.0,0.15,1.02,0.19,0.02,0.0,0.03,0.24
 "BNDN/O/D/GTN/02/02/0005","Bandhan 10 Year Constant Maturity Gilt Fund",0.41,0.0,0.0,0.07,0.48,0.22,0.0,0.0,0.04,0.26
 "BNDN/O/H/AHF/16/11/0030","Bandhan Aggressive Hybrid Fund",1.66,0.1,0.01,0.45,2.22,0.51,0.1,0.01,0.27,0.89
-"BNDN/O/O/FOD/09/11/0019","Bandhan Aggressive Hybrid Passive FoF",0.27,0.0,0.0,0.08,0.35,0.04,0.0,0.0,0.03,0.07
+"BNDN/O/O/FOD/09/11/0019","Bandhan Aggressive Hybrid Passive FoF",0.27,0.0,0.0,0.08,0.35,0.05,0.0,0.0,0.03,0.08
 "BNDN/O/H/ARB/06/11/0015","Bandhan Arbitrage Fund",0.9,0.14,0.05,1.22,2.31,0.28,0.14,0.05,1.12,1.59
 "BNDN/O/H/BAF/14/04/0026","Bandhan Balanced Advantage Fund",1.73,0.07,0.01,0.49,2.3,0.7,0.07,0.01,0.32,1.1
 "BNDN/O/D/BPF/12/10/0025","Bandhan Banking and PSU Debt Fund",0.58,0.01,0.0,0.1,0.69,0.33,0.01,0.0,0.06,0.4
@@ -287,16 +287,16 @@
 "BNDN/O/E/SEC/10/09/0024","Bandhan Infrastructure Fund",1.83,0.04,0.0,0.38,2.25,0.83,0.04,0.0,0.22,1.09
 "BNDN/O/E /THE/24/02/0071","Bandhan Innovation Fund",1.64,0.11,0.01,0.49,2.25,0.51,0.11,0.01,0.31,0.94
 "BNDN/O/E/LMF/05/06/0010","Bandhan Large & Mid Cap Fund",1.39,0.19,0.01,0.63,2.22,0.45,0.19,0.01,0.47,1.12
-"BNDN/O/E/LCF/06/02/0014","Bandhan Large Cap Fund",1.71,0.06,0.0,0.41,2.18,0.74,0.06,0.0,0.26,1.06
+"BNDN/O/E/LCF/06/02/0014","Bandhan Large Cap Fund",1.72,0.06,0.0,0.41,2.19,0.75,0.06,0.0,0.26,1.07
 "BNDN/O/D/LIF/01/07/0003","Bandhan Liquid Fund",0.2,0.0,0.0,0.03,0.23,0.06,0.0,0.0,0.01,0.07
 "BNDN/O/D/LON/24/02/0070","Bandhan Long Term Fund",0.59,0.0,0.0,0.1,0.69,0.24,0.0,0.0,0.04,0.28
 "BNDN/O/D/MDF/03/06/0008","Bandhan Medium Term Fund",1.15,0.01,0.0,0.2,1.36,0.55,0.01,0.0,0.1,0.66
 "BNDN/O/D/MLD/00/06/0001","Bandhan Medium to Long Term Fund",1.63,0.01,0.01,0.29,1.94,0.81,0.01,0.01,0.15,0.98
-"BNDN/O/E/MIF/21/10/0050","Bandhan Mid Cap Fund",1.69,0.05,0.0,0.36,2.1,0.55,0.05,0.0,0.19,0.79
+"BNDN/O/E/MIF/21/10/0050","Bandhan Mid Cap Fund",1.68,0.05,0.0,0.36,2.09,0.54,0.05,0.0,0.19,0.78
 "BNDN/O/D/MMF/02/10/0007","Bandhan Money Market Fund",0.3,0.01,0.0,0.05,0.36,0.09,0.01,0.0,0.01,0.11
 "BNDN/O/H/MAA/23/12/0068","Bandhan Multi Asset Allocation Fund",1.56,0.08,0.01,0.5,2.15,0.47,0.08,0.01,0.31,0.87
 "BNDN/O/E/MCF/21/09/0048","Bandhan Multi Cap Fund",1.67,0.09,0.0,0.45,2.21,0.57,0.09,0.0,0.28,0.94
-"BNDN/O/O/FOD/09/11/0021","Bandhan Multi-Asset Passive FoF",0.49,0.0,0.0,0.09,0.58,0.04,0.0,0.0,0.03,0.07
+"BNDN/O/O/FOD/09/11/0021","Bandhan Multi-Asset Passive FoF",0.3,0.0,0.0,0.09,0.39,0.03,0.0,0.0,0.03,0.06
 "BNDN/O/E/THE/25/05/0085","Bandhan Multi-Factor Fund",2.07,0.4,0.04,1.69,4.2,0.82,0.4,0.04,1.51,2.77
 "BNDN/O/O/EIN/21/12/0049","Bandhan Nifty 100 Index Fund",0.53,0.01,0.0,0.17,0.71,0.1,0.01,0.0,0.1,0.21
 "BNDN/O/E/EIN/24/08/0079","Bandhan Nifty 200 Quality 30 Index Fund",0.87,0.01,0.0,0.27,1.15,0.31,0.01,0.0,0.19,0.51
@@ -325,7 +325,7 @@
 "BNDN/O/D/LOW/05/07/0012","Bandhan Ultra Short to Short Term Fund",0.56,0.03,0.0,0.1,0.69,0.29,0.03,0.0,0.06,0.38
 "BNDN/O/O/FOO/21/06/0047","Bandhan US Specific Equity Active FoF",1.36,0.0,0.0,0.23,1.59,0.53,0.0,0.0,0.09,0.62
 "BNDN/O/D/OIN/23/02/0061","Bandhan US Treasury Bond 0-1 Year Specific Debt Passive FoF",0.13,0.01,0.0,0.02,0.16,0.08,0.01,0.0,0.01,0.1
-"BNDN/O/E/VAF/08/01/0016","Bandhan Value Fund",1.49,0.06,0.0,0.39,1.94,0.62,0.06,0.0,0.24,0.92
+"BNDN/O/E/VAF/08/01/0016","Bandhan Value Fund",1.5,0.06,0.0,0.39,1.95,0.63,0.06,0.0,0.24,0.93
 "BOIA/O/H/BHF/16/04/0010","Bank of India Aggressive Hybrid Fund",1.71,0.07,0.0,0.43,2.21,0.53,0.07,0.0,0.22,0.82
 "BOIA/O/H/ARB/18/05/0012","Bank of India Arbitrage Fund",0.88,0.4,0.17,1.33,2.78,0.29,0.4,0.17,1.23,2.09
 "BOIA/O/H/BAF/14/01/0008","Bank of India Balanced Advantage Fund",2.1,0.05,0.02,0.49,2.66,1.01,0.05,0.02,0.3,1.38
