@@ -5,7 +5,7 @@ csv-diff==1.2
 decorator==5.3.2
 dictdiffer==0.10.0
 et-xmlfile==2.0.0
-idna==3.20
+idna==3.21
 iniconfig==2.3.1
 Mastodon.py==2.4.0
 openpyxl==3.1.5
