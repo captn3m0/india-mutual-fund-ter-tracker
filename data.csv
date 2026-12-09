@@ -1302,7 +1302,7 @@
 "ULIS Scheme code not Alloted","LIC MF Unit Linked Insurance Scheme (ULIS)",2.1,0.14,0.01,0.57,2.82,1.19,0.14,0.01,0.49,1.83
 "LICM/O/E/VAF/18/06/0020","LIC MF Value Fund",2.1,0.26,0.01,0.88,3.25,0.86,0.26,0.01,0.68,1.81
 "MAHM/O/H /AHF/19/01/0010","Mahindra Manulife Aggressive Hybrid Fund",1.66,0.09,0.01,0.41,2.17,0.48,0.09,0.01,0.26,0.84
-"MAHM/O/H /ARB/20/07/0015","Mahindra Manulife Arbitrage Fund",0.95,0.21,0.0,0.78,1.94,0.3,0.21,0.0,0.67,1.18
+"MAHM/O/H /ARB/20/07/0015","Mahindra Manulife Arbitrage Fund",0.96,0.21,0.0,0.78,1.95,0.31,0.21,0.0,0.67,1.19
 "MAHM/O/O /FOO/21/03/0017","Mahindra Manulife Asia Pacific Reits FoF",1.17,0.0,0.0,0.21,1.38,0.44,0.0,0.0,0.08,0.52
 "MAHM/O/H /BAF/21/11/0019","Mahindra Manulife Balanced Advantage Fund",1.95,0.04,0.0,0.39,2.38,0.61,0.04,0.0,0.18,0.83
 "MAHM/O/E /THE/23/06/0021","Mahindra Manulife Business Cycle Fund",1.85,0.11,0.01,0.49,2.46,0.56,0.11,0.01,0.31,0.99
@@ -1320,7 +1320,7 @@
 "MAHM/O/E/THE/24/04/0023","Mahindra Manulife Manufacturing Fund",2.05,0.07,0.0,0.44,2.56,0.79,0.07,0.0,0.28,1.14
 "MAHM/O/E /MIF/17/11/0006","Mahindra Manulife Mid Cap Fund",1.59,0.08,0.0,0.4,2.07,0.49,0.08,0.0,0.24,0.81
 "MAHM/O/H/MAA/23/11/0022","Mahindra Manulife Multi Asset Allocation Fund",1.57,0.04,0.0,0.3,1.91,0.42,0.04,0.0,0.14,0.6
-"MAHM/O/E /MCF/17/01/0005","Mahindra Manulife Multi Cap Fund",1.53,0.13,0.01,0.49,2.16,0.46,0.13,0.01,0.33,0.93
+"MAHM/O/E /MCF/17/01/0005","Mahindra Manulife Multi Cap Fund",1.52,0.13,0.01,0.49,2.15,0.45,0.13,0.01,0.33,0.92
 "MAHM/O/D /ONF/19/02/0011","Mahindra Manulife Overnight Fund",0.14,0.0,0.03,0.03,0.2,0.06,0.0,0.03,0.01,0.1
 "MAHM/O/D /SDF/20/11/0016","Mahindra Manulife Short Term Fund",1.09,0.01,0.0,0.14,1.24,0.27,0.01,0.0,0.05,0.33
 "MAHM/O/E/SCF/22/07/0020","Mahindra Manulife Small Cap Fund",1.58,0.11,0.01,0.45,2.15,0.47,0.11,0.01,0.29,0.88
@@ -1899,11 +1899,11 @@
 "SUND/O/D/CBF/04/12/0014","Sundaram Corporate Bond Fund",0.47,0.01,0.0,0.08,0.56,0.27,0.01,0.0,0.05,0.33
 "SUND/O/E/DYF/04/08/0012","Sundaram Dividend Yield Fund (Formerly Known as Principal Dividend Yield Fund)",2.0,0.03,0.0,0.4,2.43,1.01,0.03,0.0,0.23,1.27
 "SUND/O/H/BAF/10/09/0024","Sundaram Dynamic Asset Allocation Fund (Formerly Known as Sundaram Balanced Advantage Fund)",1.79,0.11,0.01,0.6,2.51,0.58,0.11,0.01,0.4,1.1
-"SUND/O/E/ELS/95/12/0001","Sundaram ELSS Tax Saver Fund",1.85,0.04,0.0,0.4,2.29,1.32,0.04,0.0,0.32,1.68
+"SUND/O/E/ELS/95/12/0001","Sundaram ELSS Tax Saver Fund",1.84,0.04,0.0,0.4,2.28,1.32,0.04,0.0,0.32,1.68
 "SUND/O/H/ESF/02/01/0008","Sundaram Equity Savings Fund (Formerly Known as Principal Equity Savings Fund)",1.96,0.13,0.02,0.74,2.85,0.7,0.13,0.02,0.52,1.37
 "SUND/O/E/SEC/08/03/0022","Sundaram Financial Services Opportunities Fund",1.79,0.04,0.0,0.39,2.22,0.67,0.04,0.0,0.21,0.92
 "SUND/O/E/FCF/22/07/0052","Sundaram Flexicap Fund",1.77,0.04,0.0,0.36,2.17,0.63,0.04,0.0,0.19,0.86
-"SUND/O/E/FOC/05/05/0016","Sundaram Focused Fund (Formerly Known as Principal Focused Multicap Fund)",1.89,0.02,0.0,0.38,2.29,1.04,0.02,0.0,0.24,1.3
+"SUND/O/E/FOC/05/05/0016","Sundaram Focused Fund (Formerly Known as Principal Focused Multicap Fund)",1.89,0.02,0.0,0.38,2.29,1.04,0.02,0.0,0.23,1.29
 "SUND/O/O/FOO/07/07/0020","Sundaram Global Brand Theme-Equity Active FoF",2.09,0.0,0.0,0.24,2.33,1.29,0.0,0.0,0.1,1.39
 "SUND/O/O/FOD/25/09/0056","Sundaram Income Plus Arbitrage Active FoF",0.57,0.0,0.0,0.07,0.64,0.29,0.0,0.0,0.02,0.31
 "SUND/O/E/THE/05/06/0017","Sundaram Infrastructure Advantage Fund (Erstwhile Sundaram Capex Opportunities)",1.95,0.01,0.0,0.36,2.32,1.46,0.01,0.0,0.29,1.76
