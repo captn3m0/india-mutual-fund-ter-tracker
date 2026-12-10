@@ -551,7 +551,7 @@
 "EDEL/O/O/EET/26/07/0083","Edelweiss BSE Largemid (60:40) Stable Dividend 50 ETF",0.14,0.02,0.01,0.51,0.68,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/EET/25/09/0074","Edelweiss BSE SENSEX ETF",0.07,0.0,0.0,0.04,0.11,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/OET/26/07/0082","Edelweiss BSE Top 10 Bank ETF",0.1,0.05,0.03,1.12,1.3,0.0,0.0,0.0,0.0,0.0
-"EDEL/O/E/THE/24/01/0060","Edelweiss Business Cycle Fund",1.83,0.17,0.01,0.69,2.7,0.57,0.17,0.01,0.49,1.24
+"EDEL/O/E/THE/24/01/0060","Edelweiss Business Cycle Fund",1.84,0.17,0.01,0.69,2.71,0.57,0.17,0.01,0.49,1.24
 "EDEL/O/E/THE/24/11/0066","Edelweiss Consumption Fund",2.1,0.05,0.0,0.45,2.6,0.71,0.05,0.0,0.22,0.98
 "EDEL/O/O/DIN/22/09/0044","Edelweiss CRISIL IBX 50:50 Gilt Plus SDL April 2037 Index Fund",0.42,0.0,0.0,0.07,0.49,0.18,0.0,0.0,0.03,0.21
 "EDEL/O/O/DIN/22/09/0045","Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund",0.37,0.0,0.0,0.07,0.44,0.17,0.0,0.0,0.03,0.2
@@ -565,7 +565,7 @@
 "EDEL/O/O/FOO/13/11/0014","Edelweiss Europe Dynamic Equity Offshore Fund",1.17,0.0,0.0,0.2,1.37,0.61,0.0,0.0,0.11,0.72
 "EDEL/O/E/SEC/25/11/0078","Edelweiss Financial Services Fund",2.1,0.05,0.0,0.45,2.6,0.71,0.05,0.0,0.23,0.99
 "EDEL/O/E/FCF/14/10/0018","Edelweiss Flexi Cap Fund",1.63,0.06,0.01,0.44,2.14,0.43,0.06,0.01,0.23,0.73
-"EDEL/O/E/FOC/21/12/0042","Edelweiss Focused Fund",1.91,0.02,0.0,0.37,2.3,0.66,0.02,0.0,0.15,0.83
+"EDEL/O/E/FOC/21/12/0042","Edelweiss Focused Fund",1.92,0.02,0.0,0.37,2.31,0.66,0.02,0.0,0.16,0.84
 "EDEL/O/D/GIL/13/08/0012","Edelweiss Gilt Fund",0.96,0.0,0.01,0.17,1.14,0.42,0.0,0.01,0.07,0.5
 "EDEL/O/O/FOD/22/06/0043","Edelweiss Gold and Silver ETF FoF",0.48,0.0,0.0,0.08,0.56,0.14,0.0,0.0,0.03,0.17
 "EDEL/O/O/OET/23/10/0056","Edelweiss Gold ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
@@ -1311,17 +1311,17 @@
 "MAHM/O/D /DBF/18/05/0007","Mahindra Manulife Dynamic Term Fund",1.34,0.01,0.0,0.24,1.59,0.34,0.01,0.0,0.07,0.42
 "MAHM/O/E /ELS/16/07/0002","Mahindra Manulife ELSS Tax Saver Fund",1.96,0.08,0.0,0.43,2.47,0.69,0.08,0.0,0.27,1.04
 "MAHM/O/H /ESF/16/10/0003","Mahindra Manulife Equity Savings Fund",2.08,0.17,0.0,0.57,2.82,0.76,0.17,0.0,0.37,1.3
-"MAHM/O/E /FCF/21/06/0018","Mahindra Manulife Flexi Cap Fund",1.8,0.11,0.01,0.49,2.41,0.5,0.11,0.01,0.31,0.93
+"MAHM/O/E /FCF/21/06/0018","Mahindra Manulife Flexi Cap Fund",1.81,0.11,0.01,0.49,2.42,0.51,0.11,0.01,0.31,0.94
 "MAHM/O/E /FOC/20/05/0014","Mahindra Manulife Focused Fund",1.76,0.09,0.0,0.46,2.31,0.54,0.09,0.0,0.27,0.9
 "MAHM/O/O/FOD/25/06/0026","Mahindra Manulife Income Plus Arbitrage Active FoF",0.56,0.0,0.0,0.09,0.65,0.16,0.0,0.0,0.03,0.19
 "MAHM/O/E/THE/25/08/0027","Mahindra Manulife Innovation Opportunities Fund",2.1,0.07,0.0,0.45,2.62,0.7,0.07,0.0,0.26,1.03
 "MAHM/O/E /LMF/19/07/0013","Mahindra Manulife Large & Mid Cap Fund",1.67,0.07,0.0,0.4,2.14,0.5,0.07,0.0,0.23,0.8
-"MAHM/O/E /LCF/18/09/0009","Mahindra Manulife Large Cap Fund",2.03,0.08,0.0,0.46,2.57,0.71,0.08,0.0,0.28,1.07
+"MAHM/O/E /LCF/18/09/0009","Mahindra Manulife Large Cap Fund",2.04,0.08,0.0,0.46,2.58,0.72,0.08,0.0,0.28,1.08
 "MAHM/O/D /LIF/16/06/0001","Mahindra Manulife Liquid Fund",0.22,0.0,0.0,0.04,0.26,0.13,0.0,0.0,0.02,0.15
 "MAHM/O/E/THE/24/04/0023","Mahindra Manulife Manufacturing Fund",2.05,0.07,0.0,0.44,2.56,0.79,0.07,0.0,0.28,1.14
 "MAHM/O/E /MIF/17/11/0006","Mahindra Manulife Mid Cap Fund",1.59,0.08,0.0,0.4,2.07,0.49,0.08,0.0,0.24,0.81
 "MAHM/O/H/MAA/23/11/0022","Mahindra Manulife Multi Asset Allocation Fund",1.57,0.04,0.0,0.3,1.91,0.42,0.04,0.0,0.14,0.6
-"MAHM/O/E /MCF/17/01/0005","Mahindra Manulife Multi Cap Fund",1.52,0.13,0.01,0.49,2.15,0.45,0.13,0.01,0.33,0.92
+"MAHM/O/E /MCF/17/01/0005","Mahindra Manulife Multi Cap Fund",1.53,0.13,0.01,0.49,2.16,0.46,0.13,0.01,0.33,0.93
 "MAHM/O/D /ONF/19/02/0011","Mahindra Manulife Overnight Fund",0.14,0.0,0.03,0.03,0.2,0.06,0.0,0.03,0.01,0.1
 "MAHM/O/D /SDF/20/11/0016","Mahindra Manulife Short Term Fund",1.09,0.01,0.0,0.14,1.24,0.27,0.01,0.0,0.05,0.33
 "MAHM/O/E/SCF/22/07/0020","Mahindra Manulife Small Cap Fund",1.58,0.11,0.01,0.45,2.15,0.47,0.11,0.01,0.29,0.88
@@ -1682,7 +1682,7 @@
 "PGIM/O/E/ELS/15/05/0017","PGIM India ELSS Tax Saver Fund",2.03,0.06,0.0,0.47,2.56,0.75,0.06,0.0,0.24,1.05
 "PGIM/O/O/FOO/07/07/0009","PGIM India Emerging Markets Equity Fund of Fund",1.35,0.0,0.0,0.24,1.59,0.47,0.0,0.0,0.08,0.55
 "PGIM/O/H/ESF/04/01/0007","PGIM India Equity Savings Fund",1.1,0.08,0.02,0.55,1.75,0.56,0.08,0.02,0.45,1.11
-"PGIM/O/E/FCF/13/12/0015","PGIM India Flexi Cap Fund",1.56,0.08,0.0,0.44,2.08,0.49,0.08,0.0,0.24,0.81
+"PGIM/O/E/FCF/13/12/0015","PGIM India Flexi Cap Fund",1.56,0.08,0.0,0.44,2.08,0.49,0.08,0.0,0.25,0.82
 "PGIM/O/D/GIL/08/09/0010","PGIM India Gilt Fund",1.25,0.0,0.02,0.22,1.49,0.45,0.0,0.02,0.08,0.55
 "PGIM/O/O/FOO/10/02/0011","PGIM India Global Equity Opportunities Fund of Fund",1.27,0.0,0.0,0.22,1.49,0.48,0.0,0.0,0.08,0.56
 "PGIM/O/O/FOO/21/09/0024","PGIM India Global Select Real Estate Securities Fund of Fund",1.37,0.0,0.01,0.24,1.62,0.67,0.0,0.01,0.12,0.8
@@ -1692,7 +1692,7 @@
 "PGIM/O/D/LIF/02/12/0001","PGIM India Liquid Fund",0.19,0.0,0.0,0.03,0.22,0.1,0.0,0.0,0.01,0.11
 "PGIM/O/E/MIF/13/08/0014","PGIM India Midcap Fund",1.48,0.08,0.0,0.41,1.97,0.49,0.08,0.0,0.23,0.8
 "PGIM/O/D/MMF/19/12/0021","PGIM India Money Market Fund",0.33,0.0,0.0,0.06,0.39,0.15,0.0,0.0,0.02,0.17
-"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",1.99,0.06,0.01,0.52,2.58,0.51,0.06,0.01,0.25,0.83
+"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",1.99,0.06,0.01,0.51,2.57,0.51,0.06,0.01,0.25,0.83
 "PGIM/O/E/MCF/24/07/0028","PGIM India Multi Cap Fund",2.09,0.05,0.0,0.46,2.6,0.6,0.05,0.0,0.19,0.84
 "PGIM/O/D/ONF/19/02/0020","PGIM India Overnight Fund",0.14,0.0,0.03,0.03,0.2,0.12,0.0,0.03,0.03,0.18
 "PGIM/O/S/RET/23/09/0027","PGIM India Retirement Fund",2.1,0.04,0.0,0.44,2.58,0.86,0.04,0.0,0.22,1.12
