@@ -567,7 +567,7 @@
 "EDEL/O/O/FOO/13/11/0014","Edelweiss Europe Dynamic Equity Offshore Fund",1.17,0.0,0.0,0.2,1.37,0.61,0.0,0.0,0.11,0.72
 "EDEL/O/E/SEC/25/11/0078","Edelweiss Financial Services Fund",2.1,0.05,0.0,0.45,2.6,0.71,0.05,0.0,0.23,0.99
 "EDEL/O/E/FCF/14/10/0018","Edelweiss Flexi Cap Fund",1.63,0.06,0.01,0.44,2.14,0.43,0.06,0.01,0.23,0.73
-"EDEL/O/E/FOC/21/12/0042","Edelweiss Focused Fund",1.92,0.02,0.0,0.37,2.31,0.66,0.02,0.0,0.16,0.84
+"EDEL/O/E/FOC/21/12/0042","Edelweiss Focused Fund",1.91,0.02,0.0,0.37,2.3,0.66,0.02,0.0,0.15,0.83
 "EDEL/O/D/GIL/13/08/0012","Edelweiss Gilt Fund",0.96,0.0,0.01,0.17,1.14,0.42,0.0,0.01,0.07,0.5
 "EDEL/O/O/FOD/22/06/0043","Edelweiss Gold and Silver ETF FoF",0.48,0.0,0.0,0.08,0.56,0.14,0.0,0.0,0.03,0.17
 "EDEL/O/O/OET/23/10/0056","Edelweiss Gold ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
@@ -603,7 +603,7 @@
 "EDEL/O/O/EET/24/09/0063","Edelweiss Nifty500 Multicap Momentum Quality 50 ETF",0.31,0.03,0.01,0.32,0.67,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/EIN/24/09/0062","Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund",0.9,0.02,0.01,0.38,1.31,0.34,0.02,0.01,0.28,0.65
 "EDEL/O/D/ONF/19/03/0024","Edelweiss Overnight Fund",0.1,0.0,0.04,0.02,0.16,0.06,0.0,0.04,0.01,0.11
-"EDEL/O/E/OES/17/12/0021","Edelweiss Recently Listed IPO Fund",1.83,0.14,0.01,0.64,2.62,0.78,0.14,0.01,0.46,1.39
+"EDEL/O/E/OES/17/12/0021","Edelweiss Recently Listed IPO Fund",1.82,0.14,0.01,0.64,2.61,0.78,0.14,0.01,0.46,1.39
 "EDEL/O/O/OET/23/10/0057","Edelweiss Silver ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/FOD/25/11/0077","Edelweiss Silver ETF Fund of Fund",0.48,0.0,0.0,0.08,0.56,0.09,0.0,0.0,0.03,0.12
 "EDEL/O/E/SCF/18/08/0022","Edelweiss Small Cap Fund",1.54,0.04,0.0,0.37,1.95,0.43,0.04,0.0,0.17,0.64
@@ -612,7 +612,7 @@
 "EDEL/O/D/LOW/25/02/0068","Edelweiss Ultra Short to Short Term Fund",0.86,0.01,0.0,0.13,1.0,0.21,0.01,0.0,0.03,0.25
 "EDEL/O/O/FOO/19/12/0029","Edelweiss US Technology Equity Fund of Fund",1.31,0.0,0.0,0.23,1.54,0.61,0.0,0.0,0.11,0.72
 "EDEL/O/O/FOO/13/07/0011","Edelweiss US Value Equity Offshore Fund",1.35,0.0,0.0,0.24,1.59,0.69,0.0,0.0,0.12,0.81
-"FTMF/O/E/THE/07/08/0027","Franklin Asian Equity Fund",1.96,0.05,0.07,0.43,2.51,0.87,0.05,0.07,0.25,1.24
+"FTMF/O/E/THE/07/08/0027","Franklin Asian Equity Fund",1.97,0.05,0.07,0.43,2.52,0.88,0.05,0.07,0.25,1.25
 "FTMF/O/E/THE/09/06/0028","Franklin Build India Fund",1.67,0.05,0.0,0.4,2.12,0.8,0.05,0.0,0.27,1.12
 "FTMF/O/H/AHF/00/05/0012","Franklin India Aggressive Hybrid Fund",1.72,0.06,0.0,0.45,2.23,0.75,0.06,0.0,0.29,1.1
 "FTMF/O/H/ARB/24/10/0049","Franklin India Arbitrage Fund",0.89,0.11,0.06,1.03,2.09,0.23,0.11,0.06,0.93,1.33
@@ -1055,7 +1055,7 @@
 "INVM/O/O/FOD/11/06/0021","Invesco India Gold ETF Fund of Fund",0.47,0.01,0.0,0.08,0.56,0.09,0.01,0.0,0.02,0.12
 "INVM/O/O/GET/10/01/0018","Invesco India Gold Exchange Traded Fund",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
 "INVM/O/O/FOD/25/06/0050","Invesco India Income Plus Arbitrage Active Fund of Fund",0.37,0.0,0.0,0.06,0.43,0.03,0.0,0.0,0.01,0.04
-"INVM/O/E/THE/07/08/0011","Invesco India Infrastructure Fund",1.82,0.08,0.0,0.46,2.36,0.78,0.08,0.0,0.3,1.16
+"INVM/O/E/THE/07/08/0011","Invesco India Infrastructure Fund",1.83,0.08,0.0,0.46,2.37,0.79,0.08,0.0,0.3,1.17
 "INVM/O/E/LMF/07/04/0008","Invesco India Large & Mid Cap Fund",1.45,0.05,0.0,0.34,1.84,0.52,0.05,0.0,0.19,0.76
 "INVM/O/E/LCF/09/06/0015","Invesco India Large Cap Fund",1.72,0.04,0.0,0.36,2.12,0.62,0.04,0.0,0.19,0.85
 "INVM/O/D/LIF/06/10/0001","Invesco India Liquid Fund",0.19,0.0,0.0,0.03,0.22,0.13,0.0,0.0,0.02,0.15
@@ -1065,7 +1065,7 @@
 "INVM/O/D/MMF/09/06/0016","Invesco India Money Market Fund",0.36,0.01,0.0,0.06,0.43,0.13,0.01,0.0,0.02,0.16
 "INVM/O/H/MAA/24/09/0047","Invesco India Multi Asset Allocation Fund",1.43,0.01,0.0,0.24,1.68,0.43,0.01,0.0,0.1,0.54
 "INVM/O/E/MCF/07/09/0012","Invesco India Multi Cap Fund",1.61,0.06,0.0,0.37,2.04,0.61,0.06,0.0,0.22,0.89
-"INVM/O/O/OET/11/05/0020","Invesco India Nifty 50 Exchange Traded Fund",0.08,0.0,0.0,0.02,0.1,0.0,0.0,0.0,0.0,0.0
+"INVM/O/O/OET/11/05/0020","Invesco India Nifty 50 Exchange Traded Fund",0.09,0.0,0.0,0.02,0.11,0.0,0.0,0.0,0.0,0.0
 "INVM/O/O/EET/26/06/0056","Invesco India Nifty Bank ETF",0.11,0.07,0.02,0.66,0.86,0.0,0.0,0.0,0.0,0.0
 "INVM/O/O/EIN/26/04/0053","Invesco India Nifty Bank Index Fund",0.66,0.04,0.01,0.47,1.18,0.14,0.04,0.01,0.38,0.57
 "INVM/O/O/EIN/26/07/0058","Invesco India Nifty Chemical Index Fund",0.9,0.07,0.02,1.03,2.02,0.25,0.07,0.02,0.91,1.25
