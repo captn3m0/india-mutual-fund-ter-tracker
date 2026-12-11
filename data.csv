@@ -750,19 +750,19 @@
 "HDFC/O/O/GET/10/06/0019","HDFC Gold ETF",0.5,0.0,0.0,0.09,0.59,0.0,0.0,0.0,0.0,0.0
 "HDFC/O/O/FOD/11/09/0020","HDFC Gold ETF Fund of Fund",0.4,0.0,0.0,0.07,0.47,0.17,0.0,0.0,0.03,0.2
 "HDFC/O/O/FOD/26/03/0148","HDFC Gold Silver Passive FoF",0.42,0.0,0.0,0.07,0.49,0.12,0.0,0.0,0.02,0.14
-"HDFC/O/E/THE/17/09/0029","HDFC Housing Opportunities Fund",1.88,0.02,0.0,0.4,2.3,1.14,0.02,0.0,0.27,1.43
+"HDFC/O/E/THE/17/09/0029","HDFC Housing Opportunities Fund",1.89,0.02,0.0,0.4,2.31,1.15,0.02,0.0,0.27,1.44
 "HDFC/O/O/FOD/18/03/0041","HDFC Income Plus Arbitrage Active FoF",0.29,0.0,0.0,0.05,0.34,0.02,0.0,0.0,0.0,0.02
 "HDFC/O/O/FOD/25/10/0146","HDFC Income Plus Arbitrage Omni FoF",0.37,0.0,0.0,0.04,0.41,0.05,0.0,0.0,0.01,0.06
 "HDFC/O/E/THE/08/01/0018","HDFC Infrastructure Fund",1.73,0.04,0.01,0.41,2.19,0.98,0.04,0.01,0.29,1.32
 "HDFC/O/E/THE/25/02/0141","HDFC Innovation Fund",1.65,0.03,0.01,0.39,2.08,0.74,0.03,0.01,0.23,1.01
-"HDFC/O/E/LMF/94/02/0001","HDFC Large & Mid Cap Fund",1.34,0.0,0.0,0.25,1.59,0.75,0.0,0.0,0.15,0.9
+"HDFC/O/E/LMF/94/02/0001","HDFC Large & Mid Cap Fund",1.35,0.0,0.0,0.25,1.6,0.76,0.0,0.0,0.15,0.91
 "HDFC/O/E/LCF/96/10/0004","HDFC Large Cap Fund",1.29,0.01,0.0,0.26,1.56,0.81,0.01,0.0,0.18,1.0
 "HDFC/O/D/LIF/00/10/0006","HDFC Liquid Fund",0.25,0.0,0.0,0.05,0.3,0.17,0.0,0.0,0.03,0.2
 "HDFC/O/D/LON/22/07/0109","HDFC Long Term Fund",0.53,0.0,0.0,0.1,0.63,0.24,0.0,0.0,0.04,0.28
 "HDFC/O/E/THE/24/02/0133","HDFC Manufacturing Fund",1.49,0.02,0.0,0.31,1.82,0.72,0.02,0.0,0.19,0.93
 "HDFC/O/D/MDF/18/03/0035","HDFC Medium Term Fund",1.08,0.0,0.0,0.19,1.27,0.59,0.0,0.0,0.11,0.7
 "HDFC/O/D/MLD/00/07/0005","HDFC Medium to Long Term Fund",1.17,0.0,0.0,0.21,1.38,0.68,0.0,0.0,0.12,0.8
-"HDFC/O/E/MIF/07/04/0015","HDFC Mid Cap Fund",1.08,0.01,0.0,0.21,1.3,0.59,0.01,0.0,0.13,0.73
+"HDFC/O/E/MIF/07/04/0015","HDFC Mid Cap Fund",1.08,0.01,0.0,0.22,1.31,0.59,0.01,0.0,0.13,0.73
 "HDFC/O/E/THE/22/08/0114","HDFC MNC Fund",2.08,0.1,0.03,0.65,2.86,1.18,0.1,0.03,0.51,1.82
 "HDFC/O/D/MMF/18/03/0033","HDFC Money Market Fund",0.32,0.0,0.0,0.06,0.38,0.19,0.0,0.0,0.03,0.22
 "HDFC/O/H/MAA/18/03/0037","HDFC Multi Asset Allocation Fund",1.57,0.03,0.01,0.41,2.02,0.72,0.03,0.01,0.26,1.02
@@ -819,7 +819,7 @@
 "HDFC/O/O/OET/22/03/0092","HDFC Silver ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
 "HDFC/O/O/FOD/22/08/0096","HDFC Silver ETF Fund of Fund",0.47,0.0,0.0,0.09,0.56,0.18,0.0,0.0,0.04,0.22
 "HDFC/O/E/SCF/07/03/0014","HDFC Small Cap Fund",1.29,0.01,0.0,0.25,1.55,0.64,0.01,0.0,0.14,0.79
-"HDFC/O/E/SEC/23/02/0128","HDFC Technology Fund",1.8,0.01,0.0,0.32,2.13,0.9,0.01,0.0,0.18,1.09
+"HDFC/O/E/SEC/23/02/0128","HDFC Technology Fund",1.81,0.01,0.0,0.32,2.14,0.91,0.01,0.0,0.18,1.1
 "HDFC/O/E/THE/23/02/0126","HDFC Transportation and Logistics Fund",1.73,0.03,0.01,0.35,2.12,0.85,0.03,0.01,0.23,1.12
 "HDFC/O/D/USD/18/08/0048","HDFC Ultra Short Term Fund",0.6,0.0,0.0,0.11,0.71,0.33,0.0,0.0,0.06,0.39
 "HDFC/O/D/LOW/18/03/0032","HDFC Ultra Short to Short Term Fund",0.87,0.0,0.0,0.16,1.03,0.39,0.0,0.0,0.07,0.46
@@ -1232,6 +1232,7 @@
 "KOTM/O/O/EET/21/10/0075","Kotak Nifty MNC ETF",0.25,0.0115,0.0019,0.1161,0.3795,0.0,0.0,0.0,0.0,0.0
 "KOTM/O/O/OET/25/09/0158","Kotak Nifty Next 50 ETF",0.06,0.0098,0.0017,0.0679,0.1394,0.0,0.0,0.0,0.0,0.0
 "KOTM/O/O/EIN/20/04/0060","Kotak Nifty Next 50 Index Fund",0.42,0.0184,0.0042,0.2163,0.6589,0.08,0.0184,0.0042,0.16,0.2626
+"KOTM/O/O/EIN/26/08/0173","Kotak Nifty Pharma Index Fund",0.8,0.0,0.0,0.14,0.94,0.25,0.0,0.0,0.05,0.3
 "KOTM/O/O/OET/26/06/0166","Kotak Nifty Private Bank ETF",0.1,0.0153,0.0056,0.2181,0.339,0.0,0.0,0.0,0.0,0.0
 "KOTM/O/O/EET/07/10/0022","Kotak Nifty PSU Bank ETF",0.42,0.0014,0.0003,0.0794,0.5011,0.0,0.0,0.0,0.0,0.0
 "KOTM/O/O/EIN/26/08/0172","Kotak Nifty Realty Index Fund",0.7,0.3605,0.1034,3.6914,4.8553,0.22,0.3605,0.1034,3.6,4.2839
@@ -1306,7 +1307,7 @@
 "ULIS Scheme code not Alloted","LIC MF Unit Linked Insurance Scheme (ULIS)",2.1,0.14,0.01,0.57,2.82,1.19,0.14,0.01,0.49,1.83
 "LICM/O/E/VAF/18/06/0020","LIC MF Value Fund",2.1,0.26,0.01,0.88,3.25,0.86,0.26,0.01,0.68,1.81
 "MAHM/O/H /AHF/19/01/0010","Mahindra Manulife Aggressive Hybrid Fund",1.66,0.09,0.01,0.41,2.17,0.48,0.09,0.01,0.26,0.84
-"MAHM/O/H /ARB/20/07/0015","Mahindra Manulife Arbitrage Fund",0.96,0.21,0.0,0.78,1.95,0.31,0.21,0.0,0.67,1.19
+"MAHM/O/H /ARB/20/07/0015","Mahindra Manulife Arbitrage Fund",0.96,0.21,0.0,0.78,1.95,0.3,0.21,0.0,0.67,1.18
 "MAHM/O/O /FOO/21/03/0017","Mahindra Manulife Asia Pacific Reits FoF",1.17,0.0,0.0,0.21,1.38,0.44,0.0,0.0,0.08,0.52
 "MAHM/O/H /BAF/21/11/0019","Mahindra Manulife Balanced Advantage Fund",1.95,0.04,0.0,0.39,2.38,0.61,0.04,0.0,0.18,0.83
 "MAHM/O/E /THE/23/06/0021","Mahindra Manulife Business Cycle Fund",1.85,0.11,0.01,0.49,2.46,0.56,0.11,0.01,0.31,0.99
@@ -1314,12 +1315,12 @@
 "MAHM/O/D /DBF/18/05/0007","Mahindra Manulife Dynamic Term Fund",1.34,0.01,0.0,0.24,1.59,0.34,0.01,0.0,0.07,0.42
 "MAHM/O/E /ELS/16/07/0002","Mahindra Manulife ELSS Tax Saver Fund",1.96,0.08,0.0,0.43,2.47,0.69,0.08,0.0,0.27,1.04
 "MAHM/O/H /ESF/16/10/0003","Mahindra Manulife Equity Savings Fund",2.08,0.17,0.0,0.57,2.82,0.76,0.17,0.0,0.37,1.3
-"MAHM/O/E /FCF/21/06/0018","Mahindra Manulife Flexi Cap Fund",1.81,0.11,0.01,0.49,2.42,0.51,0.11,0.01,0.31,0.94
+"MAHM/O/E /FCF/21/06/0018","Mahindra Manulife Flexi Cap Fund",1.8,0.11,0.01,0.49,2.41,0.5,0.11,0.01,0.31,0.93
 "MAHM/O/E /FOC/20/05/0014","Mahindra Manulife Focused Fund",1.76,0.09,0.0,0.46,2.31,0.54,0.09,0.0,0.27,0.9
 "MAHM/O/O/FOD/25/06/0026","Mahindra Manulife Income Plus Arbitrage Active FoF",0.56,0.0,0.0,0.09,0.65,0.16,0.0,0.0,0.03,0.19
 "MAHM/O/E/THE/25/08/0027","Mahindra Manulife Innovation Opportunities Fund",2.1,0.07,0.0,0.45,2.62,0.7,0.07,0.0,0.26,1.03
 "MAHM/O/E /LMF/19/07/0013","Mahindra Manulife Large & Mid Cap Fund",1.67,0.07,0.0,0.4,2.14,0.5,0.07,0.0,0.23,0.8
-"MAHM/O/E /LCF/18/09/0009","Mahindra Manulife Large Cap Fund",2.04,0.08,0.0,0.46,2.58,0.72,0.08,0.0,0.28,1.08
+"MAHM/O/E /LCF/18/09/0009","Mahindra Manulife Large Cap Fund",2.03,0.08,0.0,0.46,2.57,0.71,0.08,0.0,0.28,1.07
 "MAHM/O/D /LIF/16/06/0001","Mahindra Manulife Liquid Fund",0.22,0.0,0.0,0.04,0.26,0.13,0.0,0.0,0.02,0.15
 "MAHM/O/E/THE/24/04/0023","Mahindra Manulife Manufacturing Fund",2.05,0.07,0.0,0.44,2.56,0.79,0.07,0.0,0.28,1.14
 "MAHM/O/E /MIF/17/11/0006","Mahindra Manulife Mid Cap Fund",1.59,0.08,0.0,0.4,2.07,0.49,0.08,0.0,0.24,0.81
@@ -2059,7 +2060,7 @@
 "UNIN/O/O/FOD/24/12/0029","Union Gold ETF Fund of Fund",0.48,0.0,0.0,0.09,0.57,0.27,0.0,0.0,0.05,0.32
 "UNIN/O/O/FOD/25/04/0031","Union Income Plus Arbitrage Active FoF",0.49,0.0,0.0,0.09,0.58,0.29,0.0,0.0,0.05,0.34
 "UNIN/O/E/THE/23/02/0023","Union Innovation & Opportunities Fund",1.82,0.04,0.0,0.43,2.29,0.67,0.04,0.0,0.22,0.93
-"UNIN/O/E/LMF/19/09/0014","Union Large & Midcap Fund",1.9,0.08,0.01,0.54,2.53,0.89,0.08,0.01,0.35,1.33
+"UNIN/O/E/LMF/19/09/0014","Union Large & Midcap Fund",1.9,0.08,0.01,0.54,2.53,0.88,0.08,0.01,0.35,1.32
 "UNIN/O/E/LCF/17/04/0006","Union Largecap Fund",2.1,0.03,0.0,0.45,2.58,1.34,0.03,0.0,0.32,1.69
 "UNIN/O/D/LIF/11/06/0002","Union Liquid Fund",0.15,0.0,0.0,0.02,0.17,0.06,0.0,0.0,0.01,0.07
 "UNIN/O/E/MIF/19/12/0016","Union Midcap Fund",1.75,0.08,0.0,0.5,2.33,0.68,0.08,0.0,0.31,1.07
