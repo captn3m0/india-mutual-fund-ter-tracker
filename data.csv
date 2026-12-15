@@ -308,6 +308,7 @@
 "BNDN/O/E/EIN/23/07/0066","Bandhan Nifty Alpha 50 Index Fund",0.87,0.04,0.01,0.41,1.33,0.31,0.04,0.01,0.32,0.68
 "BNDN/O/E/EIN/24/08/0080","Bandhan Nifty Alpha Low Volatility 30 Index Fund",0.89,0.02,0.0,0.31,1.22,0.24,0.02,0.0,0.21,0.47
 "BNDN/O/E/EIN/24/06/0073","Bandhan Nifty Bank Index Fund",0.88,0.01,0.0,0.24,1.13,0.19,0.01,0.0,0.12,0.32
+"BNDN/O/E/EIN/26/08/0093","Bandhan Nifty Commodities Index Fund",0.9,0.0,0.0,0.15,1.05,0.15,0.0,0.0,0.03,0.18
 "BNDN/O/E/EIN/23/07/0064","Bandhan Nifty IT Index Fund",0.88,0.02,0.0,0.27,1.17,0.31,0.02,0.0,0.19,0.52
 "BNDN/O/E/EIN/24/03/0076","Bandhan Nifty Midcap 150 Index Fund",0.82,0.05,0.01,0.48,1.36,0.14,0.05,0.01,0.39,0.59
 "BNDN/O/E /EIN/24/08/0082","Bandhan Nifty Next 50 Index Fund",0.89,0.02,0.0,0.31,1.22,0.21,0.02,0.0,0.21,0.44
@@ -1771,7 +1772,7 @@
 "SBIM/O/D/GTN/01/01/0016","SBI 10 Year Constant Maturity Gilt Fund",0.53,0.0,0.0,0.09,0.62,0.27,0.0,0.0,0.05,0.32
 "SBIM/O/H/AHF/97/12/0002","SBI Aggressive Hybrid Fund",1.11,0.02,0.0,0.25,1.38,0.56,0.02,0.0,0.16,0.74
 "SBIM/O/H/ARB/06/03/0028","SBI Arbitrage Fund",0.76,0.12,0.05,1.05,1.98,0.34,0.12,0.05,0.98,1.49
-"SBIM/O/E/THE/24/01/0178","SBI Automotive Opportunities Fund",1.56,0.04,0.0,0.37,1.97,0.69,0.04,0.0,0.23,0.96
+"SBIM/O/E/THE/24/01/0178","SBI Automotive Opportunities Fund",1.55,0.04,0.0,0.37,1.96,0.68,0.04,0.0,0.23,0.95
 "SBIM/O/H/DAA/21/07/0133","SBI Balanced Advantage Fund",1.28,0.02,0.01,0.34,1.65,0.64,0.02,0.01,0.23,0.9
 "SBIM/O/H/BHF/26/07/0207","SBI Balanced Hybrid Fund",1.51,0.08,0.01,0.52,2.12,0.64,0.08,0.01,0.38,1.11
 "SBIM/O/E/SEC/14/09/0039","SBI Banking & Financial Services Fund",1.47,0.09,0.01,0.59,2.16,0.64,0.09,0.01,0.44,1.18
@@ -1786,7 +1787,7 @@
 "SBIM/O/O/EET/18/06/0052","SBI BSE SENSEX Next 50 ETF",0.2,0.0,0.0,0.08,0.28,0.0,0.0,0.0,0.0,0.0
 "SBIM/O/S/CHI/20/06/0116","SBI Children's Fund - Investment Plan",1.52,0.05,0.0,0.38,1.95,0.71,0.05,0.0,0.25,1.01
 "SBIM/O/S/CHI/01/07/0018","SBI Children's Fund - Savings Plan",1.08,0.01,0.0,0.2,1.29,0.74,0.01,0.0,0.15,0.9
-"SBIM/O/E/SEC/05/06/0024","SBI Comma Fund",1.86,0.03,0.0,0.41,2.3,1.04,0.03,0.0,0.28,1.35
+"SBIM/O/E/SEC/05/06/0024","SBI Comma Fund",1.86,0.03,0.0,0.41,2.3,1.04,0.03,0.0,0.27,1.34
 "SBIM/O/H/CHF/01/04/0017","SBI Conservative Hybrid Fund",1.23,0.01,0.0,0.24,1.48,0.82,0.01,0.0,0.17,1.0
 "SBIM/O/E/THE/99/04/0006","SBI Consumption Opportunities Fund",1.7,0.06,0.01,0.49,2.26,0.8,0.06,0.01,0.33,1.2
 "SBIM/O/E/COF/99/04/0009","SBI Contra Fund",1.25,0.02,0.01,0.32,1.6,0.65,0.02,0.01,0.22,0.9
@@ -1874,7 +1875,7 @@
 "SBIM/O/D/ONF/99/05/0011","SBI Overnight Fund",0.12,0.0,0.01,0.02,0.15,0.07,0.0,0.01,0.01,0.09
 "SBIM/O/E/SEC/10/02/0035","SBI PSU Fund",1.55,0.03,0.0,0.37,1.95,0.72,0.03,0.0,0.23,0.98
 "SBIM/O/E/THE/25/09/0196","SBI Quality Fund",1.67,0.11,0.01,0.63,2.42,0.71,0.11,0.01,0.48,1.31
-"SBIM/O/E/THE/24/06/0185","SBI Quant Fund",1.69,0.04,0.02,0.87,2.62,0.8,0.04,0.02,0.72,1.58
+"SBIM/O/E/THE/24/06/0185","SBI Quant Fund",1.7,0.04,0.02,0.87,2.63,0.81,0.04,0.02,0.72,1.59
 "SBIM/O/S/RET/20/01/0112","SBI Retirement Benefit Fund - Aggressive Hybrid Plan",1.72,0.03,0.0,0.39,2.14,0.9,0.03,0.0,0.25,1.18
 "SBIM/O/S/RET/20/01/0111","SBI Retirement Benefit Fund - Aggressive Plan",1.65,0.03,0.0,0.38,2.06,0.81,0.03,0.0,0.23,1.07
 "SBIM/O/S/RET/20/01/0113","SBI Retirement Benefit Fund - Conservative Hybrid Plan",1.45,0.02,0.0,0.3,1.77,1.02,0.02,0.0,0.23,1.27
