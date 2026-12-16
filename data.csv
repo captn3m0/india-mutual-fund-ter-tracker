@@ -622,7 +622,7 @@
 "FTMF/O/D/BPF/14/01/0030","Franklin India Banking & PSU Debt Fund",0.41,0.01,0.0,0.07,0.49,0.19,0.01,0.0,0.03,0.23
 "FTMF/O/H/CHF/00/09/0014","Franklin India Conservative Hybrid Fund",1.14,0.02,0.0,0.23,1.39,0.64,0.02,0.0,0.15,0.81
 "FTMF/O/D/CBF/97/06/0006","Franklin India Corporate Bond Fund",0.65,0.01,0.0,0.11,0.77,0.21,0.01,0.0,0.04,0.26
-"FTMF/O/E/DYF/06/03/0025","Franklin India Dividend Yield Fund",1.73,0.04,0.02,0.39,2.18,1.01,0.04,0.02,0.28,1.35
+"FTMF/O/E/DYF/06/03/0025","Franklin India Dividend Yield Fund",1.74,0.04,0.02,0.39,2.19,1.02,0.04,0.02,0.28,1.36
 "FTMF/O/O/FOD/03/10/0017","Franklin India Dynamic Asset Allocation Active Fund of Funds",1.53,0.0,0.0,0.27,1.8,0.78,0.0,0.0,0.14,0.92
 "FTMF/O/E/ELS/99/04/0009","Franklin India ELSS Tax Saver Fund",1.56,0.03,0.0,0.31,1.9,0.88,0.03,0.0,0.21,1.12
 "FTMF/O/H/ESF/18/05/0034","Franklin India Equity Savings Fund",1.0,0.07,0.03,0.51,1.61,0.32,0.07,0.03,0.4,0.82
@@ -642,7 +642,7 @@
 "FTMF/O/E/MCF/25/05/0044","Franklin India Multi Cap Fund",1.6,0.13,0.01,0.58,2.32,0.44,0.13,0.01,0.4,0.98
 "FTMF/O/E /THE/25/08/0052","Franklin India Multi-Factor Fund",2.05,0.03,0.01,0.7,2.79,0.59,0.03,0.01,0.5,1.13
 "FTMF/O/O/OIN/00/05/0013","Franklin India NSE Nifty 50 Index Fund",0.55,0.0,0.0,0.13,0.68,0.24,0.0,0.0,0.07,0.31
-"FTMF/O/E/THE/00/02/0011","Franklin India Opportunities Fund",1.5,0.11,0.01,0.51,2.13,0.46,0.11,0.01,0.35,0.93
+"FTMF/O/E/THE/00/02/0011","Franklin India Opportunities Fund",1.51,0.11,0.01,0.51,2.14,0.46,0.11,0.01,0.35,0.93
 "FTMF/O/D/ONF/19/03/0042","Franklin India Overnight Fund",0.1,0.0,0.0,0.01,0.11,0.06,0.0,0.0,0.01,0.07
 "FTMF/O/S/RET/97/03/0005","Franklin India Retirement Fund",1.84,0.03,0.0,0.38,2.25,1.21,0.03,0.0,0.28,1.52
 "FTMF/O/D /STF/26/06/0053","Franklin India Short Term Fund",0.8,0.02,0.0,0.13,0.95,0.26,0.02,0.0,0.05,0.33
@@ -1943,10 +1943,10 @@
 "SUND/O/E/ELS/99/08/0004","Sundaram Value Fund",1.85,0.03,0.0,0.38,2.26,1.4,0.03,0.0,0.31,1.74
 "TATA/O/H/AHF/95/07/0003","Tata Aggressive Hybrid Fund",1.59,0.07,0.01,0.43,2.1,0.73,0.07,0.01,0.29,1.1
 "TATA/O/H/ARB/18/06/0030","Tata Arbitrage Fund",0.91,0.14,0.05,1.1,2.2,0.26,0.14,0.05,1.07,1.52
-"TATA/O/H/BAF/18/07/0031","Tata Balanced Advantage Fund",1.51,0.02,0.0,0.32,1.85,0.51,0.02,0.0,0.18,0.71
+"TATA/O/H/BAF/18/07/0031","Tata Balanced Advantage Fund",1.52,0.02,0.0,0.33,1.87,0.51,0.02,0.0,0.18,0.71
 "TATA/O/E/SEC/15/10/0024","Tata Banking & Financial Services Fund",1.64,0.1,0.01,0.45,2.2,0.49,0.1,0.01,0.31,0.91
 "TATA/O/O/OIN/25/11/0079","Tata BSE Multicap Consumption 50:30:20 Index Fund",0.9,0.02,0.0,0.25,1.17,0.24,0.02,0.0,0.19,0.45
-"TATA/O/O/OIN/25/02/0075","Tata BSE Quality Index Fund",0.9,0.02,0.0,0.25,1.17,0.3,0.02,0.0,0.18,0.5
+"TATA/O/O/OIN/25/02/0075","Tata BSE Quality Index Fund",0.9,0.02,0.0,0.25,1.17,0.29,0.02,0.0,0.18,0.49
 "TATA/O/O/OIN/24/11/0073","Tata BSE Select Business Groups Index Fund",0.9,0.01,0.0,0.15,1.06,0.25,0.01,0.0,0.14,0.4
 "TATA/O/O/EIN/02/11/0015","Tata BSE SENSEX Index Fund",0.51,0.0,0.0,0.07,0.58,0.27,0.0,0.0,0.06,0.33
 "TATA/O/E/THE/21/06/0045","Tata Business Cycle Fund",1.71,0.06,0.0,0.42,2.19,0.63,0.06,0.0,0.25,0.94
@@ -1960,7 +1960,7 @@
 "TATA/O/E/FCF/18/05/0029","Tata Flexi Cap Fund",1.63,0.06,0.0,0.41,2.1,0.58,0.06,0.0,0.24,0.88
 "TATA/O/D/FLF/21/04/0043","Tata Floating Interest Rates Fund",0.62,0.0,0.0,0.09,0.71,0.26,0.0,0.0,0.05,0.31
 "TATA/O/E/FOC/19/10/0040","Tata Focused Fund",1.77,0.06,0.0,0.42,2.25,0.63,0.06,0.0,0.23,0.92
-"TATA/O/D/GIL/99/07/0011","Tata Gilt Fund",1.18,0.0,0.01,0.13,1.32,0.24,0.0,0.01,0.05,0.3
+"TATA/O/D/GIL/99/07/0011","Tata Gilt Fund",1.18,0.0,0.01,0.15,1.34,0.24,0.0,0.01,0.05,0.3
 "TATA/O/O/FOD/23/12/0057","Tata Gold ETF Fund of Fund",0.57,0.0,0.0,0.07,0.64,0.21,0.0,0.0,0.04,0.25
 "TATA/O/O/GET/23/12/0058","Tata Gold Exchange Traded Fund",0.0,0.0,0.0,0.0,0.0,0.33,0.0,0.0,0.06,0.39
 "TATA/O/E/THE/22/07/0049","Tata Housing Opportunities Fund",2.09,0.04,0.0,0.44,2.57,0.75,0.04,0.0,0.23,1.02
