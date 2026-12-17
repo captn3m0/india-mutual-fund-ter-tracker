@@ -45,12 +45,13 @@
 "ABSL/O/O/DIN/23/11/0152","Aditya Birla Sun Life CRISIL IBX Gilt April 2033 Index Fund",0.38,0.0,0.0,0.07,0.45,0.17,0.0,0.0,0.03,0.2
 "ABSL/O/O/DIN/23/11/0157","Aditya Birla Sun Life CRISIL IBX Gilt June 2027 Index Fund",0.52,0.0,0.0,0.09,0.61,0.26,0.0,0.0,0.05,0.31
 "ABSL/O/O/DIN/22/09/0136","Aditya Birla Sun Life CRISIL IBX SDL JUN 2032 Index Fund",0.49,0.0,0.0,0.08,0.57,0.19,0.0,0.0,0.03,0.22
+"ABSL/O/O/DET/26/11/0180","Aditya Birla Sun Life CRISIL Liquid Overnight ETF-Growth",0.18,0.0,0.0,0.03,0.21,0.0,0.0,0.0,0.0,0.0
 "ABSL/O/O/DET/23/02/0139","Aditya Birla Sun Life CRISIL Liquid Overnight ETF-Idcw",0.0,0.0,0.0,0.0,0.0,0.52,0.0,0.01,0.09,0.62
 "ABSL/O/O/DIN/24/09/0164","Aditya Birla Sun Life CRISIL-IBX AAA Financial Services Index-SEP 2027 Fund",0.77,0.0,0.0,0.14,0.91,0.52,0.0,0.0,0.09,0.61
 "ABSL/O/O/DIN/24/11/0167","Aditya Birla Sun Life CRISIL-IBX Financial Services 3 to 6 Months Debt Index Fund",0.31,0.01,0.0,0.05,0.37,0.11,0.01,0.0,0.02,0.14
 "ABSL/O/O/DIN/24/11/0168","Aditya Birla Sun Life CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",0.3,0.01,0.0,0.05,0.36,0.13,0.01,0.0,0.02,0.16
 "ABSL/O/E/SEC/99/12/0012","Aditya Birla Sun Life Digital India Fund",1.62,0.06,0.0,0.39,2.07,0.78,0.06,0.0,0.26,1.1
-"ABSL/O/E/DYF/03/01/0020","Aditya Birla Sun Life Dividend Yield Fund",1.83,0.13,0.01,0.59,2.56,1.15,0.13,0.01,0.47,1.76
+"ABSL/O/E/DYF/03/01/0020","Aditya Birla Sun Life Dividend Yield Fund",1.84,0.13,0.01,0.59,2.57,1.15,0.13,0.01,0.47,1.76
 "ABSL/O/O/FOD/10/10/0040","Aditya Birla Sun Life Dynamic Asset Allocation Omni FoF",0.99,0.0,0.0,0.18,1.17,0.33,0.0,0.0,0.06,0.39
 "ABSL/O/D/DBF/04/08/0024","Aditya Birla Sun Life Dynamic Term Fund",1.04,0.0,0.0,0.18,1.22,0.55,0.0,0.0,0.09,0.64
 "ABSL/O/E/ELS/96/01/0004","Aditya Birla Sun Life ELSS Tax Saver Fund",1.45,0.03,0.0,0.31,1.79,0.84,0.03,0.0,0.22,1.09
@@ -76,7 +77,7 @@
 "ABSL/O/E/LCF/02/09/0019","Aditya Birla Sun Life Large Cap Fund",1.34,0.03,0.0,0.31,1.68,0.78,0.03,0.0,0.21,1.02
 "ABSL/O/D/LIF/97/06/0006","Aditya Birla Sun Life Liquid Fund",0.3,0.0,0.0,0.05,0.35,0.18,0.0,0.0,0.03,0.21
 "ABSL/O/D/LON/21/10/0117","Aditya Birla Sun Life Long Term Fund",0.84,0.0,0.01,0.13,0.98,0.36,0.0,0.01,0.06,0.43
-"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.82,0.06,0.0,0.44,2.32,1.02,0.06,0.0,0.31,1.39
+"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.82,0.06,0.0,0.44,2.32,1.03,0.06,0.0,0.31,1.4
 "ABSL/O/D/MDF/09/02/0038","Aditya Birla Sun Life Medium Term Fund",1.32,0.0,0.0,0.23,1.55,0.71,0.0,0.0,0.12,0.83
 "ABSL/O/D/MLD/95/10/0003","Aditya Birla Sun Life Medium to Long Term Fund",0.96,0.0,0.0,0.17,1.13,0.59,0.0,0.0,0.1,0.69
 "ABSL/O/E/MIF/02/09/0017","Aditya Birla Sun Life Midcap Fund",1.55,0.06,0.0,0.4,2.01,0.84,0.06,0.0,0.29,1.19
@@ -105,7 +106,7 @@
 "ABSL/O/O/OIN/20/03/0090","Aditya Birla Sun Life Nifty Smallcap 50 Index Fund",0.88,0.01,0.0,0.29,1.18,0.41,0.01,0.0,0.22,0.64
 "ABSL/O/D/ONF/18/10/0074","Aditya Birla Sun Life Overnight Fund",0.17,0.0,0.01,0.02,0.2,0.04,0.0,0.01,0.0,0.05
 "ABSL/O/E/SEC/18/05/0054","Aditya Birla Sun Life Pharma and Healthcare Fund",1.86,0.04,0.0,0.37,2.27,0.79,0.04,0.0,0.21,1.04
-"ABSL/O/E/SEC/19/06/0086","Aditya Birla Sun Life PSU Equity Fund",1.56,0.01,0.0,0.29,1.86,0.61,0.01,0.0,0.14,0.76
+"ABSL/O/E/SEC/19/06/0086","Aditya Birla Sun Life PSU Equity Fund",1.57,0.01,0.0,0.29,1.87,0.62,0.01,0.0,0.14,0.77
 "ABSL/O/E/THE/24/01/0158","Aditya Birla Sun Life Quant Fund",1.77,0.12,0.01,0.61,2.51,0.65,0.12,0.01,0.46,1.24
 "ABSL/O/S/RET/18/09/0069","Aditya Birla Sun Life Retirement Fund-The 30s Plan",2.1,0.06,0.0,0.46,2.62,0.97,0.06,0.0,0.3,1.33
 "ABSL/O/S/RET/18/09/0070","Aditya Birla Sun Life Retirement Fund-The 40s Plan",2.09,0.0,0.0,0.33,2.42,1.0,0.0,0.0,0.18,1.18
@@ -548,17 +549,17 @@
 "EDEL/O/H/AHF/09/04/0007","Edelweiss Aggressive Hybrid Fund",1.61,0.06,0.01,0.44,2.12,0.42,0.06,0.01,0.24,0.73
 "EDEL/O/H/ARB/14/05/0016","Edelweiss Arbitrage Fund",0.9,0.12,0.05,1.15,2.22,0.33,0.12,0.05,1.05,1.55
 "EDEL/O/O/FOO/11/01/0010","Edelweiss ASEAN Equity Off-shore Fund",1.18,0.0,0.0,0.2,1.38,0.67,0.0,0.0,0.12,0.79
-"EDEL/O/H/BAF/09/06/0009","Edelweiss Balanced Advantage Fund",1.46,0.04,0.01,0.39,1.9,0.51,0.04,0.01,0.23,0.79
+"EDEL/O/H/BAF/09/06/0009","Edelweiss Balanced Advantage Fund",1.46,0.04,0.01,0.39,1.9,0.5,0.04,0.01,0.23,0.78
 "EDEL/O/D/BPF/13/08/0013","Edelweiss Banking and PSU Debt Fund",0.61,0.01,0.0,0.11,0.73,0.33,0.01,0.0,0.06,0.4
 "EDEL/O/O/OET/24/11/0065","Edelweiss BSE Capital Markets & Insurance ETF",0.23,0.03,0.01,0.26,0.53,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/OIN/25/02/0069","Edelweiss BSE Internet Economy Index Fund",0.9,0.01,0.0,0.24,1.15,0.41,0.01,0.0,0.16,0.58
 "EDEL/O/O/EET/26/07/0083","Edelweiss BSE Largemid (60:40) Stable Dividend 50 ETF",0.14,0.02,0.01,0.51,0.68,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/EET/25/09/0074","Edelweiss BSE SENSEX ETF",0.07,0.0,0.0,0.04,0.11,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/OET/26/07/0082","Edelweiss BSE Top 10 Bank ETF",0.1,0.05,0.03,1.12,1.3,0.0,0.0,0.0,0.0,0.0
-"EDEL/O/E/THE/24/01/0060","Edelweiss Business Cycle Fund",1.84,0.17,0.01,0.69,2.71,0.57,0.17,0.01,0.49,1.24
+"EDEL/O/E/THE/24/01/0060","Edelweiss Business Cycle Fund",1.84,0.17,0.01,0.69,2.71,0.58,0.17,0.01,0.49,1.25
 "EDEL/O/E/THE/24/11/0066","Edelweiss Consumption Fund",2.1,0.05,0.0,0.45,2.6,0.71,0.05,0.0,0.22,0.98
 "EDEL/O/O/DIN/22/09/0044","Edelweiss CRISIL IBX 50:50 Gilt Plus SDL April 2037 Index Fund",0.42,0.0,0.0,0.07,0.49,0.18,0.0,0.0,0.03,0.21
-"EDEL/O/O/DIN/22/09/0045","Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund",0.37,0.0,0.0,0.07,0.44,0.17,0.0,0.0,0.03,0.2
+"EDEL/O/O/DIN/22/09/0045","Edelweiss CRISIL IBX 50:50 Gilt Plus SDL June 2027 Index Fund",0.37,0.0,0.0,0.07,0.44,0.16,0.0,0.0,0.03,0.19
 "EDEL/O/O/DIN/22/09/0046","Edelweiss CRISIL IBX 50:50 Gilt Plus SDL SEP 2028 Index Fund",0.38,0.0,0.0,0.07,0.45,0.17,0.0,0.0,0.03,0.2
 "EDEL/O/O/DIN/23/01/0052","Edelweiss CRISIL IBX 50:50 Gilt Plus SDL Short Duration Index Fund",0.5,0.0,0.0,0.08,0.58,0.17,0.0,0.0,0.03,0.2
 "EDEL/O/D/DIN/25/01/0067","Edelweiss CRISIL IBX AAA Bond Nbfc Hfc JUN 2027 Index Fund",0.27,0.0,0.0,0.05,0.32,0.11,0.0,0.0,0.02,0.13
@@ -567,9 +568,9 @@
 "EDEL/O/O/FOO/13/12/0015","Edelweiss Emerging Markets Opportunities Equity Offshore Fund",1.18,0.0,0.0,0.21,1.39,0.51,0.0,0.0,0.09,0.6
 "EDEL/O/H/ESF/14/09/0017","Edelweiss Equity Savings Fund",1.4,0.07,0.02,0.63,2.12,0.55,0.07,0.02,0.48,1.12
 "EDEL/O/O/FOO/13/11/0014","Edelweiss Europe Dynamic Equity Offshore Fund",1.17,0.0,0.0,0.2,1.37,0.61,0.0,0.0,0.11,0.72
-"EDEL/O/E/SEC/25/11/0078","Edelweiss Financial Services Fund",2.1,0.05,0.0,0.45,2.6,0.71,0.05,0.0,0.23,0.99
+"EDEL/O/E/SEC/25/11/0078","Edelweiss Financial Services Fund",2.1,0.05,0.0,0.45,2.6,0.68,0.05,0.0,0.23,0.96
 "EDEL/O/E/FCF/14/10/0018","Edelweiss Flexi Cap Fund",1.63,0.06,0.01,0.44,2.14,0.43,0.06,0.01,0.23,0.73
-"EDEL/O/E/FOC/21/12/0042","Edelweiss Focused Fund",1.91,0.02,0.0,0.37,2.3,0.66,0.02,0.0,0.15,0.83
+"EDEL/O/E/FOC/21/12/0042","Edelweiss Focused Fund",1.91,0.02,0.0,0.37,2.3,0.65,0.02,0.0,0.15,0.82
 "EDEL/O/D/GIL/13/08/0012","Edelweiss Gilt Fund",0.96,0.0,0.01,0.17,1.14,0.42,0.0,0.01,0.07,0.5
 "EDEL/O/O/FOD/22/06/0043","Edelweiss Gold and Silver ETF FoF",0.48,0.0,0.0,0.08,0.56,0.14,0.0,0.0,0.03,0.17
 "EDEL/O/O/OET/23/10/0056","Edelweiss Gold ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
@@ -584,7 +585,7 @@
 "EDEL/O/O/FOO/20/09/0034","Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",0.9,0.01,0.0,0.2,1.11,0.44,0.01,0.0,0.12,0.57
 "EDEL/O/E/MAA/23/05/0054","Edelweiss Multi Asset Allocation Fund",0.71,0.05,0.02,0.36,1.14,0.43,0.05,0.02,0.31,0.81
 "EDEL/O/O/FOD/25/07/0071","Edelweiss Multi Asset Omni Fund of Fund",1.3,0.0,0.0,0.21,1.51,0.07,0.0,0.0,0.02,0.09
-"EDEL/O/E/MCF/23/08/0055","Edelweiss Multi Cap Fund",1.64,0.05,0.0,0.38,2.07,0.45,0.05,0.0,0.18,0.68
+"EDEL/O/E/MCF/23/08/0055","Edelweiss Multi Cap Fund",1.64,0.05,0.0,0.38,2.07,0.44,0.05,0.0,0.17,0.66
 "EDEL/O/O/EIN/21/07/0037","Edelweiss Nifty 100 Quality 30 Index Fund",0.9,0.02,0.0,0.28,1.2,0.37,0.02,0.0,0.18,0.57
 "EDEL/O/O/DET/25/09/0073","Edelweiss Nifty 1D Rate Liquid ETF - Growth",0.18,0.0,0.01,0.03,0.22,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/EET/25/09/0075","Edelweiss Nifty 50 ETF",0.05,0.0,0.0,0.05,0.1,0.0,0.0,0.0,0.0,0.0
@@ -596,7 +597,7 @@
 "EDEL/O/O/EET/25/08/0072","Edelweiss Nifty Largemidcap 250 ETF",0.9,0.01,0.0,0.25,1.16,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/OIN/26/02/0079","Edelweiss Nifty Largemidcap250 Plus 8-13Yr G-SEC 70:30 Index Fund",0.89,0.02,0.01,0.36,1.28,0.24,0.02,0.01,0.25,0.52
 "EDEL/O/O/EET/26/06/0081","Edelweiss Nifty Metal ETF",0.3,0.01,0.01,0.45,0.77,0.0,0.0,0.0,0.0,0.0
-"EDEL/O/O/EIN/22/10/0049","Edelweiss Nifty Midcap150 Momentum 50 Index Fund",0.9,0.02,0.01,0.38,1.31,0.39,0.02,0.01,0.29,0.71
+"EDEL/O/O/EIN/22/10/0049","Edelweiss Nifty Midcap150 Momentum 50 Index Fund",0.9,0.02,0.01,0.38,1.31,0.38,0.02,0.01,0.29,0.7
 "EDEL/O/O/EET/25/11/0080","Edelweiss Nifty Next 50 ETF",0.07,0.01,0.0,0.29,0.37,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/EIN/22/09/0048","Edelweiss Nifty Next 50 Index Fund",0.65,0.01,0.0,0.24,0.9,0.07,0.01,0.0,0.14,0.22
 "EDEL/O/O/DIN/21/02/0036","Edelweiss Nifty PSU Bond Plus SDL APR 2027 50:50 Index Fund",0.37,0.0,0.0,0.06,0.43,0.21,0.0,0.0,0.04,0.25
