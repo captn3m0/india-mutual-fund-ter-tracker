@@ -53,8 +53,19 @@ jobs:
         python -m src /tmp/data.csv | tee /tmp/changelog.txt
         eol=$(openssl rand -hex 16)
         { echo "changelog<<$eol"; cat /tmp/changelog.txt; echo "$eol"; } >> "$GITHUB_OUTPUT"
+    # Push runs can land in an hour that already has its tag; leave the commit to the next hourly run
+    - name: Check tag is free
+      id: tag
+      env:
+        VERSION: ${{ steps.current-time.outputs.formattedTime }}
+      run: |
+        if git ls-remote --exit-code --tags origin "refs/tags/v2.$VERSION" >/dev/null; then
+          echo "v2.$VERSION already exists, skipping the commit"
+          echo "taken=true" >> "$GITHUB_OUTPUT"
+        fi
     - uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
       name: Commit Updates
+      if: steps.tag.outputs.taken != 'true'
       id: commit
       with:
         commit_message: |
