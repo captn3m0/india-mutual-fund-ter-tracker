@@ -1762,7 +1762,7 @@
 "QTMM/O/E/EET/07/12/0004","Quantum Nifty 50 ETF",0.0,0.0,0.0,0.0,0.0,0.05,0.01,0.0,0.02,0.08
 "QTMM/O/O/FOD/22/02/0011","Quantum Nifty 50 ETF FoF",0.1,0.01,0.0,0.02,0.13,0.02,0.01,0.0,0.0,0.03
 "QTMM/O/E/SCF/23/09/0012","Quantum Small Cap Fund",1.84,0.05,0.01,0.33,2.23,0.75,0.05,0.01,0.23,1.04
-"QTMM/O/E/OES/06/02/0001","Quantum Value Fund",1.79,0.03,0.0,0.3,2.12,0.99,0.03,0.0,0.24,1.26
+"QTMM/O/E/OES/06/02/0001","Quantum Value Fund",1.79,0.03,0.0,0.3,2.12,0.99,0.03,0.0,0.23,1.25
 "SAMC/O/E/THE/23/04/0004","Samco Active Momentum Fund",1.99,0.21,0.03,1.07,3.3,0.81,0.21,0.03,0.94,1.99
 "SAMC/O/H/ARB/24/07/0008","Samco Arbitrage Fund",1.55,0.12,0.04,0.96,2.67,0.32,0.12,0.04,0.74,1.22
 "SAMC/O/H/DAA/23/10/0005","Samco Dynamic Asset Allocation Fund",2.1,0.18,0.04,1.08,3.4,0.78,0.18,0.04,0.93,1.93
@@ -2178,7 +2178,7 @@
 "WHIT/O/E/SEC/24/09/0018","WhiteOak Capital Digital Bharat Fund",2.09,0.09,0.02,0.83,3.03,0.61,0.09,0.02,0.56,1.28
 "WHIT/O/O /FOD/26/07/0025","WhiteOak Capital Diversified Equity Small Cap Active FoF",1.05,0.0,0.0,0.24,1.29,0.17,0.0,0.0,0.08,0.25
 "WHIT/O/E/DYF/26/06/0024","WhiteOak Capital Dividend Yield Fund",1.5,0.08,0.03,0.97,2.58,0.41,0.08,0.03,0.77,1.29
-"WHIT/O/E/ELS/22/06/0006","WhiteOak Capital ELSS Tax Saver Fund",2.09,0.04,0.0,0.48,2.61,0.64,0.04,0.0,0.22,0.9
+"WHIT/O/E/ELS/22/06/0006","WhiteOak Capital ELSS Tax Saver Fund",2.09,0.04,0.0,0.48,2.61,0.64,0.04,0.0,0.21,0.89
 "WHIT/O/H/ESF/25/01/0021","WhiteOak Capital Equity Savings Fund",2.0,0.09,0.03,0.86,2.98,0.78,0.09,0.03,0.64,1.54
 "WHIT/O/E/THE/24/09/0019","WhiteOak Capital ESG Best-In-Class Strategy Fund",2.1,0.04,0.01,0.5,2.65,0.7,0.04,0.01,0.25,1.0
 "WHIT/O/E/FCF/22/03/0004","WhiteOak Capital Flexi Cap Fund",1.49,0.06,0.01,0.5,2.06,0.47,0.06,0.01,0.31,0.85
@@ -2188,7 +2188,7 @@
 "WHIT/O/E/MIF/22/05/0005","WhiteOak Capital Mid Cap Fund",1.51,0.08,0.02,0.62,2.23,0.45,0.08,0.02,0.43,0.98
 "WHIT/O/H/MAA/23/02/0010","WhiteOak Capital Multi Asset Allocation Fund",1.23,0.04,0.01,0.36,1.64,0.38,0.04,0.01,0.21,0.64
 "WHIT/O/E/MCF/23/08/0011","WhiteOak Capital Multi Cap Fund",1.6,0.06,0.01,0.53,2.2,0.5,0.06,0.01,0.34,0.91
-"WHIT/O/E/SEC/23/12/0015","WhiteOak Capital Pharma and Healthcare Fund",1.88,0.12,0.01,0.64,2.65,0.51,0.12,0.01,0.39,1.03
+"WHIT/O/E/SEC/23/12/0015","WhiteOak Capital Pharma and Healthcare Fund",1.87,0.12,0.01,0.64,2.64,0.5,0.12,0.01,0.39,1.02
 "WHIT/O/E/THE/24/11/0020","WhiteOak Capital Quality Equity Fund",2.07,0.04,0.01,0.53,2.65,0.67,0.04,0.01,0.28,1.0
 "WHIT/O/E/THE/24/04/0016","WhiteOak Capital Special Opportunities Fund",1.72,0.22,0.02,0.9,2.86,0.52,0.22,0.02,0.69,1.45
 "WHIT/O/D/USD/18/11/0002","WhiteOak Capital Ultra Short Term Fund",0.69,0.01,0.0,0.12,0.82,0.26,0.01,0.0,0.04,0.31
