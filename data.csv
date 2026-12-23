@@ -275,10 +275,10 @@
 "BNDN/O/O/OIN/22/09/0058","Bandhan CRISIL IBX Gilt April 2032 Index Fund",0.39,0.0,0.0,0.07,0.46,0.17,0.0,0.0,0.03,0.2
 "BNDN/O/O/DIN/21/02/0045","Bandhan CRISIL IBX Gilt June 2027 Index Fund",0.38,0.0,0.0,0.07,0.45,0.17,0.0,0.0,0.03,0.2
 "BNDN/O/D /DIN/25/02/0084","Bandhan CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.87,0.01,0.0,0.13,1.01,0.08,0.01,0.0,0.01,0.1
-"BNDN/O/D/DBF/02/05/0006","Bandhan Dynamic Term Fund",1.4,0.02,0.01,0.24,1.67,0.67,0.02,0.01,0.12,0.82
+"BNDN/O/D/DBF/02/05/0006","Bandhan Dynamic Term Fund",1.41,0.02,0.01,0.24,1.68,0.67,0.02,0.01,0.12,0.82
 "BNDN/O/E/ELS/08/11/0018","Bandhan ELSS - Tax Saver Fund",1.54,0.06,0.0,0.37,1.97,0.64,0.06,0.0,0.22,0.92
 "BNDN/O/H/ESF/08/03/0017","Bandhan Equity Savings Fund",0.93,0.09,0.02,0.53,1.57,0.15,0.09,0.02,0.4,0.66
-"BNDN/O/E/SEC/23/01/0063","Bandhan Financial Services Fund",1.88,0.08,0.0,0.38,2.34,0.71,0.08,0.0,0.29,1.08
+"BNDN/O/E/SEC/23/01/0063","Bandhan Financial Services Fund",1.89,0.08,0.0,0.38,2.35,0.72,0.08,0.0,0.29,1.09
 "IDF268","Bandhan Fixed Term Plan Series - 179 (3652 Days)",0.25,0.0,0.0,0.04,0.29,0.04,0.0,0.0,0.0,0.04
 "BNDN/O/E/FCF/05/06/0011","Bandhan Flexi Cap Fund",1.53,0.11,0.01,0.51,2.16,0.99,0.11,0.01,0.41,1.52
 "BNDN/O/D/FLF/20/03/0044","Bandhan Floating Interest Rates Fund",0.67,0.0,0.0,0.1,0.77,0.15,0.0,0.0,0.02,0.17
@@ -300,22 +300,22 @@
 "BNDN/O/D/MMF/02/10/0007","Bandhan Money Market Fund",0.31,0.01,0.0,0.05,0.37,0.1,0.01,0.0,0.02,0.13
 "BNDN/O/H/MAA/23/12/0068","Bandhan Multi Asset Allocation Fund",1.56,0.08,0.01,0.4,2.05,0.5,0.08,0.01,0.31,0.9
 "BNDN/O/E/MCF/21/09/0048","Bandhan Multi Cap Fund",1.67,0.09,0.0,0.45,2.21,0.57,0.09,0.0,0.28,0.94
-"BNDN/O/O/FOD/09/11/0021","Bandhan Multi-Asset Passive FoF",0.46,0.0,0.0,0.09,0.55,0.04,0.0,0.0,0.03,0.07
+"BNDN/O/O/FOD/09/11/0021","Bandhan Multi-Asset Passive FoF",0.46,0.0,0.0,0.09,0.55,0.03,0.0,0.0,0.03,0.06
 "BNDN/O/E/THE/25/05/0085","Bandhan Multi-Factor Fund",2.07,0.4,0.04,1.69,4.2,0.82,0.4,0.04,1.51,2.77
-"BNDN/O/O/EIN/21/12/0049","Bandhan Nifty 100 Index Fund",0.53,0.01,0.0,0.17,0.71,0.1,0.01,0.0,0.1,0.21
+"BNDN/O/O/EIN/21/12/0049","Bandhan Nifty 100 Index Fund",0.55,0.01,0.0,0.17,0.73,0.12,0.01,0.0,0.1,0.23
 "BNDN/O/E/EIN/24/08/0079","Bandhan Nifty 200 Quality 30 Index Fund",0.87,0.01,0.0,0.27,1.15,0.31,0.01,0.0,0.19,0.51
 "BNDN/O/O/EET/16/03/0028","Bandhan Nifty 50 ETF",0.07,0.0,0.0,0.02,0.09,0.0,0.0,0.0,0.0,0.0
-"BNDN/O/O/EIN/09/11/0022","Bandhan Nifty 50 Index Fund",0.51,0.0,0.0,0.13,0.64,0.08,0.0,0.0,0.06,0.14
+"BNDN/O/O/EIN/09/11/0022","Bandhan Nifty 50 Index Fund",0.52,0.0,0.0,0.13,0.65,0.09,0.0,0.0,0.06,0.15
 "BNDN/O/E/EIN/24/08/0077","Bandhan Nifty 500 Momentum 50 Index Fund",0.88,0.04,0.01,0.44,1.37,0.31,0.04,0.01,0.35,0.71
 "BNDN/O/E/EIN/24/05/0078","Bandhan Nifty 500 Value 50 Index Fund",0.87,0.03,0.01,0.38,1.29,0.31,0.03,0.01,0.29,0.64
-"BNDN/O/E/EIN/23/07/0066","Bandhan Nifty Alpha 50 Index Fund",0.87,0.04,0.01,0.41,1.33,0.31,0.04,0.01,0.32,0.68
+"BNDN/O/E/EIN/23/07/0066","Bandhan Nifty Alpha 50 Index Fund",0.88,0.04,0.01,0.41,1.34,0.32,0.04,0.01,0.32,0.69
 "BNDN/O/E/EIN/24/08/0080","Bandhan Nifty Alpha Low Volatility 30 Index Fund",0.89,0.02,0.0,0.31,1.22,0.24,0.02,0.0,0.21,0.47
 "BNDN/O/E/EIN/24/06/0073","Bandhan Nifty Bank Index Fund",0.88,0.01,0.0,0.24,1.13,0.19,0.01,0.0,0.12,0.32
 "BNDN/O/E/EIN/26/08/0093","Bandhan Nifty Commodities Index Fund",0.9,0.0,0.0,0.15,1.05,0.15,0.0,0.0,0.03,0.18
 "BNDN/O/E/EIN/23/07/0064","Bandhan Nifty IT Index Fund",0.88,0.02,0.0,0.27,1.17,0.31,0.02,0.0,0.19,0.52
-"BNDN/O/E/EIN/24/03/0076","Bandhan Nifty Midcap 150 Index Fund",0.82,0.05,0.01,0.48,1.36,0.14,0.05,0.01,0.39,0.59
+"BNDN/O/E/EIN/24/03/0076","Bandhan Nifty Midcap 150 Index Fund",0.83,0.05,0.01,0.49,1.38,0.15,0.05,0.01,0.39,0.6
 "BNDN/O/E /EIN/24/08/0082","Bandhan Nifty Next 50 Index Fund",0.89,0.02,0.0,0.31,1.22,0.21,0.02,0.0,0.21,0.44
-"BNDN/O/E/EIN/23/07/0067","Bandhan Nifty Smallcap 250 Index Fund",0.77,0.02,0.0,0.26,1.05,0.17,0.02,0.0,0.17,0.36
+"BNDN/O/E/EIN/23/07/0067","Bandhan Nifty Smallcap 250 Index Fund",0.78,0.02,0.0,0.26,1.06,0.18,0.02,0.0,0.17,0.37
 "BNDN/O/E/EIN/24/02/0072","Bandhan Nifty Total Market Index Fund",0.9,0.03,0.01,0.35,1.29,0.34,0.03,0.01,0.26,0.64
 "BNDN/O/E/EIN/22/07/0052","Bandhan Nifty100 Low Volatility 30 Index Fund",0.79,0.02,0.0,0.25,1.06,0.3,0.02,0.0,0.17,0.49
 "BNDN/O/E/EIN/22/07/0051","Bandhan Nifty200 Momentum 30 Index Fund",0.86,0.04,0.01,0.43,1.34,0.34,0.04,0.01,0.34,0.73
@@ -325,7 +325,7 @@
 "BNDN/O/O/OET/25/09/0088","Bandhan Silver ETF",0.38,0.0,0.0,0.07,0.45,0.0,0.0,0.0,0.0,0.0
 "BNDN/O/O/FOD/25/11/0091","Bandhan Silver ETF FoF",0.5,0.01,0.0,0.08,0.59,0.09,0.01,0.0,0.03,0.13
 "BNDN/O/E/SCF/19/10/0043","Bandhan Small Cap Fund",1.3,0.06,0.0,0.35,1.71,0.43,0.06,0.0,0.2,0.69
-"IDFC/O/E/SEC/22/09/0053","Bandhan Transportation and Logistics Fund",2.02,0.05,0.0,0.43,2.5,0.79,0.05,0.0,0.24,1.08
+"IDFC/O/E/SEC/22/09/0053","Bandhan Transportation and Logistics Fund",2.03,0.05,0.0,0.43,2.51,0.8,0.05,0.0,0.24,1.09
 "BNDN /O/D/USD/18/05/0034","Bandhan Ultra Short Term Fund",0.42,0.02,0.0,0.07,0.51,0.23,0.02,0.0,0.04,0.29
 "BNDN/O/D/LOW/05/07/0012","Bandhan Ultra Short to Short Term Fund",0.56,0.03,0.0,0.1,0.69,0.29,0.03,0.0,0.06,0.38
 "BNDN/O/O/FOO/21/06/0047","Bandhan US Specific Equity Active FoF",1.36,0.0,0.0,0.23,1.59,0.53,0.0,0.0,0.09,0.62
