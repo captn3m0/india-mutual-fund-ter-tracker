@@ -30,7 +30,7 @@
 "ABSL/O/O/EET/26/08/0174","Aditya Birla Sun Life BSE Total Market ETF",0.24,0.02,0.02,0.57,0.85,0.0,0.0,0.0,0.0,0.0
 "ABSL/O/O/EIN/26/08/0175","Aditya Birla Sun Life BSE Total Market Index Fund",0.88,0.1,0.05,1.91,2.94,0.22,0.1,0.05,1.79,2.16
 "ABSL/O/E/SEC/21/08/0101","Aditya Birla Sun Life Business Cycle Fund",1.78,0.11,0.01,0.53,2.43,0.94,0.11,0.01,0.41,1.47
-"ABSL/O/E/THE/24/10/0166","Aditya Birla Sun Life Conglomerate Fund",1.82,0.07,0.0,0.43,2.32,0.71,0.07,0.0,0.28,1.06
+"ABSL/O/E/THE/24/10/0166","Aditya Birla Sun Life Conglomerate Fund",1.83,0.07,0.0,0.43,2.33,0.71,0.07,0.0,0.28,1.06
 "ABSL/O/O/FOD/10/10/0041","Aditya Birla Sun Life Conservative Hybrid Active FoF",0.76,0.0,0.0,0.13,0.89,0.4,0.0,0.0,0.07,0.47
 "ABSL/O/H/CHF/04/02/0023","Aditya Birla Sun Life Conservative Hybrid Fund",1.54,0.0,0.0,0.26,1.8,0.82,0.0,0.0,0.14,0.96
 "ABSL/O/E/SEC/05/05/0026","Aditya Birla Sun Life Consumption Fund",1.56,0.03,0.0,0.33,1.92,0.71,0.03,0.0,0.19,0.93
@@ -50,7 +50,7 @@
 "ABSL/O/O/DIN/24/09/0164","Aditya Birla Sun Life CRISIL-IBX AAA Financial Services Index-SEP 2027 Fund",0.77,0.0,0.0,0.14,0.91,0.52,0.0,0.0,0.09,0.61
 "ABSL/O/O/DIN/24/11/0167","Aditya Birla Sun Life CRISIL-IBX Financial Services 3 to 6 Months Debt Index Fund",0.31,0.01,0.0,0.05,0.37,0.11,0.01,0.0,0.02,0.14
 "ABSL/O/O/DIN/24/11/0168","Aditya Birla Sun Life CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",0.3,0.01,0.0,0.05,0.36,0.13,0.01,0.0,0.02,0.16
-"ABSL/O/E/SEC/99/12/0012","Aditya Birla Sun Life Digital India Fund",1.62,0.06,0.0,0.39,2.07,0.78,0.06,0.0,0.26,1.1
+"ABSL/O/E/SEC/99/12/0012","Aditya Birla Sun Life Digital India Fund",1.63,0.06,0.0,0.39,2.08,0.78,0.06,0.0,0.26,1.1
 "ABSL/O/E/DYF/03/01/0020","Aditya Birla Sun Life Dividend Yield Fund",1.84,0.13,0.01,0.59,2.57,1.16,0.13,0.01,0.47,1.77
 "ABSL/O/O/FOD/10/10/0040","Aditya Birla Sun Life Dynamic Asset Allocation Omni FoF",0.99,0.0,0.0,0.18,1.17,0.33,0.0,0.0,0.06,0.39
 "ABSL/O/D/DBF/04/08/0024","Aditya Birla Sun Life Dynamic Term Fund",1.04,0.0,0.0,0.18,1.22,0.55,0.0,0.0,0.09,0.64
@@ -72,13 +72,13 @@
 "ABSL/O/O/GET/11/01/0044","Aditya Birla Sun Life Gold ETF",0.37,0.0,0.0,0.07,0.44,0.0,0.0,0.0,0.0,0.0
 "ABSL/O/O/FOD/11/10/0045","Aditya Birla Sun Life Gold Fund",0.44,0.0,0.0,0.08,0.52,0.18,0.0,0.0,0.03,0.21
 "ABSL/O/O/FOD/06/09/0030","Aditya Birla Sun Life Income Plus Arbitrage Active FoF",0.36,0.0,0.0,0.06,0.42,0.05,0.0,0.0,0.01,0.06
-"ABSL/O/E/SEC/06/01/0027","Aditya Birla Sun Life Infrastructure Fund",1.85,0.05,0.0,0.42,2.32,1.12,0.05,0.0,0.31,1.48
+"ABSL/O/E/SEC/06/01/0027","Aditya Birla Sun Life Infrastructure Fund",1.86,0.05,0.0,0.42,2.33,1.13,0.05,0.0,0.31,1.49
 "ABSL/O/E/SEC/07/08/0032","Aditya Birla Sun Life International Equity Fund",2.08,0.09,0.0,0.38,2.55,1.6,0.09,0.0,0.3,1.99
 "ABSL/O/E/LMF/95/02/0002","Aditya Birla Sun Life Large & Mid Cap Fund",1.57,0.04,0.0,0.37,1.98,0.94,0.04,0.0,0.27,1.25
-"ABSL/O/E/LCF/02/09/0019","Aditya Birla Sun Life Large Cap Fund",1.34,0.03,0.0,0.31,1.68,0.78,0.03,0.0,0.21,1.02
+"ABSL/O/E/LCF/02/09/0019","Aditya Birla Sun Life Large Cap Fund",1.35,0.03,0.0,0.31,1.69,0.79,0.03,0.0,0.21,1.03
 "ABSL/O/D/LIF/97/06/0006","Aditya Birla Sun Life Liquid Fund",0.3,0.0,0.0,0.05,0.35,0.18,0.0,0.0,0.03,0.21
 "ABSL/O/D/LON/21/10/0117","Aditya Birla Sun Life Long Term Fund",0.84,0.0,0.01,0.13,0.98,0.36,0.0,0.01,0.06,0.43
-"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.82,0.06,0.0,0.44,2.32,1.03,0.06,0.0,0.31,1.4
+"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.83,0.06,0.0,0.44,2.33,1.03,0.06,0.0,0.31,1.4
 "ABSL/O/D/MDF/09/02/0038","Aditya Birla Sun Life Medium Term Fund",1.32,0.0,0.0,0.23,1.55,0.71,0.0,0.0,0.12,0.83
 "ABSL/O/D/MLD/95/10/0003","Aditya Birla Sun Life Medium to Long Term Fund",0.96,0.0,0.0,0.17,1.13,0.59,0.0,0.0,0.1,0.69
 "ABSL/O/E/MIF/02/09/0017","Aditya Birla Sun Life Midcap Fund",1.55,0.06,0.0,0.4,2.01,0.84,0.06,0.0,0.29,1.19
@@ -1321,26 +1321,26 @@
 "MAHM/O/E /THE/23/06/0021","Mahindra Manulife Business Cycle Fund",1.86,0.11,0.01,0.49,2.47,0.57,0.11,0.01,0.31,1.0
 "MAHM/O/E /THE/18/08/0008","Mahindra Manulife Consumption Fund",2.1,0.09,0.01,0.51,2.71,0.74,0.09,0.01,0.31,1.15
 "MAHM/O/D /DBF/18/05/0007","Mahindra Manulife Dynamic Term Fund",1.34,0.01,0.0,0.24,1.59,0.34,0.01,0.0,0.07,0.42
-"MAHM/O/E /ELS/16/07/0002","Mahindra Manulife ELSS Tax Saver Fund",1.96,0.08,0.0,0.43,2.47,0.69,0.08,0.0,0.27,1.04
+"MAHM/O/E /ELS/16/07/0002","Mahindra Manulife ELSS Tax Saver Fund",1.97,0.08,0.0,0.43,2.48,0.67,0.08,0.0,0.27,1.02
 "MAHM/O/H /ESF/16/10/0003","Mahindra Manulife Equity Savings Fund",2.08,0.17,0.0,0.57,2.82,0.76,0.17,0.0,0.37,1.3
 "MAHM/O/E /FCF/21/06/0018","Mahindra Manulife Flexi Cap Fund",1.81,0.11,0.01,0.49,2.42,0.51,0.11,0.01,0.31,0.94
-"MAHM/O/E /FOC/20/05/0014","Mahindra Manulife Focused Fund",1.76,0.09,0.0,0.46,2.31,0.54,0.09,0.0,0.27,0.9
+"MAHM/O/E /FOC/20/05/0014","Mahindra Manulife Focused Fund",1.76,0.09,0.0,0.45,2.3,0.47,0.09,0.0,0.26,0.82
 "MAHM/O/O/FOD/25/06/0026","Mahindra Manulife Income Plus Arbitrage Active FoF",0.56,0.0,0.0,0.09,0.65,0.16,0.0,0.0,0.03,0.19
 "MAHM/O/E/THE/25/08/0027","Mahindra Manulife Innovation Opportunities Fund",2.1,0.07,0.0,0.45,2.62,0.7,0.07,0.0,0.26,1.03
 "MAHM/O/E /LMF/19/07/0013","Mahindra Manulife Large & Mid Cap Fund",1.67,0.07,0.0,0.4,2.14,0.5,0.07,0.0,0.23,0.8
-"MAHM/O/E /LCF/18/09/0009","Mahindra Manulife Large Cap Fund",2.04,0.08,0.0,0.46,2.58,0.72,0.08,0.0,0.28,1.08
+"MAHM/O/E /LCF/18/09/0009","Mahindra Manulife Large Cap Fund",2.04,0.08,0.0,0.46,2.58,0.68,0.08,0.0,0.27,1.03
 "MAHM/O/D /LIF/16/06/0001","Mahindra Manulife Liquid Fund",0.22,0.0,0.0,0.04,0.26,0.13,0.0,0.0,0.02,0.15
-"MAHM/O/E/THE/24/04/0023","Mahindra Manulife Manufacturing Fund",2.05,0.07,0.0,0.44,2.56,0.79,0.07,0.0,0.28,1.14
+"MAHM/O/E/THE/24/04/0023","Mahindra Manulife Manufacturing Fund",2.05,0.07,0.0,0.44,2.56,0.77,0.07,0.0,0.28,1.12
 "MAHM/O/E /MIF/17/11/0006","Mahindra Manulife Mid Cap Fund",1.59,0.08,0.0,0.4,2.07,0.49,0.08,0.0,0.24,0.81
-"MAHM/O/H/MAA/23/11/0022","Mahindra Manulife Multi Asset Allocation Fund",1.57,0.04,0.0,0.3,1.91,0.42,0.04,0.0,0.14,0.6
+"MAHM/O/H/MAA/23/11/0022","Mahindra Manulife Multi Asset Allocation Fund",1.58,0.04,0.0,0.3,1.92,0.35,0.04,0.0,0.13,0.52
 "MAHM/O/E /MCF/17/01/0005","Mahindra Manulife Multi Cap Fund",1.53,0.13,0.01,0.49,2.16,0.46,0.13,0.01,0.33,0.93
 "MAHM/O/D /ONF/19/02/0011","Mahindra Manulife Overnight Fund",0.14,0.0,0.03,0.03,0.2,0.06,0.0,0.03,0.01,0.1
 "MAHM/O/D /SDF/20/11/0016","Mahindra Manulife Short Term Fund",1.09,0.01,0.0,0.14,1.24,0.27,0.01,0.0,0.05,0.33
 "MAHM/O/E/SCF/22/07/0020","Mahindra Manulife Small Cap Fund",1.58,0.11,0.01,0.45,2.15,0.47,0.11,0.01,0.29,0.88
 "MAHM/O/D /USD/19/06/0012","Mahindra Manulife Ultra Short Term Fund",0.62,0.01,0.0,0.1,0.73,0.26,0.01,0.0,0.04,0.31
 "MAHM/O/D /LOW/16/12/0004","Mahindra Manulife Ultra Short to Short Term Fund",0.94,0.0,0.0,0.13,1.07,0.29,0.0,0.0,0.05,0.34
-"MAHM/O/E/VAF/24/12/0024","Mahindra Manulife Value Fund",1.9,0.12,0.01,0.51,2.54,0.56,0.12,0.01,0.34,1.03
-"MAHM/O/E/SEC/25/05/0025","Mahindramanulife Banking & Financial Services Fund",2.1,0.12,0.01,0.54,2.77,0.67,0.12,0.01,0.35,1.15
+"MAHM/O/E/VAF/24/12/0024","Mahindra Manulife Value Fund",1.91,0.12,0.01,0.51,2.55,0.54,0.12,0.01,0.33,1.0
+"MAHM/O/E/SEC/25/05/0025","Mahindramanulife Banking & Financial Services Fund",2.1,0.12,0.01,0.53,2.76,0.61,0.12,0.01,0.34,1.08
 "MIRA/O/H/AHF/15/05/0006","Mirae Asset Aggressive Hybrid Fund",1.5,0.04,0.0,0.36,1.9,0.42,0.04,0.0,0.18,0.64
 "MIRA/O/H/ARB/20/04/0019","Mirae Asset Arbitrage Fund",0.77,0.19,0.09,2.07,3.12,0.17,0.19,0.09,1.97,2.42
 "MIRA/O/H/BAF/22/05/0038","Mirae Asset Balanced Advantage Fund",1.73,0.05,0.01,0.43,2.22,0.63,0.05,0.01,0.27,0.96
