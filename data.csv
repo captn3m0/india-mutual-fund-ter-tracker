@@ -50,7 +50,7 @@
 "ABSL/O/O/DIN/24/09/0164","Aditya Birla Sun Life CRISIL-IBX AAA Financial Services Index-SEP 2027 Fund",0.77,0.0,0.0,0.14,0.91,0.52,0.0,0.0,0.09,0.61
 "ABSL/O/O/DIN/24/11/0167","Aditya Birla Sun Life CRISIL-IBX Financial Services 3 to 6 Months Debt Index Fund",0.31,0.01,0.0,0.05,0.37,0.11,0.01,0.0,0.02,0.14
 "ABSL/O/O/DIN/24/11/0168","Aditya Birla Sun Life CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",0.3,0.01,0.0,0.05,0.36,0.13,0.01,0.0,0.02,0.16
-"ABSL/O/E/SEC/99/12/0012","Aditya Birla Sun Life Digital India Fund",1.63,0.06,0.0,0.39,2.08,0.78,0.06,0.0,0.26,1.1
+"ABSL/O/E/SEC/99/12/0012","Aditya Birla Sun Life Digital India Fund",1.62,0.06,0.0,0.39,2.07,0.78,0.06,0.0,0.26,1.1
 "ABSL/O/E/DYF/03/01/0020","Aditya Birla Sun Life Dividend Yield Fund",1.84,0.13,0.01,0.59,2.57,1.16,0.13,0.01,0.47,1.77
 "ABSL/O/O/FOD/10/10/0040","Aditya Birla Sun Life Dynamic Asset Allocation Omni FoF",0.99,0.0,0.0,0.18,1.17,0.33,0.0,0.0,0.06,0.39
 "ABSL/O/D/DBF/04/08/0024","Aditya Birla Sun Life Dynamic Term Fund",1.04,0.0,0.0,0.18,1.22,0.55,0.0,0.0,0.09,0.64
@@ -72,13 +72,13 @@
 "ABSL/O/O/GET/11/01/0044","Aditya Birla Sun Life Gold ETF",0.37,0.0,0.0,0.07,0.44,0.0,0.0,0.0,0.0,0.0
 "ABSL/O/O/FOD/11/10/0045","Aditya Birla Sun Life Gold Fund",0.44,0.0,0.0,0.08,0.52,0.18,0.0,0.0,0.03,0.21
 "ABSL/O/O/FOD/06/09/0030","Aditya Birla Sun Life Income Plus Arbitrage Active FoF",0.36,0.0,0.0,0.06,0.42,0.05,0.0,0.0,0.01,0.06
-"ABSL/O/E/SEC/06/01/0027","Aditya Birla Sun Life Infrastructure Fund",1.86,0.05,0.0,0.42,2.33,1.13,0.05,0.0,0.31,1.49
+"ABSL/O/E/SEC/06/01/0027","Aditya Birla Sun Life Infrastructure Fund",1.85,0.05,0.0,0.42,2.32,1.13,0.05,0.0,0.31,1.49
 "ABSL/O/E/SEC/07/08/0032","Aditya Birla Sun Life International Equity Fund",2.08,0.09,0.0,0.38,2.55,1.6,0.09,0.0,0.3,1.99
 "ABSL/O/E/LMF/95/02/0002","Aditya Birla Sun Life Large & Mid Cap Fund",1.57,0.04,0.0,0.37,1.98,0.94,0.04,0.0,0.27,1.25
 "ABSL/O/E/LCF/02/09/0019","Aditya Birla Sun Life Large Cap Fund",1.35,0.03,0.0,0.31,1.69,0.79,0.03,0.0,0.21,1.03
 "ABSL/O/D/LIF/97/06/0006","Aditya Birla Sun Life Liquid Fund",0.3,0.0,0.0,0.05,0.35,0.18,0.0,0.0,0.03,0.21
 "ABSL/O/D/LON/21/10/0117","Aditya Birla Sun Life Long Term Fund",0.84,0.0,0.01,0.13,0.98,0.36,0.0,0.01,0.06,0.43
-"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.83,0.06,0.0,0.44,2.33,1.03,0.06,0.0,0.31,1.4
+"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.82,0.06,0.0,0.44,2.32,1.02,0.06,0.0,0.31,1.39
 "ABSL/O/D/MDF/09/02/0038","Aditya Birla Sun Life Medium Term Fund",1.32,0.0,0.0,0.23,1.55,0.71,0.0,0.0,0.12,0.83
 "ABSL/O/D/MLD/95/10/0003","Aditya Birla Sun Life Medium to Long Term Fund",0.96,0.0,0.0,0.17,1.13,0.59,0.0,0.0,0.1,0.69
 "ABSL/O/E/MIF/02/09/0017","Aditya Birla Sun Life Midcap Fund",1.55,0.06,0.0,0.4,2.01,0.84,0.06,0.0,0.29,1.19
@@ -106,9 +106,9 @@
 "ABSL/O/O/DIN/22/09/0140","Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund",0.41,0.0,0.0,0.07,0.48,0.15,0.0,0.0,0.03,0.18
 "ABSL/O/O/OIN/20/03/0090","Aditya Birla Sun Life Nifty Smallcap 50 Index Fund",0.88,0.01,0.0,0.29,1.18,0.41,0.01,0.0,0.22,0.64
 "ABSL/O/D/ONF/18/10/0074","Aditya Birla Sun Life Overnight Fund",0.17,0.0,0.01,0.02,0.2,0.04,0.0,0.01,0.0,0.05
-"ABSL/O/E/SEC/18/05/0054","Aditya Birla Sun Life Pharma and Healthcare Fund",1.86,0.04,0.0,0.37,2.27,0.78,0.04,0.0,0.21,1.03
+"ABSL/O/E/SEC/18/05/0054","Aditya Birla Sun Life Pharma and Healthcare Fund",1.85,0.04,0.0,0.37,2.26,0.78,0.04,0.0,0.21,1.03
 "ABSL/O/E/SEC/19/06/0086","Aditya Birla Sun Life PSU Equity Fund",1.57,0.01,0.0,0.29,1.87,0.62,0.01,0.0,0.14,0.77
-"ABSL/O/E/THE/24/01/0158","Aditya Birla Sun Life Quant Fund",1.77,0.12,0.01,0.61,2.51,0.66,0.12,0.01,0.46,1.25
+"ABSL/O/E/THE/24/01/0158","Aditya Birla Sun Life Quant Fund",1.77,0.12,0.01,0.61,2.51,0.65,0.12,0.01,0.46,1.24
 "ABSL/O/S/RET/18/09/0069","Aditya Birla Sun Life Retirement Fund-The 30s Plan",2.1,0.06,0.0,0.46,2.62,0.97,0.06,0.0,0.3,1.33
 "ABSL/O/S/RET/18/09/0070","Aditya Birla Sun Life Retirement Fund-The 40s Plan",2.09,0.0,0.0,0.33,2.42,1.0,0.0,0.0,0.18,1.18
 "ABSL/O/S/RET/18/09/0072","Aditya Birla Sun Life Retirement Fund-The 50s Plan",1.68,0.0,0.0,0.28,1.96,0.54,0.0,0.0,0.09,0.63
@@ -116,7 +116,7 @@
 "ABSL/O/D/SDF/02/04/0016","Aditya Birla Sun Life Short Term Fund",0.81,0.01,0.0,0.14,0.96,0.3,0.01,0.0,0.05,0.36
 "ABSL/O/O/OET/21/12/0103","Aditya Birla Sun Life Silver ETF",0.3,0.0,0.0,0.05,0.35,0.0,0.0,0.0,0.0,0.0
 "ABSL/O/O/FOD/21/12/0104","Aditya Birla Sun Life Silver ETF FoF",0.56,0.0,0.0,0.09,0.65,0.27,0.0,0.0,0.05,0.32
-"ABSL/O/E/SCF/06/02/0028","Aditya Birla Sun Life Small Cap Fund",1.56,0.05,0.0,0.36,1.97,0.75,0.05,0.0,0.24,1.04
+"ABSL/O/E/SCF/06/02/0028","Aditya Birla Sun Life Small Cap Fund",1.56,0.05,0.0,0.36,1.97,0.74,0.05,0.0,0.24,1.03
 "ABSL/O/E/SEC/20/07/0092","Aditya Birla Sun Life Special Opportunities Fund",1.81,0.05,0.0,0.4,2.26,0.84,0.05,0.0,0.27,1.16
 "ABSL/O/E/THE/23/07/0149","Aditya Birla Sun Life Transportation and Logistics Fund",1.77,0.04,0.0,0.33,2.14,0.72,0.04,0.0,0.21,0.97
 "ABSL/O/D/USD/01/11/0015","Aditya Birla Sun Life Ultra Short Term Fund",0.5,0.0,0.0,0.08,0.58,0.27,0.0,0.0,0.04,0.31
