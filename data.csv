@@ -886,8 +886,8 @@
 "LTMF/O/E/VAF/09/09/0016","HSBC Value Fund",1.45,0.04,0.0,0.36,1.85,0.64,0.04,0.0,0.21,0.89
 "ICIC/O/D/GTN/14/06/0050","ICICI Prudential 10 Year Constant Maturity Gilt Fund",0.38,0.0,0.01,0.07,0.46,0.24,0.0,0.01,0.04,0.29
 "ICIC/O/E/THE/25/01/0196","ICICI Prudential Active Momentum Fund",1.76,0.17,0.02,0.86,2.81,0.83,0.17,0.02,0.75,1.77
-"ICIC/O/O/FOD/03/10/0022","ICICI Prudential Aggressive Hybrid Active FoF",1.31,0.0,0.0,0.21,1.52,0.34,0.0,0.0,0.06,0.4
-"ICIC/O/H/AHF/99/09/0013","ICICI Prudential Aggressive Hybrid Fund",1.22,0.03,0.0,0.33,1.58,0.77,0.03,0.0,0.25,1.05
+"ICIC/O/O/FOD/03/10/0022","ICICI Prudential Aggressive Hybrid Active FoF",1.31,0.0,0.0,0.21,1.52,0.36,0.0,0.0,0.07,0.43
+"ICIC/O/H/AHF/99/09/0013","ICICI Prudential Aggressive Hybrid Fund",1.22,0.03,0.0,0.33,1.58,0.78,0.03,0.0,0.25,1.06
 "ICIC/O/H/ARB/06/09/0029","ICICI Prudential Arbitrage Fund",0.78,0.12,0.05,1.18,2.13,0.34,0.12,0.05,1.11,1.62
 "ICIC/O/H/BAF/06/09/0030","ICICI Prudential Balanced Advantage Fund",1.14,0.04,0.01,0.34,1.53,0.7,0.04,0.01,0.27,1.02
 "ICIC/O/H/BHF/26/05/0203","ICICI Prudential Balanced Hybrid Fund",1.5,0.09,0.01,0.57,2.17,0.58,0.09,0.01,0.44,1.12
@@ -897,7 +897,7 @@
 "ICIC/O/E/THE/18/12/0105","ICICI Prudential Bharat Consumption Fund",1.67,0.04,0.0,0.43,2.14,1.01,0.04,0.0,0.32,1.37
 "ICIC/O/O/EET/18/04/0060","ICICI Prudential BSE 500 ETF",0.26,0.0,0.0,0.06,0.32,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/FOD/21/09/0130","ICICI Prudential BSE 500 ETF FoF",0.51,0.0,0.0,0.08,0.59,0.06,0.0,0.0,0.01,0.07
-"ICIC/O/O/EET/26/06/0205","ICICI Prudential BSE Insurance ETF",0.35,0.01,0.0,0.16,0.52,0.0,0.0,0.0,0.0,0.0
+"ICIC/O/O/EET/26/06/0205","ICICI Prudential BSE Insurance ETF",0.25,0.01,0.0,0.14,0.4,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/DET/24/12/0190","ICICI Prudential BSE Liquid Rate ETF - Growth",0.21,0.0,0.01,0.01,0.23,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/DET/18/03/0059","ICICI Prudential BSE Liquid Rate ETF - Idcw",0.3,0.0,0.01,0.0,0.31,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/EET/16/03/0053","ICICI Prudential BSE Midcap Select ETF",0.13,0.0,0.0,0.09,0.22,0.0,0.0,0.0,0.0,0.0
@@ -916,36 +916,36 @@
 "ICIC/O/O/FOD/03/10/0023","ICICI Prudential Diversified Debt Strategy Active FoF",0.53,0.0,0.0,0.1,0.63,0.38,0.0,0.0,0.07,0.45
 "ICIC/O/O/FOD/26/01/0201","ICICI Prudential Diversified Equity All Cap Active FoF",1.27,0.0,0.0,0.16,1.43,0.51,0.0,0.0,0.1,0.61
 "ICIC/O/O/FOD/19/08/0112","ICICI Prudential Diversified Equity All Cap Omni FoF",0.92,0.0,0.0,0.16,1.08,0.49,0.0,0.0,0.09,0.58
-"ICIC/O/E/DYF/14/02/0048","ICICI Prudential Dividend Yield Fund",1.55,0.02,0.0,0.33,1.9,0.56,0.02,0.0,0.16,0.74
-"ICIC/O/O/FOD/03/10/0021","ICICI Prudential Dynamic Asset Allocation Active FoF",1.21,0.0,0.0,0.21,1.42,0.41,0.0,0.0,0.08,0.49
+"ICIC/O/E/DYF/14/02/0048","ICICI Prudential Dividend Yield Fund",1.55,0.02,0.0,0.34,1.91,0.56,0.02,0.0,0.17,0.75
+"ICIC/O/O/FOD/03/10/0021","ICICI Prudential Dynamic Asset Allocation Active FoF",1.2,0.0,0.0,0.2,1.4,0.41,0.0,0.0,0.08,0.49
 "ICIC/O/O/FOD/26/07/0209","ICICI Prudential Dynamic Asset Allocation Passive FoF",0.22,0.04,0.02,0.14,0.42,0.07,0.04,0.02,0.11,0.24
 "ICIC/O/D/DBF/98/05/0004","ICICI Prudential Dynamic Term Fund",1.11,0.0,0.0,0.18,1.29,0.54,0.0,0.0,0.09,0.63
-"ICIC/O/E/ELS/99/07/0011","ICICI Prudential ELSS - Tax Saver Fund",1.45,0.02,0.0,0.3,1.77,0.95,0.02,0.0,0.23,1.2
-"ICIC/O/E/THE/24/06/0179","ICICI Prudential Energy Opportunities Fund",1.52,0.06,0.01,0.48,2.07,0.63,0.06,0.01,0.36,1.06
-"ICIC/O/E/THE/24/10/0184","ICICI Prudential Equity Minimum Variance Fund",1.7,0.21,0.02,0.94,2.87,0.78,0.21,0.02,0.84,1.85
+"ICIC/O/E/ELS/99/07/0011","ICICI Prudential ELSS - Tax Saver Fund",1.46,0.02,0.0,0.3,1.78,0.96,0.02,0.0,0.23,1.21
+"ICIC/O/E/THE/24/06/0179","ICICI Prudential Energy Opportunities Fund",1.53,0.06,0.01,0.48,2.08,0.64,0.06,0.01,0.36,1.07
+"ICIC/O/E/THE/24/10/0184","ICICI Prudential Equity Minimum Variance Fund",1.71,0.21,0.02,0.94,2.88,0.79,0.21,0.02,0.84,1.86
 "ICIC/O/H/ESF/14/11/0051","ICICI Prudential Equity Savings Fund",0.83,0.13,0.03,0.6,1.59,0.43,0.13,0.03,0.53,1.12
 "ICIC/O/E/THE/20/02/0119","ICICI Prudential ESG Exclusionary Strategy Fund",1.84,0.05,0.01,0.48,2.38,0.96,0.05,0.01,0.35,1.37
 "ICIC/O/E/THE/05/06/0028","ICICI Prudential Exports & Services Fund",1.8,0.03,0.0,0.43,2.26,1.36,0.03,0.0,0.36,1.75
 "ICIC/C/D/FTP/18/10/0098","ICICI Prudential Fixed Maturity Plan - Series 85 - 10 Years Plan I",0.31,0.0,0.0,0.03,0.34,0.09,0.0,0.0,0.01,0.1
 "ICIC/O/E/FCF/21/02/0122","ICICI Prudential Flexi Cap Fund",1.36,0.03,0.0,0.3,1.69,0.62,0.03,0.0,0.19,0.84
 "ICIC/O/D/FLF/13/12/0047","ICICI Prudential Floating Interest Rates Fund",0.7,0.0,0.0,0.11,0.81,0.24,0.0,0.0,0.04,0.28
-"ICIC/O/E/SEC/99/02/0010","ICICI Prudential FMCG Fund",1.8,0.06,0.01,0.54,2.41,1.17,0.06,0.01,0.44,1.68
+"ICIC/O/E/SEC/99/02/0010","ICICI Prudential FMCG Fund",1.8,0.06,0.01,0.55,2.42,1.2,0.06,0.01,0.45,1.72
 "ICIC/O/E/FOC/22/02/0140","ICICI Prudential Focused Fund",1.42,0.09,0.01,0.57,2.09,0.54,0.09,0.01,0.42,1.06
 "ICIC/O/D/GIL/99/07/0012","ICICI Prudential Gilt Fund",0.84,0.0,0.0,0.16,1.0,0.49,0.0,0.0,0.09,0.58
 "ICIC/O/O/FOD/19/06/0109","ICICI Prudential Global Advantage Fund (FoF)",1.14,0.0,0.0,0.21,1.35,0.56,0.0,0.0,0.1,0.66
 "ICIC/O/O/FOO/13/06/0046","ICICI Prudential Global Stable Equity Fund (FoF)",1.17,0.0,0.0,0.19,1.36,0.53,0.0,0.0,0.08,0.61
 "ICIC/O/O/GET/10/04/0038","ICICI Prudential Gold ETF",0.42,0.0,0.0,0.07,0.49,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/FOD/11/08/0041","ICICI Prudential Gold ETF FoF",0.47,0.0,0.0,0.08,0.55,0.11,0.0,0.0,0.02,0.13
-"ICIC/O/E/THE/18/05/0064","ICICI Prudential Healthcare Fund",1.52,0.06,0.0,0.42,2.0,0.86,0.06,0.0,0.32,1.24
+"ICIC/O/E/THE/18/05/0064","ICICI Prudential Healthcare Fund",1.53,0.06,0.0,0.42,2.01,0.87,0.06,0.0,0.32,1.25
 "ICIC/O/E/THE/22/03/0141","ICICI Prudential Housing Opportunities Fund",1.7,0.03,0.0,0.36,2.09,1.0,0.03,0.0,0.26,1.29
 "ICIC/O/O/FOD/03/10/0024","ICICI Prudential Income Plus Arbitrage Omni FoF",0.22,0.0,0.0,0.05,0.27,0.06,0.0,0.0,0.01,0.07
-"ICIC/O/E/THE/18/10/0090","ICICI Prudential India Opportunities Fund",1.3,0.04,0.0,0.36,1.7,0.61,0.04,0.0,0.25,0.9
+"ICIC/O/E/THE/18/10/0090","ICICI Prudential India Opportunities Fund",1.3,0.04,0.0,0.37,1.71,0.62,0.04,0.0,0.26,0.92
 "ICIC/O/E/THE/05/06/0027","ICICI Prudential Infrastructure Fund",1.53,0.03,0.0,0.36,1.92,1.0,0.03,0.0,0.28,1.31
-"ICIC/O/E/THE/23/02/0171","ICICI Prudential Innovation Fund",1.53,0.09,0.01,0.51,2.14,0.7,0.09,0.01,0.4,1.2
+"ICIC/O/E/THE/23/02/0171","ICICI Prudential Innovation Fund",1.53,0.09,0.01,0.51,2.14,0.72,0.09,0.01,0.41,1.23
 "ICIC/O/E/LMF/98/05/0001","ICICI Prudential Large & Mid Cap Fund",1.34,0.09,0.01,0.52,1.96,0.69,0.09,0.01,0.41,1.2
 "ICIC/O/E/LCF/98/05/0006","ICICI Prudential Large Cap Fund (Erstwhile Bluechip Fund)",1.13,0.03,0.0,0.32,1.48,0.72,0.03,0.0,0.25,1.0
 "ICIC/O/L/LCY/26/06/0206","ICICI Prudential Life Cycle Fund 2031",1.82,0.22,0.04,1.29,3.37,0.88,0.22,0.04,1.16,2.3
-"ICIC/O/L/LCY/26/05/0207","ICICI Prudential Life Cycle Fund 2036",2.07,0.19,0.03,1.22,3.51,0.99,0.19,0.03,1.1,2.31
+"ICIC/O/L/LCY/26/05/0207","ICICI Prudential Life Cycle Fund 2036",2.07,0.19,0.03,1.23,3.52,1.04,0.19,0.03,1.11,2.37
 "ICIC/O/L/LCY/26/06/0208","ICICI Prudential Life Cycle Fund 2041",2.07,0.12,0.02,0.87,3.08,1.04,0.12,0.02,0.75,1.93
 "ICIC/O/D/LIF/98/05/0007","ICICI Prudential Liquid Fund",0.25,0.0,0.0,0.05,0.3,0.17,0.0,0.0,0.03,0.2
 "ICIC/O/D/LON/98/05/0002","ICICI Prudential Long Term Fund",0.78,0.0,0.0,0.13,0.91,0.37,0.0,0.0,0.06,0.43
@@ -954,12 +954,12 @@
 "ICIC/O/D/MDF/12/02/0042","ICICI Prudential Medium Term Fund",1.14,0.0,0.0,0.2,1.34,0.62,0.0,0.0,0.11,0.73
 "ICIC/O/D/MLD/08/05/0033","ICICI Prudential Medium to Long Term Fund",0.83,0.0,0.0,0.14,0.97,0.5,0.0,0.0,0.09,0.59
 "ICIC/O/E/MIF/04/06/0026","ICICI Prudential Mid Cap Fund",1.52,0.01,0.0,0.3,1.83,0.85,0.01,0.0,0.2,1.06
-"ICIC/O/E/THE/18/12/0106","ICICI Prudential MNC Fund",1.79,0.02,0.0,0.32,2.13,0.97,0.02,0.0,0.24,1.23
+"ICIC/O/E/THE/18/12/0106","ICICI Prudential MNC Fund",1.79,0.02,0.0,0.32,2.13,0.98,0.02,0.0,0.24,1.24
 "ICIC/O/D/MMF/98/05/0008","ICICI Prudential Money Market Fund",0.26,0.0,0.0,0.04,0.3,0.18,0.0,0.0,0.03,0.21
 "ICIC/O/H/MAA/02/09/0018","ICICI Prudential Multi Asset Allocation Fund",1.06,0.03,0.01,0.31,1.41,0.57,0.03,0.01,0.23,0.84
 "ICIC/O/E/MCF/01/08/0016","ICICI Prudential Multi Cap Fund",1.42,0.02,0.0,0.3,1.74,0.77,0.02,0.0,0.2,0.99
 "ICIC/O/O/FOD/03/10/0020","ICICI Prudential Multi Sector Passive FoF",0.4,0.01,0.0,0.08,0.49,0.18,0.01,0.0,0.04,0.23
-"ICIC/O/O/FOD/26/01/0204","ICICI Prudential Multi-Asset Active FoF",1.18,0.01,0.0,0.18,1.37,0.2,0.01,0.0,0.06,0.27
+"ICIC/O/O/FOD/26/01/0204","ICICI Prudential Multi-Asset Active FoF",1.18,0.01,0.0,0.17,1.36,0.17,0.01,0.0,0.05,0.23
 "ICIC/O/O/EET/21/08/0128","ICICI Prudential NASDAQ 100 Index Fund",0.9,0.01,0.0,0.16,1.07,0.58,0.01,0.0,0.1,0.69
 "ICIC/O/O/DET/22/11/0163","ICICI Prudential Nifty 10 Yr Benchmark G-SEC ETF",0.12,0.0,0.0,0.02,0.14,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/EET/13/01/0045","ICICI Prudential Nifty 100 ETF",0.41,0.0,0.0,0.09,0.5,0.0,0.0,0.0,0.0,0.0
@@ -1027,10 +1027,10 @@
 "ICIC/O/D/SDF/98/05/0003","ICICI Prudential Short Term Fund",0.85,0.0,0.0,0.15,1.0,0.38,0.0,0.0,0.07,0.45
 "ICIC/O/O/OET/21/12/0137","ICICI Prudential Silver ETF",0.34,0.0,0.0,0.06,0.4,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/FOD/21/12/0138","ICICI Prudential Silver ETF FoF",0.56,0.0,0.0,0.1,0.66,0.17,0.0,0.0,0.03,0.2
-"ICIC/O/E/SCF/07/06/0031","ICICI Prudential Small Cap Fund",1.51,0.07,0.01,0.47,2.06,0.71,0.07,0.01,0.35,1.14
+"ICIC/O/E/SCF/07/06/0031","ICICI Prudential Small Cap Fund",1.51,0.07,0.01,0.48,2.07,0.73,0.07,0.01,0.36,1.17
 "ICIC/O/O/FOO/21/11/0133","ICICI Prudential Strategic Metal and Energy Equity Fund of Fund",0.85,0.0,0.0,0.14,0.99,0.27,0.0,0.0,0.04,0.31
-"ICIC/O/E/SEC/00/01/0014","ICICI Prudential Technology Fund",1.47,0.04,0.0,0.39,1.9,0.9,0.04,0.0,0.3,1.24
-"ICIC/O/E/THE/22/09/0155","ICICI Prudential Transportation and Logistics Fund",1.65,0.04,0.0,0.38,2.07,0.94,0.04,0.0,0.29,1.27
+"ICIC/O/E/SEC/00/01/0014","ICICI Prudential Technology Fund",1.47,0.04,0.0,0.39,1.9,0.92,0.04,0.0,0.3,1.26
+"ICIC/O/E/THE/22/09/0155","ICICI Prudential Transportation and Logistics Fund",1.65,0.04,0.0,0.39,2.08,0.99,0.04,0.0,0.3,1.33
 "ICIC/O/D/USD/09/06/0035","ICICI Prudential Ultra Short Term Fund",0.68,0.0,0.0,0.12,0.8,0.34,0.0,0.0,0.06,0.4
 "ICIC/O/D/LOW/98/05/0005","ICICI Prudential Ultra Short to Short Term Fund",0.45,0.0,0.0,0.08,0.53,0.36,0.0,0.0,0.06,0.42
 "ICIC/O/E/THE/12/03/0043","ICICI Prudential US Bluechip Equity Fund",1.63,0.05,0.0,0.29,1.97,1.0,0.05,0.0,0.18,1.23
