@@ -733,13 +733,13 @@
 "HDFC/C/D/FTP/23/02/0125","HDFC Charity Fund For Cancer Cure",0.03,0.0,0.0,0.01,0.04,0.03,0.0,0.0,0.0,0.03
 "HDFC/C/D/FTP/26/10/0155","HDFC Charity Fund For Cancer Cure (FEB 2030)",0.03,0.0,0.0,0.01,0.04,0.03,0.0,0.0,0.01,0.04
 "HDFC/O/S/CHI/01/01/0007","HDFC Children's Fund",1.49,0.01,0.0,0.25,1.75,0.83,0.01,0.0,0.17,1.01
-"HDFC/O/H/CHF/03/10/0011","HDFC Conservative Hybrid Fund",1.44,0.01,0.0,0.26,1.71,1.03,0.01,0.0,0.19,1.23
+"HDFC/O/H/CHF/03/10/0011","HDFC Conservative Hybrid Fund",1.44,0.01,0.0,0.26,1.71,1.03,0.01,0.0,0.2,1.24
 "HDFC/O/E/THE/23/04/0124","HDFC Consumption Fund",1.92,0.04,0.01,0.45,2.42,1.03,0.04,0.01,0.31,1.39
 "HDFC/O/D/CBF/18/03/0040","HDFC Corporate Bond Fund",0.53,0.0,0.0,0.1,0.63,0.32,0.0,0.0,0.06,0.38
 "HDFC/O/D/CRF/18/03/0042","HDFC Credit Risk Fund",1.29,0.0,0.0,0.23,1.52,0.89,0.0,0.0,0.16,1.05
 "HDFC/O/O/DIN/25/03/0140","HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.2,0.01,0.0,0.04,0.25,0.07,0.01,0.0,0.01,0.09
 "HDFC/O/O/DIN/26/02/0147","HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",0.25,0.01,0.0,0.05,0.31,0.1,0.01,0.0,0.02,0.13
-"HDFC/O/E/SEC/23/01/0123","HDFC Defence Fund",1.46,0.01,0.0,0.27,1.74,0.69,0.01,0.0,0.17,0.87
+"HDFC/O/E/SEC/23/01/0123","HDFC Defence Fund",1.47,0.01,0.0,0.27,1.75,0.7,0.01,0.0,0.17,0.88
 "HDFC/O/O/FOO/21/08/0079","HDFC Developed World Overseas Equity Passive FoF",0.52,0.0,0.0,0.09,0.61,0.18,0.0,0.0,0.03,0.21
 "HDFC/O/O/FOD/25/07/0142","HDFC Diversified Equity All Cap Active FoF",1.09,0.0,0.0,0.05,1.14,0.26,0.0,0.0,0.03,0.29
 "HDFC/O/E/DYF/20/08/0075","HDFC Dividend Yield Fund",1.59,0.01,0.0,0.24,1.84,0.71,0.01,0.0,0.13,0.85
@@ -757,7 +757,7 @@
 "HDFC/O/O/GET/10/06/0019","HDFC Gold ETF",0.5,0.0,0.0,0.09,0.59,0.0,0.0,0.0,0.0,0.0
 "HDFC/O/O/FOD/11/09/0020","HDFC Gold ETF Fund of Fund",0.4,0.0,0.0,0.06,0.46,0.17,0.0,0.0,0.03,0.2
 "HDFC/O/O/FOD/26/03/0148","HDFC Gold Silver Passive FoF",0.42,0.0,0.0,0.07,0.49,0.12,0.0,0.0,0.02,0.14
-"HDFC/O/E/THE/17/09/0029","HDFC Housing Opportunities Fund",1.89,0.02,0.0,0.4,2.31,1.15,0.02,0.0,0.27,1.44
+"HDFC/O/E/THE/17/09/0029","HDFC Housing Opportunities Fund",1.89,0.02,0.0,0.4,2.31,1.15,0.02,0.0,0.28,1.45
 "HDFC/O/O/FOD/18/03/0041","HDFC Income Plus Arbitrage Active FoF",0.29,0.0,0.0,0.05,0.34,0.02,0.0,0.0,0.0,0.02
 "HDFC/O/O/FOD/25/10/0146","HDFC Income Plus Arbitrage Omni FoF",0.6,0.0,0.0,0.07,0.67,0.28,0.0,0.0,0.03,0.31
 "HDFC/O/E/THE/08/01/0018","HDFC Infrastructure Fund",1.74,0.04,0.01,0.41,2.2,0.99,0.04,0.01,0.29,1.33
@@ -766,7 +766,7 @@
 "HDFC/O/E/LCF/96/10/0004","HDFC Large Cap Fund",1.29,0.01,0.0,0.25,1.55,0.81,0.01,0.0,0.18,1.0
 "HDFC/O/D/LIF/00/10/0006","HDFC Liquid Fund",0.25,0.0,0.0,0.05,0.3,0.17,0.0,0.0,0.03,0.2
 "HDFC/O/D/LON/22/07/0109","HDFC Long Term Fund",0.53,0.0,0.0,0.1,0.63,0.24,0.0,0.0,0.04,0.28
-"HDFC/O/E/THE/24/02/0133","HDFC Manufacturing Fund",1.49,0.02,0.0,0.28,1.79,0.72,0.02,0.0,0.19,0.93
+"HDFC/O/E/THE/24/02/0133","HDFC Manufacturing Fund",1.5,0.02,0.0,0.28,1.8,0.73,0.02,0.0,0.19,0.94
 "HDFC/O/D/MDF/18/03/0035","HDFC Medium Term Fund",1.08,0.0,0.0,0.19,1.27,0.59,0.0,0.0,0.11,0.7
 "HDFC/O/D/MLD/00/07/0005","HDFC Medium to Long Term Fund",1.17,0.0,0.0,0.21,1.38,0.68,0.0,0.0,0.12,0.8
 "HDFC/O/E/MIF/07/04/0015","HDFC Mid Cap Fund",1.08,0.01,0.0,0.22,1.31,0.59,0.01,0.0,0.13,0.73
@@ -821,7 +821,7 @@
 "HDFC/O/E/SEC/23/03/0129","HDFC Pharma and Healthcare Fund",1.6,0.04,0.01,0.39,2.04,0.72,0.04,0.01,0.26,1.03
 "HDFC/O/S/RET/15/08/0024","HDFC Retirement Fund - Equity Plan",1.54,0.01,0.0,0.23,1.78,0.73,0.01,0.0,0.15,0.89
 "HDFC/O/S/RET/15/08/0026","HDFC Retirement Fund - Hybrid-Debt Plan",1.85,0.02,0.02,0.44,2.33,0.99,0.02,0.02,0.32,1.35
-"HDFC/O/S/RET/15/08/0025","HDFC Retirement Fund - Hybrid-Equity Plan",1.8,0.01,0.0,0.33,2.14,0.91,0.01,0.0,0.19,1.11
+"HDFC/O/S/RET/15/08/0025","HDFC Retirement Fund - Hybrid-Equity Plan",1.81,0.01,0.0,0.33,2.15,0.92,0.01,0.0,0.19,1.12
 "HDFC/O/D/SDF/18/03/0039","HDFC Short Term Fund",0.57,0.0,0.0,0.1,0.67,0.33,0.0,0.0,0.06,0.39
 "HDFC/O/O/OET/22/03/0092","HDFC Silver ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
 "HDFC/O/O/FOD/22/08/0096","HDFC Silver ETF Fund of Fund",0.47,0.0,0.0,0.09,0.56,0.18,0.0,0.0,0.04,0.22
