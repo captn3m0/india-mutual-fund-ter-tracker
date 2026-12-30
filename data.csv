@@ -367,14 +367,14 @@
 "BBNP/O/E/THE/25/05/0052","Baroda BNP Paribas Business Conglomerates Fund",2.07,0.04,0.0,0.46,2.57,1.23,0.04,0.0,0.31,1.58
 "BBNP/O/E/THE/21/07/0028","Baroda BNP Paribas Business Cycle Fund",2.07,0.03,0.0,0.42,2.52,0.83,0.03,0.0,0.21,1.07
 "BBNP/O/S/CHI/24/09/0046","Baroda BNP Paribas Children's Fund",2.1,0.05,0.0,0.46,2.61,0.95,0.05,0.0,0.27,1.27
-"BBNP/O/H/CHF/04/07/0004","Baroda BNP Paribas Conservative Hybrid Fund",1.69,0.02,0.0,0.34,2.05,0.41,0.02,0.0,0.1,0.53
+"BBNP/O/H/CHF/04/07/0004","Baroda BNP Paribas Conservative Hybrid Fund",1.69,0.02,0.0,0.34,2.05,0.41,0.02,0.0,0.11,0.54
 "BBNP/O/D/CBF/08/07/0010","Baroda BNP Paribas Corporate Bond Fund",0.42,0.01,0.0,0.08,0.51,0.18,0.01,0.0,0.03,0.22
 "BBNP/O/E/DYF/24/03/0043","Baroda BNP Paribas Dividend Yield Fund",2.08,0.04,0.0,0.45,2.57,1.05,0.04,0.0,0.27,1.36
 "BBNP/O/D/DBF/04/07/0005","Baroda BNP Paribas Dynamic Term Fund",1.44,0.01,0.01,0.26,1.72,0.61,0.01,0.01,0.11,0.74
 "BBNP/O/E/ELS/05/09/0008","Baroda BNP Paribas ELSS Tax Saver Fund",1.95,0.05,0.0,0.44,2.44,0.92,0.05,0.0,0.26,1.23
 "BBNP/O/E/THE/24/09/0047","Baroda BNP Paribas Energy Opportunities Fund",2.07,0.06,0.0,0.48,2.61,1.18,0.06,0.0,0.33,1.57
 "BBNP/O/H/ESF/19/02/0022","Baroda BNP Paribas Equity Savings Fund",2.1,0.07,0.02,0.64,2.83,1.11,0.07,0.02,0.48,1.68
-"BBNP/O/E/THE/26/01/0053","Baroda BNP Paribas ESG Best-In-Class Strategy Fund",2.06,0.07,0.0,0.52,2.65,0.79,0.07,0.0,0.29,1.15
+"BBNP/O/E/THE/26/01/0053","Baroda BNP Paribas ESG Best-In-Class Strategy Fund",2.06,0.07,0.0,0.52,2.65,0.79,0.07,0.0,0.3,1.16
 "BNPP/O/E/FCF/22/05/0029","Baroda BNP Paribas Flexi Cap Fund",1.85,0.08,0.0,0.48,2.41,0.86,0.08,0.0,0.31,1.25
 "BBNP/O/E/FOC/17/06/0017","Baroda BNP Paribas Focused Fund",2.07,0.15,0.01,0.67,2.9,0.58,0.15,0.01,0.41,1.15
 "BBNP/O/D/GIL/02/01/0002","Baroda BNP Paribas Gilt Fund",0.36,0.01,0.01,0.06,0.44,0.13,0.01,0.01,0.02,0.17
@@ -432,7 +432,7 @@
 "CANA/O/E/LMF/05/02/0010","Canara Robeco Large and Mid Cap Fund",1.37,0.05,0.0,0.34,1.76,0.54,0.05,0.0,0.19,0.78
 "CANA/O/E/LCF/10/03/0014","Canara Robeco Large Cap Fund",1.43,0.02,0.0,0.3,1.75,0.47,0.02,0.0,0.13,0.62
 "CANA/O/D/LIF/02/01/0005","Canara Robeco Liquid Fund",0.14,0.0,0.0,0.02,0.16,0.07,0.0,0.0,0.01,0.08
-"CANA/O/E/THE/23/12/0025","Canara Robeco Manufacturing Fund",1.82,0.07,0.0,0.43,2.32,0.75,0.07,0.0,0.27,1.09
+"CANA/O/E/THE/23/12/0025","Canara Robeco Manufacturing Fund",1.82,0.07,0.0,0.44,2.33,0.75,0.07,0.0,0.27,1.09
 "CANA/O/D/MLD/02/05/0006","Canara Robeco Medium to Long Term Fund",1.59,0.0,0.0,0.25,1.84,0.61,0.0,0.0,0.11,0.72
 "CANA/O/E/MIF/21/12/0023","Canara Robeco Mid Cap Fund",1.59,0.08,0.0,0.43,2.1,0.53,0.08,0.0,0.26,0.87
 "CANA/O/H/MAA/25/02/0027","Canara Robeco Multi Asset Allocation Fund",1.79,0.07,0.01,0.45,2.32,0.64,0.07,0.01,0.27,0.99
@@ -513,7 +513,7 @@
 "DSPM/O/O/EIN/18/10/0038","DSP Nifty 50 Index Fund",0.33,0.01,0.0,0.1,0.44,0.15,0.01,0.0,0.07,0.23
 "DSPM/O/O/EIN/25/10/0093","DSP Nifty 500 Index Fund",0.8,0.01,0.0,0.24,1.05,0.17,0.01,0.0,0.14,0.32
 "DSPM/O/O/EET/22/12/0055","DSP Nifty Bank ETF",0.0,0.0,0.0,0.0,0.0,0.13,0.0,0.0,0.03,0.16
-"DSPM/O/O/EIN/24/04/0074","DSP Nifty Bank Index Fund",0.8,0.01,0.0,0.18,0.99,0.17,0.01,0.0,0.09,0.27
+"DSPM/O/O/EIN/24/04/0074","DSP Nifty Bank Index Fund",0.8,0.01,0.0,0.19,1.0,0.17,0.01,0.0,0.09,0.27
 "DSPM/O/O/EET/26/04/0097","DSP Nifty FMCG ETF",0.0,0.0,0.0,0.0,0.0,0.15,0.01,0.01,0.22,0.39
 "DSPM/O/O/EET/23/07/0070","DSP Nifty Healthcare ETF",0.0,0.0,0.0,0.0,0.0,0.17,0.0,0.0,0.05,0.22
 "DSPM/O/O/EIN/25/01/0084","DSP Nifty Healthcare Index Fund",0.8,0.01,0.0,0.25,1.06,0.21,0.01,0.0,0.16,0.38
@@ -542,7 +542,7 @@
 "DSPM/O/D/SDF/02/08/0008","DSP Short Term Fund",0.68,0.01,0.02,0.12,0.83,0.3,0.01,0.02,0.05,0.38
 "DSPM/O/O/OET/22/02/0051","DSP Silver ETF",0.0,0.0,0.0,0.0,0.0,0.34,0.0,0.0,0.06,0.4
 "DSPM/O/O/FOD/25/03/0081","DSP Silver ETF Fund of Fund",0.9,0.01,0.0,0.1,1.01,0.58,0.01,0.0,0.05,0.64
-"DSPM/O/E/SCF/06/09/0015","DSP Small Cap Fund",1.4,0.01,0.0,0.28,1.69,0.66,0.01,0.0,0.16,0.83
+"DSPM/O/E/SCF/06/09/0015","DSP Small Cap Fund",1.4,0.01,0.0,0.29,1.7,0.66,0.01,0.0,0.16,0.83
 "DSPM/O/D/USD/06/05/0013","DSP Ultra Short Term Fund",0.86,0.01,0.0,0.14,1.01,0.25,0.01,0.0,0.04,0.3
 "DSPM/O/D/LOW/14/11/0029","DSP Ultra Short to Short Term Fund",0.52,0.01,0.01,0.09,0.63,0.25,0.01,0.01,0.04,0.31
 "DSPM/O/O/FOO/24/01/0072","DSP US Specific Debt Passive FoF",0.21,0.02,0.0,0.02,0.25,0.16,0.02,0.0,0.01,0.19
@@ -667,7 +667,7 @@
 "INDB/O/E/ELS/17/08/0006","Groww ELSS Tax Saver Fund",2.08,0.15,0.01,0.59,2.83,0.83,0.15,0.01,0.44,1.43
 "GROW/O/D /GIL/25/03/0029","Groww Gilt Fund",1.43,0.0,0.03,0.21,1.67,0.45,0.0,0.03,0.08,0.56
 "GROW/O/O/GET/24/09/0020","Groww Gold ETF",0.0,0.0,0.0,0.0,0.0,0.6,0.0,0.0,0.11,0.71
-"GROW/O/O/FOD/24/09/0021","Groww Gold ETF FoF",0.3,0.01,0.0,0.05,0.36,0.1,0.01,0.0,0.03,0.14
+"GROW/O/O/FOD/24/09/0021","Groww Gold ETF FoF",0.3,0.01,0.0,0.06,0.37,0.1,0.01,0.0,0.03,0.14
 "INDB/O/E/LCF/11/11/0002","Groww Large Cap Fund",2.09,0.14,0.01,0.59,2.83,1.18,0.14,0.01,0.48,1.81
 "INDB/O/D/LIF/11/10/0001","Groww Liquid Fund",0.18,0.01,0.01,0.02,0.22,0.09,0.01,0.01,0.01,0.12
 "GROW/O/D /MMF/25/09/0048","Groww Money Market Fund",0.74,0.0,0.01,0.1,0.85,0.2,0.0,0.01,0.03,0.24
@@ -846,7 +846,7 @@
 "LTMF/O/H/DAA/10/10/0017","HSBC Balanced Advantage Fund",1.82,0.07,0.01,0.56,2.46,0.7,0.07,0.01,0.36,1.14
 "LTMF/O/D/BPF/12/02/0022","HSBC Banking and PSU Debt Fund",0.51,0.01,0.0,0.09,0.61,0.23,0.01,0.0,0.04,0.28
 "HSBC/O/O/FOO/11/02/0013","HSBC Brazil Fund",1.2,0.0,0.0,0.21,1.41,0.78,0.0,0.0,0.14,0.92
-"LTMF/O/E/THE/14/07/0025","HSBC Business Cycles Fund",1.86,0.04,0.0,0.41,2.31,0.84,0.04,0.0,0.23,1.11
+"LTMF/O/E/THE/14/07/0025","HSBC Business Cycles Fund",1.87,0.04,0.0,0.41,2.32,0.85,0.04,0.0,0.23,1.12
 "HSBC/O/H/CHF/04/01/0006","HSBC Conservative Hybrid Fund",1.81,0.02,0.0,0.36,2.19,0.96,0.02,0.0,0.21,1.19
 "HSBC/O/E/THE/23/05/0036","HSBC Consumption Fund",1.78,0.02,0.0,0.37,2.17,0.66,0.02,0.0,0.17,0.85
 "LTMF/O/D/CBF/97/01/0001","HSBC Corporate Bond Fund",0.51,0.0,0.0,0.09,0.6,0.28,0.0,0.0,0.05,0.33
@@ -854,7 +854,7 @@
 "HSBC/O/D/DIN/22/03/0029","HSBC CRISIL IBX 50:50 Gilt Plus SDL APR 2028 Index Fund",0.33,0.0,0.0,0.06,0.39,0.16,0.0,0.0,0.03,0.19
 "HSBC/O/D/DIN/23/01/0035","HSBC CRISIL IBX Gilt June 2027 Index Fund",0.3,0.0,0.0,0.05,0.35,0.13,0.0,0.0,0.02,0.15
 "LTMF/O/D/DBF/06/07/0011","HSBC Dynamic Term Fund",0.68,0.02,0.01,0.12,0.83,0.23,0.02,0.01,0.04,0.3
-"LTMF/O/E/ELS/05/09/0009","HSBC ELSS Tax Saver Fund",1.62,0.02,0.0,0.33,1.97,0.96,0.02,0.0,0.21,1.19
+"LTMF/O/E/ELS/05/09/0009","HSBC ELSS Tax Saver Fund",1.63,0.02,0.0,0.33,1.98,0.97,0.02,0.0,0.21,1.2
 "LTMF/O/H/ESF/11/03/0020","HSBC Equity Savings Fund",1.35,0.14,0.03,0.79,2.31,0.51,0.14,0.03,0.64,1.32
 "HSBC/O/E/SEC/24/12/0039","HSBC Financial Services Fund",1.93,0.03,0.0,0.41,2.37,0.7,0.03,0.0,0.19,0.92
 "HSBC/O/E/FCF/04/01/0005","HSBC Flexi Cap Fund",1.57,0.06,0.0,0.41,2.04,0.9,0.06,0.0,0.29,1.25
@@ -864,10 +864,10 @@
 "HSBC/O/O/GET/26/02/0041","HSBC Gold ETF",0.0,0.0,0.0,0.0,0.0,0.53,0.0,0.0,0.09,0.62
 "HSBC/O/O/FOD/26/03/0042","HSBC Gold ETF Fund of Fund",0.37,0.0,0.0,0.07,0.44,0.06,0.0,0.0,0.01,0.07
 "HSBC/O/O/FOD/13/12/0015","HSBC Income Plus Arbitrage Active FoF (Erstwhile HSBC Managed Solution India - Conservative Plan)",0.43,0.0,0.0,0.08,0.51,0.13,0.0,0.0,0.02,0.15
-"HSBC/O/E/THE/24/07/0038","HSBC India Export Opportunities Fund",1.83,0.06,0.0,0.44,2.33,0.7,0.06,0.0,0.24,1.0
-"LTMF/O/E/SEC/07/05/0013","HSBC Infrastructure Fund",1.72,0.03,0.0,0.37,2.12,0.86,0.03,0.0,0.21,1.1
+"HSBC/O/E/THE/24/07/0038","HSBC India Export Opportunities Fund",1.83,0.06,0.0,0.45,2.34,0.7,0.06,0.0,0.24,1.0
+"LTMF/O/E/SEC/07/05/0013","HSBC Infrastructure Fund",1.73,0.03,0.0,0.37,2.13,0.87,0.03,0.0,0.21,1.11
 "HSBC/O/E/LMF/19/02/0022","HSBC Large & Mid Cap Fund",1.55,0.16,0.01,0.64,2.36,0.63,0.16,0.01,0.47,1.27
-"HSBC/O/E/LCF/02/08/0003","HSBC Large Cap Fund",1.78,0.06,0.0,0.45,2.29,1.01,0.06,0.0,0.31,1.38
+"HSBC/O/E/LCF/02/08/0003","HSBC Large Cap Fund",1.77,0.06,0.0,0.45,2.28,1.01,0.06,0.0,0.31,1.38
 "HSBC/O/D/LIF/02/08/0001","HSBC Liquid Fund",0.19,0.0,0.0,0.03,0.22,0.11,0.0,0.0,0.02,0.13
 "LTMF/O/D/MDF/15/01/0026","HSBC Medium Term Fund",0.94,0.01,0.0,0.17,1.12,0.34,0.01,0.0,0.06,0.41
 "HSBC/O/D/MLD/02/08/0002","HSBC Medium to Long Term Fund",1.08,0.02,0.01,0.19,1.3,0.51,0.02,0.01,0.09,0.63
@@ -1100,7 +1100,7 @@
 "ITIM/O/D/DBF/21/05/0013","ITI Dynamic Term Fund",1.0,0.0,0.09,0.14,1.23,0.17,0.0,0.09,0.03,0.29
 "ITIM/O/E/ELS/19/02/0002","ITI ELSS Tax Saver Fund",2.1,0.07,0.0,0.44,2.61,0.64,0.07,0.0,0.25,0.96
 "ITIM/O/E/FCF/22/12/0017","ITI Flexi Cap Fund",1.76,0.09,0.0,0.43,2.28,0.51,0.09,0.0,0.27,0.87
-"ITIM/O/E/FOC/23/02/0018","ITI Focused Fund",2.05,0.09,0.0,0.49,2.63,0.59,0.09,0.0,0.28,0.96
+"ITIM/O/E/FOC/23/02/0018","ITI Focused Fund",2.06,0.09,0.0,0.49,2.64,0.59,0.09,0.0,0.28,0.96
 "ITIM/O/E/LMF/24/06/0019","ITI Large & Mid Cap Fund",2.04,0.09,0.0,0.47,2.6,0.66,0.09,0.0,0.3,1.05
 "ITIM/O/E/LCF/19/12/0007","ITI Large Cap Fund",2.09,0.08,0.0,0.43,2.6,0.59,0.08,0.0,0.25,0.92
 "ITIM/O/D/LIF/19/02/0003","ITI Liquid Fund",0.2,0.0,0.01,0.03,0.24,0.13,0.0,0.01,0.02,0.16
@@ -1112,7 +1112,7 @@
 "ITIM/O/E/SCF/19/12/0008","ITI Small Cap Fund",1.63,0.1,0.01,0.44,2.18,0.45,0.1,0.01,0.28,0.84
 "TIM/O/D/USD/21/02/0011","ITI Ultra Short Term Fund",0.79,0.01,0.0,0.11,0.91,0.17,0.01,0.0,0.03,0.21
 "ITIM/O/E/VAF/21/02/0012","ITI Value Fund",2.1,0.2,0.01,0.69,3.0,0.6,0.2,0.01,0.49,1.3
-"JBMF/O/H/ARB/25/11/0011","Jioblackrock Arbitrage Fund",0.89,0.22,0.08,2.09,3.28,0.27,0.18,0.07,1.56,2.08
+"JBMF/O/H/ARB/25/11/0011","Jioblackrock Arbitrage Fund",0.89,0.22,0.08,2.09,3.28,0.27,0.18,0.07,1.57,2.09
 "JBMF/O/H/BAF/26/05/0016","Jioblackrock Balanced Advantage Fund",1.76,0.18,0.03,0.98,2.95,0.48,0.18,0.03,0.75,1.44
 "JBMF/O/O/OIN/26/10/0021","Jioblackrock CRISIL-IBX AAA Financial Services Index - SEP 2027 Fund",0.2,0.0,0.0,0.03,0.23,0.1,0.0,0.0,0.02,0.12
 "JBMF/O/O/OIN/26/10/0020","Jioblackrock CRISIL-IBX AAA Nbfc Index - JUN 2027 Fund",0.2,0.0,0.0,0.03,0.23,0.1,0.0,0.0,0.02,0.12
@@ -1135,7 +1135,7 @@
 "JMFI/O/H/ARB/06/04/0007","JM Arbitrage Fund",0.91,0.13,0.05,1.01,2.1,0.35,0.13,0.05,0.92,1.45
 "JMFI/O/D/DBF/03/04/0006","JM Dynamic Term Fund",0.8,0.0,0.0,0.13,0.93,0.37,0.0,0.0,0.06,0.43
 "JMFI/O/E/ELS/07/11/0009","JM ELSS - Tax Saver Fund",2.1,0.08,0.0,0.5,2.68,0.94,0.08,0.0,0.33,1.35
-"JMFI/O/E/FCF/08/02/0011","JM Flexi Cap Fund",1.6,0.12,0.01,0.54,2.27,0.57,0.12,0.01,0.37,1.07
+"JMFI/O/E/FCF/08/02/0011","JM Flexi Cap Fund",1.6,0.12,0.01,0.54,2.27,0.58,0.12,0.01,0.37,1.08
 "JMFI/O/E/FOC/07/12/0010","JM Focused Fund",2.1,0.12,0.01,0.6,2.83,0.73,0.12,0.01,0.38,1.24
 "JMFI/O/E/LMF/25/04/0017","JM Large & Mid Cap Fund",2.1,0.08,0.01,0.53,2.72,0.67,0.08,0.01,0.29,1.05
 "JMFI/O/E/LCF/94/02/0001","JM Large Cap Fund",2.1,0.08,0.0,0.51,2.69,0.84,0.08,0.0,0.31,1.23
@@ -1145,7 +1145,7 @@
 "JMFI/O/H/MAA/26/01/0018","JM Multi Asset Allocation Fund",1.82,0.16,0.01,0.66,2.65,0.42,0.16,0.01,0.41,1.0
 "JMFI/O/D/ONF/19/11/0012","JM Overnight Fund",0.13,0.0,0.03,0.02,0.18,0.07,0.0,0.03,0.01,0.11
 "JMFI/O/D/SDF/21/11/0013","JM Short Term Fund",0.93,0.0,0.0,0.15,1.08,0.32,0.0,0.0,0.06,0.38
-"JMFI/O/E/SCF/23/11/0016","JM Small Cap Fund",1.94,0.09,0.01,0.5,2.54,0.61,0.09,0.01,0.29,1.0
+"JMFI/O/E/SCF/23/11/0016","JM Small Cap Fund",1.95,0.09,0.01,0.5,2.55,0.62,0.09,0.01,0.29,1.01
 "JMFI/O/D/LOW/06/08/0008","JM Ultra Short to Short Term Fund",0.72,0.0,0.0,0.11,0.83,0.36,0.0,0.0,0.06,0.42
 "JMFI/O/E/VAF/97/03/0005","JM Value Fund",2.04,0.13,0.01,0.61,2.79,1.06,0.13,0.01,0.46,1.66
 "KOTM/O/E/THE/25/07/0151","Kotak Active Momentum Fund",1.8,0.0885,0.0194,0.9454,2.8533,0.7,0.0885,0.0194,0.78,1.5879
@@ -1284,8 +1284,8 @@
 "LICM/O/S/CHI/01/09/0008","LIC MF Children's Fund",2.09,0.16,0.01,0.61,2.87,1.39,0.16,0.01,0.57,2.13
 "LICM/O/H/CHF/98/04/0005","LIC MF Conservative Hybrid Fund",1.82,0.04,0.0,0.35,2.21,1.31,0.04,0.0,0.3,1.65
 "LICM/O/E/THE/25/09/0031","LIC MF Consumption Fund",2.1,0.11,0.01,0.53,2.75,0.77,0.11,0.01,0.35,1.24
-"LICM/O/E/DYF/18/09/0021","LIC MF Dividend Yield Fund",2.02,0.07,0.0,0.42,2.51,0.7,0.07,0.0,0.26,1.03
-"LICM/O/E/ELS/97/01/0004","LIC MF ELSS Tax Saver Fund",1.91,0.1,0.01,0.47,2.49,0.88,0.1,0.01,0.34,1.33
+"LICM/O/E/DYF/18/09/0021","LIC MF Dividend Yield Fund",2.03,0.07,0.0,0.42,2.52,0.71,0.07,0.0,0.26,1.04
+"LICM/O/E/ELS/97/01/0004","LIC MF ELSS Tax Saver Fund",1.91,0.1,0.01,0.47,2.49,0.88,0.1,0.01,0.35,1.34
 "LICM/O/H/ESF/10/11/0005","LIC MF Equity Savings Fund",1.99,0.11,0.02,0.67,2.79,1.11,0.11,0.02,0.58,1.82
 "LICM/O/E/FCF/93/01/0002","LIC MF Flexi Cap Fund",1.88,0.19,0.01,0.71,2.79,0.92,0.19,0.01,0.57,1.69
 "LICM/O/E/FOC/17/09/0018","LIC MF Focused Fund",2.1,0.27,0.02,0.96,3.35,1.12,0.27,0.02,0.8,2.21
@@ -1294,14 +1294,14 @@
 "LICM/O/O/GET/11/09/0007","LIC MF Gold Exchange Traded Fund",0.38,0.0,0.0,0.07,0.45,0.0,0.0,0.0,0.0,0.0
 "LICM/O/E/SEC/18/09/0022","LIC MF Healthcare Fund",2.1,0.1,0.01,0.54,2.75,0.97,0.1,0.01,0.37,1.45
 "LICM/O/E/THE/07/11/0014","LIC MF Infrastructure Fund",1.87,0.14,0.01,0.56,2.58,0.67,0.14,0.01,0.42,1.24
-"LICM/O/E/LMF/14/12/0016","LIC MF Large & Mid Cap Fund",1.67,0.21,0.01,0.65,2.54,0.55,0.21,0.01,0.54,1.31
+"LICM/O/E/LMF/14/12/0016","LIC MF Large & Mid Cap Fund",1.67,0.21,0.01,0.65,2.54,0.55,0.21,0.01,0.55,1.32
 "LICM/O/E/LCF/94/07/0003","LIC MF Large Cap Fund",1.83,0.11,0.01,0.51,2.46,0.85,0.11,0.01,0.38,1.35
 "LICM/O/D/LIF/02/02/0009","LIC MF Liquid Fund",0.17,0.0,0.0,0.03,0.2,0.11,0.0,0.0,0.02,0.13
-"LICM/O/E/THE/24/09/0029","LIC MF Manufacturing Fund",2.03,0.18,0.01,0.63,2.85,0.78,0.18,0.01,0.51,1.48
+"LICM/O/E/THE/24/09/0029","LIC MF Manufacturing Fund",2.04,0.18,0.01,0.63,2.86,0.79,0.18,0.01,0.51,1.49
 "LICM/O/D/MLD/99/02/0006","LIC MF Medium to Long Term Fund",0.53,0.01,0.0,0.08,0.62,0.18,0.01,0.0,0.03,0.22
 "LICM/O/E/MIF/16/12/0016","LIC MF Mid Cap Fund",2.1,0.21,0.01,0.75,3.07,1.15,0.21,0.01,0.61,1.98
 "LICM/O/D/MMF/22/06/0026","LIC MF Money Market Fund",0.33,0.0,0.0,0.05,0.38,0.14,0.0,0.0,0.02,0.16
-"LICM/O/H/MAA/24/12/0030","LIC MF Multi Asset Allocation Fund",1.81,0.12,0.01,0.44,2.38,0.6,0.12,0.01,0.35,1.08
+"LICM/O/H/MAA/24/12/0030","LIC MF Multi Asset Allocation Fund",1.82,0.12,0.01,0.44,2.39,0.61,0.12,0.01,0.35,1.09
 "LICM/O/E/MCF/22/07/0027","LIC MF Multi Cap Fund",1.71,0.11,0.01,0.41,2.24,0.45,0.11,0.01,0.31,0.88
 "LICM/O/O/EET/15/12/0020","LIC MF Nifty 100 ETF",0.24,0.0,0.0,0.06,0.3,0.0,0.0,0.0,0.0,0.0
 "LICM/O/O/EET/15/10/0018","LIC MF Nifty 50 ETF",0.07,0.0,0.0,0.02,0.09,0.0,0.0,0.0,0.0,0.0
@@ -1694,24 +1694,24 @@
 "PPFA/O/D/LIF/18/04/0002","Parag Parikh Liquid Fund",0.17,0.0,0.01,0.03,0.21,0.09,0.0,0.01,0.01,0.11
 "PGIM/O/H/AHF/04/01/0006","PGIM India Aggressive Hybrid Equity Fund",2.09,0.03,0.0,0.44,2.56,0.86,0.03,0.0,0.22,1.11
 "PGIM/O/H/ARB/14/06/0016","PGIM India Arbitrage Fund",0.89,0.12,0.04,0.96,2.01,0.31,0.12,0.04,0.85,1.32
-"PGIM/O/H/BAF/20/09/0022","PGIM India Balanced Advantage Fund",2.04,0.05,0.0,0.46,2.55,0.68,0.05,0.0,0.22,0.95
+"PGIM/O/H/BAF/20/09/0022","PGIM India Balanced Advantage Fund",2.05,0.05,0.0,0.46,2.56,0.69,0.05,0.0,0.22,0.96
 "PGIM/O/D/CBF/02/12/0002","PGIM India Corporate Bond Fund",0.88,0.0,0.01,0.16,1.05,0.31,0.0,0.01,0.05,0.37
 "PGIM/O/O/DIN/23/01/0025","PGIM India CRISIL IBX Gilt Index - APR 2028 Fund",0.61,0.0,0.0,0.11,0.72,0.46,0.0,0.0,0.08,0.54
 "PGIM/O/D/DBF/11/10/0012","PGIM India Dynamic Term Fund",1.45,0.0,0.02,0.26,1.73,0.42,0.0,0.02,0.07,0.51
 "PGIM/O/E/ELS/15/05/0017","PGIM India ELSS Tax Saver Fund",2.04,0.06,0.0,0.47,2.57,0.77,0.06,0.0,0.24,1.07
 "PGIM/O/O/FOO/07/07/0009","PGIM India Emerging Markets Equity Fund of Fund",1.35,0.0,0.0,0.24,1.59,0.48,0.0,0.0,0.08,0.56
-"PGIM/O/H/ESF/04/01/0007","PGIM India Equity Savings Fund",1.1,0.08,0.02,0.55,1.75,0.56,0.08,0.02,0.45,1.11
+"PGIM/O/H/ESF/04/01/0007","PGIM India Equity Savings Fund",1.1,0.08,0.02,0.54,1.74,0.56,0.08,0.02,0.45,1.11
 "PGIM/O/E/FCF/13/12/0015","PGIM India Flexi Cap Fund",1.56,0.08,0.0,0.44,2.08,0.5,0.08,0.0,0.25,0.83
 "PGIM/O/D/GIL/08/09/0010","PGIM India Gilt Fund",1.25,0.0,0.02,0.22,1.49,0.45,0.0,0.02,0.08,0.55
 "PGIM/O/O/FOO/10/02/0011","PGIM India Global Equity Opportunities Fund of Fund",1.27,0.0,0.0,0.22,1.49,0.49,0.0,0.0,0.08,0.57
 "PGIM/O/O/FOO/21/09/0024","PGIM India Global Select Real Estate Securities Fund of Fund",1.37,0.0,0.01,0.24,1.62,0.68,0.0,0.01,0.12,0.81
 "PGIM/O/E/SEC/24/07/0029","PGIM India Healthcare Fund",2.1,0.05,0.0,0.48,2.63,0.67,0.05,0.0,0.23,0.95
-"PGIM/O/E/LMF/23/07/0026","PGIM India Large and Midcap Fund",1.99,0.04,0.0,0.44,2.47,0.6,0.04,0.0,0.19,0.83
+"PGIM/O/E/LMF/23/07/0026","PGIM India Large and Midcap Fund",1.99,0.04,0.0,0.45,2.48,0.6,0.04,0.0,0.19,0.83
 "PGIM/O/E/LCF/02/12/0003","PGIM India Large Cap Fund",2.08,0.04,0.0,0.45,2.57,0.79,0.04,0.0,0.22,1.05
 "PGIM/O/D/LIF/02/12/0001","PGIM India Liquid Fund",0.19,0.0,0.0,0.03,0.22,0.1,0.0,0.0,0.01,0.11
 "PGIM/O/E/MIF/13/08/0014","PGIM India Midcap Fund",1.48,0.08,0.0,0.41,1.97,0.51,0.08,0.0,0.24,0.83
 "PGIM/O/D/MMF/19/12/0021","PGIM India Money Market Fund",0.33,0.0,0.0,0.06,0.39,0.15,0.0,0.0,0.02,0.17
-"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",1.99,0.06,0.01,0.52,2.58,0.51,0.06,0.01,0.25,0.83
+"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",2.0,0.06,0.01,0.52,2.59,0.52,0.06,0.01,0.25,0.84
 "PGIM/O/E/MCF/24/07/0028","PGIM India Multi Cap Fund",2.08,0.05,0.0,0.46,2.59,0.59,0.05,0.0,0.19,0.83
 "PGIM/O/D/ONF/19/02/0020","PGIM India Overnight Fund",0.14,0.0,0.03,0.03,0.2,0.12,0.0,0.03,0.03,0.18
 "PGIM/O/S/RET/23/09/0027","PGIM India Retirement Fund",2.1,0.04,0.0,0.44,2.58,0.86,0.04,0.0,0.22,1.12
@@ -1720,38 +1720,38 @@
 "QNTM/O/H/AHF/01/02/0005","Quant Aggressive Hybrid Fund",1.75,0.11,0.02,0.7,2.58,0.7,0.11,0.02,0.62,1.45
 "QNTM/O/H/ARB/25/02/0028","Quant Arbitrage Fund",0.83,0.09,0.05,1.16,2.13,0.3,0.09,0.05,1.11,1.55
 "QNTM/O/E/THE/23/03/0020","Quant Bfsi Fund",2.0,0.2,0.04,1.15,3.39,0.72,0.2,0.04,1.06,2.02
-"QNTM/O/E/THE/23/03/0019","Quant Business Cycle Fund",2.0,0.1,0.02,0.73,2.85,0.71,0.1,0.02,0.63,1.46
+"QNTM/O/E/THE/23/03/0019","Quant Business Cycle Fund",2.0,0.1,0.02,0.73,2.85,0.72,0.1,0.02,0.63,1.47
 "QNTM/O/E/THE/23/11/0025","Quant Commodities Fund",2.1,0.11,0.03,0.83,3.07,0.9,0.11,0.03,0.74,1.78
 "QNTM/O/E/THE/23/11/0026","Quant Consumption Fund",2.1,0.13,0.03,0.85,3.11,0.87,0.13,0.03,0.77,1.8
 "QNTM/O/E/FOD/26/09/0037","Quant Diversified Equity All Cap Active FoF",1.29,0.0,0.0,0.23,1.52,0.42,0.0,0.0,0.07,0.49
 "QNTM/O/E/DAA/23/02/0018","Quant Dynamic Asset Allocation Fund",2.0,0.1,0.02,0.7,2.82,0.77,0.1,0.02,0.61,1.5
-"QNTM/O/E/ELS/00/03/0002","Quant ELSS Tax Saver Fund",1.46,0.07,0.01,0.48,2.02,0.75,0.07,0.01,0.43,1.26
-"QNTM/O/H/ESF/25/06/0029","Quant Equity Savings Fund",2.0,0.19,0.04,1.22,3.45,0.49,0.19,0.04,1.09,1.81
+"QNTM/O/E/ELS/00/03/0002","Quant ELSS Tax Saver Fund",1.47,0.07,0.01,0.48,2.03,0.75,0.07,0.01,0.43,1.26
+"QNTM/O/H/ESF/25/06/0029","Quant Equity Savings Fund",2.0,0.19,0.04,1.22,3.45,0.48,0.19,0.04,1.09,1.8
 "QNTM/O/E/THE/20/09/0012","Quant ESG Integration Strategy Fund",2.1,0.12,0.03,0.86,3.11,0.84,0.12,0.03,0.78,1.77
 "QNTM/O/E/FCF/08/08/0011","Quant Flexi Cap Fund",1.54,0.06,0.02,0.52,2.14,0.62,0.06,0.02,0.45,1.15
 "QNTM/O/E/FOC/08/07/0010","Quant Focused Fund",2.01,0.15,0.03,0.95,3.14,0.81,0.15,0.03,0.86,1.85
 "QNTM/O/D/GIL/22/11/0017","Quant Gilt Fund",1.35,0.0,0.0,0.16,1.51,0.28,0.0,0.0,0.05,0.33
 "QNTM/O/E/THE/23/04/0021","Quant Healthcare Fund",2.1,0.12,0.03,0.82,3.07,0.77,0.12,0.03,0.73,1.65
 "QNTM/O/O/FOD/26/06/0031","Quant Income Plus Arbitrage Active FoF",0.54,0.0,0.0,0.13,0.67,0.23,0.0,0.0,0.07,0.3
-"QNTM/O/E/THE/07/07/0009","Quant Infrastructure Fund",1.69,0.04,0.01,0.44,2.18,0.72,0.04,0.01,0.36,1.13
-"QNTM/O/E/LMF/06/11/0008","Quant Large & Mid Cap Fund",1.65,0.07,0.02,0.56,2.3,0.66,0.07,0.02,0.48,1.23
+"QNTM/O/E/THE/07/07/0009","Quant Infrastructure Fund",1.7,0.04,0.01,0.44,2.19,0.73,0.04,0.01,0.37,1.15
+"QNTM/O/E/LMF/06/11/0008","Quant Large & Mid Cap Fund",1.66,0.07,0.02,0.56,2.31,0.66,0.07,0.02,0.48,1.23
 "QNTM/O/E/LCF/22/05/0015","Quant Large Cap Fund",1.63,0.15,0.03,0.89,2.7,0.48,0.15,0.03,0.79,1.45
 "QNTM/O/D/LIF/05/09/0007","Quant Liquid Fund",0.5,0.0,0.0,0.07,0.57,0.25,0.0,0.0,0.04,0.29
 "QNTM/O/E/THE/23/04/0022","Quant Manufacturing Fund",2.06,0.07,0.02,0.62,2.77,0.86,0.07,0.02,0.53,1.48
 "QNTM/O/E/MIF/01/02/0003","Quant Mid Cap Fund",1.54,0.06,0.01,0.46,2.07,0.71,0.06,0.01,0.4,1.18
 "QNTM/O/E/THE/23/09/0024","Quant Momentum Fund",1.89,0.12,0.03,0.84,2.88,0.92,0.12,0.03,0.77,1.84
 "QNTM/O/H/MAA/01/02/0006","Quant Multi Asset Allocation Fund",1.49,0.08,0.02,0.55,2.14,0.6,0.08,0.02,0.48,1.18
-"QNTM/O/E/MCF/01/02/0004","Quant Multi Cap Fund",1.54,0.04,0.01,0.41,2.0,0.67,0.04,0.01,0.34,1.06
+"QNTM/O/E/MCF/01/02/0004","Quant Multi Cap Fund",1.54,0.04,0.01,0.41,2.0,0.68,0.04,0.01,0.34,1.07
 "QNTM/O/O/EIN/26/09/0034","Quant Nifty 100 Index Fund",0.42,0.04,0.05,1.98,2.49,0.09,0.04,0.05,1.92,2.1
 "QNTM/O/O/EIN/26/09/0032","Quant Nifty 50 Index Fund",0.32,0.04,0.06,2.27,2.69,0.06,0.04,0.06,2.23,2.39
-"QNTM/O/O/EIN/26/09/0033","Quant Nifty Midcap 150 Index Fund",0.65,0.03,0.04,1.99,2.71,0.11,0.03,0.04,1.89,2.07
+"QNTM/O/O/EIN/26/09/0033","Quant Nifty Midcap 150 Index Fund",0.66,0.03,0.04,1.99,2.72,0.11,0.03,0.04,1.89,2.07
 "QNTM/O/O/EIN/26/09/0036","Quant Nifty Next 50 Index Fund",0.39,0.0,0.0,0.07,0.46,0.09,0.0,0.0,0.01,0.1
 "QNTM/O/D/ONF/22/11/0016","Quant Overnight Fund",0.22,0.0,0.0,0.04,0.26,0.16,0.0,0.0,0.03,0.19
 "QNTM/O/E/THE/23/11/0027","Quant PSU Fund",2.1,0.15,0.03,1.04,3.32,1.0,0.15,0.03,0.97,2.15
-"QNTM/O/E/THE/21/03/0013","Quant Quantamental Fund",1.82,0.13,0.03,0.83,2.81,0.7,0.13,0.03,0.74,1.6
+"QNTM/O/E/THE/21/03/0013","Quant Quantamental Fund",1.83,0.13,0.03,0.83,2.82,0.7,0.13,0.03,0.74,1.6
 "QNTM/O/O/OET/26/06/0030","Quant Silver ETF",0.0,0.0,0.0,0.0,0.0,0.51,0.0,0.0,0.09,0.6
 "QNTM/O/O/FOD/26/10/0035","Quant Silver ETF FoF",0.38,0.34,0.01,0.12,0.85,0.08,0.34,0.01,0.07,0.5
-"QNTM/O/E/SCF/96/09/0001","Quant Small Cap Fund",1.29,0.02,0.0,0.29,1.6,0.66,0.02,0.0,0.24,0.92
+"QNTM/O/E/SCF/96/09/0001","Quant Small Cap Fund",1.3,0.02,0.0,0.29,1.61,0.66,0.02,0.0,0.24,0.92
 "QNTM/O/E/THE/23/03/0023","Quant Teck Fund",2.1,0.22,0.04,1.27,3.63,0.85,0.22,0.04,1.18,2.29
 "QNTM/O/E/VAF/21/10/0014","Quant Value Fund",1.79,0.05,0.02,0.47,2.33,0.53,0.05,0.02,0.37,0.97
 "QTMM/O/E/FOD/09/05/0006","Quantum Diversified Equity All Cap Active FoF",1.19,0.0,0.0,0.22,1.41,0.34,0.0,0.0,0.07,0.41
@@ -1786,7 +1786,7 @@
 "SBIM/O/D/GTN/01/01/0016","SBI 10 Year Constant Maturity Gilt Fund",0.54,0.0,0.0,0.09,0.63,0.27,0.0,0.0,0.05,0.32
 "SBIM/O/H/AHF/97/12/0002","SBI Aggressive Hybrid Fund",1.11,0.02,0.0,0.25,1.38,0.57,0.02,0.0,0.16,0.75
 "SBIM/O/H/ARB/06/03/0028","SBI Arbitrage Fund",0.77,0.12,0.05,1.05,1.99,0.34,0.12,0.05,0.98,1.49
-"SBIM/O/E/THE/24/01/0178","SBI Automotive Opportunities Fund",1.56,0.04,0.0,0.37,1.97,0.69,0.04,0.0,0.23,0.96
+"SBIM/O/E/THE/24/01/0178","SBI Automotive Opportunities Fund",1.55,0.04,0.0,0.37,1.96,0.68,0.04,0.0,0.23,0.95
 "SBIM/O/H/DAA/21/07/0133","SBI Balanced Advantage Fund",1.28,0.02,0.01,0.35,1.66,0.63,0.02,0.01,0.23,0.89
 "SBIM/O/H/BHF/26/07/0207","SBI Balanced Hybrid Fund",1.5,0.08,0.01,0.52,2.11,0.65,0.08,0.01,0.38,1.12
 "SBIM/O/E/SEC/14/09/0039","SBI Banking & Financial Services Fund",1.48,0.09,0.01,0.58,2.16,0.65,0.09,0.01,0.44,1.19
@@ -1899,7 +1899,7 @@
 "SBIM/O/O/OET/24/05/0179","SBI Silver ETF",0.35,0.0,0.0,0.06,0.41,0.0,0.0,0.0,0.0,0.0
 "SBIM/O/O/FOD/24/05/0180","SBI Silver ETF Fund of Fund",0.55,0.0,0.0,0.1,0.65,0.27,0.0,0.0,0.05,0.32
 "SBIM/O/E/SCF/09/08/0033","SBI Small Cap Fund",1.28,0.02,0.0,0.28,1.58,0.61,0.02,0.0,0.17,0.8
-"SBIM/O/E/SEC/99/04/0007","SBI Technology Opportunities Fund",1.62,0.02,0.0,0.33,1.97,0.79,0.02,0.0,0.19,1.0
+"SBIM/O/E/SEC/99/04/0007","SBI Technology Opportunities Fund",1.62,0.02,0.0,0.33,1.97,0.8,0.02,0.0,0.19,1.01
 "SBIM/O/D/USD/99/05/0012","SBI Ultra Short Term Fund",0.5,0.0,0.0,0.09,0.59,0.31,0.0,0.0,0.05,0.36
 "SBIM/O/D/LOW/07/08/0030","SBI Ultra Short to Short Term Fund",0.79,0.0,0.0,0.12,0.91,0.37,0.0,0.0,0.06,0.43
 "SBIM/O/O/FOO/20/04/0115","SBI US Specific Equity Active FoF",1.4,0.0,0.0,0.24,1.64,0.86,0.0,0.0,0.15,1.01
@@ -2061,7 +2061,7 @@
 "UNFI/O/E/FCF/25/03/0002","Unifi Flexi Cap Fund",2.1,0.06,0.0,0.54,2.7,1.0,0.06,0.0,0.36,1.42
 "UNFI/O/D/LIF/25/04/0003","Unifi Liquid Fund",0.13,0.0,0.0,0.02,0.15,0.08,0.0,0.0,0.01,0.09
 "UNIN/O/E/THE/24/08/0027","Union Active Momentum Fund",2.07,0.45,0.03,1.46,4.01,0.87,0.45,0.03,1.24,2.59
-"UNIN/O/H/AHF/20/03/0017","Union Aggressive Hybrid Fund",2.02,0.09,0.01,0.59,2.71,0.92,0.09,0.01,0.39,1.41
+"UNIN/O/H/AHF/20/03/0017","Union Aggressive Hybrid Fund",2.03,0.09,0.01,0.59,2.72,0.92,0.09,0.01,0.39,1.41
 "UNIN/O/H/ARB/18/12/0011","Union Arbitrage Fund",0.87,0.13,0.05,1.29,2.34,0.33,0.13,0.05,1.2,1.71
 "UNIN/O/H/BAF/17/11/0007","Union Balanced Advantage Fund",1.86,0.07,0.01,0.55,2.49,0.94,0.07,0.01,0.38,1.4
 "UNIN/O/E/THE/24/01/0025","Union Business Cycle Fund",2.09,0.16,0.01,0.75,3.01,1.03,0.16,0.01,0.56,1.76
@@ -2070,7 +2070,7 @@
 "UNIN/O/D/CBF/18/04/0008","Union Corporate Bond Fund",0.61,0.01,0.0,0.11,0.73,0.34,0.01,0.0,0.06,0.41
 "UNIN/O/O/FOD/25/04/0033","Union Diversified Equity All Cap Active FoF",1.21,0.0,0.0,0.22,1.43,0.56,0.0,0.0,0.1,0.66
 "UNIN/O/D/DBF/12/01/0004","Union Dynamic Term Fund",1.31,0.0,0.0,0.23,1.54,1.11,0.0,0.0,0.2,1.31
-"UNIN/O/E/ELS/11/08/0003","Union ELSS Tax Saver Fund (Formerly Union Tax Saver (ELSS) Fund",1.97,0.08,0.0,0.53,2.58,1.18,0.08,0.0,0.39,1.65
+"UNIN/O/E/ELS/11/08/0003","Union ELSS Tax Saver Fund (Formerly Union Tax Saver (ELSS) Fund",1.97,0.08,0.0,0.54,2.59,1.18,0.08,0.0,0.39,1.65
 "UNIN/O/H/ESF/18/05/0010","Union Equity Savings Fund",1.66,0.13,0.02,0.76,2.57,1.27,0.13,0.02,0.69,2.11
 "UNIN/O/E/FCF/11/04/0001","Union Flexi Cap Fund",1.7,0.13,0.01,0.61,2.45,0.82,0.13,0.01,0.45,1.41
 "UNIN/O/E/FOC/19/06/0013","Union Focused Fund",2.1,0.02,0.0,0.43,2.55,1.21,0.02,0.0,0.27,1.5
@@ -2079,17 +2079,17 @@
 "UNIN/O/O/FOD/24/12/0029","Union Gold ETF Fund of Fund",0.48,0.0,0.0,0.09,0.57,0.27,0.0,0.0,0.05,0.32
 "UNIN/O/O/FOD/25/04/0031","Union Income Plus Arbitrage Active FoF",0.49,0.0,0.0,0.09,0.58,0.29,0.0,0.0,0.05,0.34
 "UNIN/O/E/THE/23/02/0023","Union Innovation & Opportunities Fund",1.82,0.04,0.0,0.43,2.29,0.67,0.04,0.0,0.22,0.93
-"UNIN/O/E/LMF/19/09/0014","Union Large & Midcap Fund",1.9,0.08,0.01,0.54,2.53,0.88,0.08,0.01,0.35,1.32
+"UNIN/O/E/LMF/19/09/0014","Union Large & Midcap Fund",1.91,0.08,0.01,0.54,2.54,0.88,0.08,0.01,0.35,1.32
 "UNIN/O/E/LCF/17/04/0006","Union Largecap Fund",2.1,0.03,0.0,0.45,2.58,1.34,0.03,0.0,0.32,1.69
 "UNIN/O/D/LIF/11/06/0002","Union Liquid Fund",0.15,0.0,0.0,0.02,0.17,0.06,0.0,0.0,0.01,0.07
 "UNIN/O/E/MIF/19/12/0016","Union Midcap Fund",1.76,0.08,0.0,0.5,2.34,0.68,0.08,0.0,0.31,1.07
 "UNIN/O/D/MMF/21/06/0018","Union Money Market Fund",0.24,0.01,0.0,0.04,0.29,0.14,0.01,0.0,0.02,0.17
-"UNIN/O/H /MAA/24/07/0026","Union Multi Asset Allocation Fund",1.86,0.06,0.01,0.48,2.41,0.9,0.06,0.01,0.3,1.27
+"UNIN/O/H /MAA/24/07/0026","Union Multi Asset Allocation Fund",1.86,0.06,0.01,0.48,2.41,0.91,0.06,0.01,0.31,1.29
 "UNIN/O/E/MCF/22/07/0021","Union Multicap Fund",1.79,0.11,0.01,0.57,2.48,0.8,0.11,0.01,0.39,1.31
 "UNIN/O/D/ONF/19/02/0012","Union Overnight Fund",0.15,0.0,0.06,0.03,0.24,0.06,0.0,0.06,0.02,0.14
 "UNIN/O/S/RET/22/05/0020","Union Retirement Fund",2.1,0.06,0.0,0.51,2.67,0.92,0.06,0.0,0.29,1.27
 "UNIN/O/D/SDF/24/12/0028","Union Short Term Fund",0.66,0.01,0.01,0.12,0.8,0.33,0.01,0.01,0.06,0.41
-"UNIN/O/E/SCF/14/03/0005","Union Small Cap Fund",1.67,0.05,0.0,0.43,2.15,0.7,0.05,0.0,0.25,1.0
+"UNIN/O/E/SCF/14/03/0005","Union Small Cap Fund",1.68,0.05,0.0,0.43,2.16,0.7,0.05,0.0,0.25,1.0
 "UNIN/O/D/LOW/25/05/0032","Union Ultra Short to Short Term Fund",0.72,0.02,0.0,0.13,0.87,0.21,0.02,0.0,0.04,0.27
 "UNIN/O/E/VAF/18/05/0009","Union Value Fund",2.1,0.07,0.0,0.54,2.71,0.98,0.07,0.0,0.34,1.39
 "UTIM/O/H/ARB/06/01/0026","UTI - Arbitrage Fund",0.73,0.12,0.04,0.94,1.83,0.21,0.12,0.04,0.85,1.22
