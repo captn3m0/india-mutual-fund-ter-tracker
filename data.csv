@@ -551,7 +551,7 @@
 "DSPM/O/E/VAF/19/11/0042","DSP Value Fund",1.69,0.07,0.01,0.54,2.31,0.91,0.07,0.01,0.4,1.39
 "DSPM/O/O/FOO/07/07/0018","DSP World Gold Mining Overseas Equity Omni FoF",2.1,0.0,0.0,0.21,2.31,1.63,0.0,0.0,0.13,1.76
 "DSPM/O/O/FOO/09/06/0021","DSP World Mining Overseas Equity Omni FoF",2.09,0.0,0.0,0.19,2.28,1.61,0.0,0.0,0.1,1.71
-"EDEL/O/H/AHF/09/04/0007","Edelweiss Aggressive Hybrid Fund",1.61,0.06,0.01,0.44,2.12,0.42,0.06,0.01,0.24,0.73
+"EDEL/O/H/AHF/09/04/0007","Edelweiss Aggressive Hybrid Fund",1.6,0.06,0.01,0.44,2.11,0.4,0.06,0.01,0.24,0.71
 "EDEL/O/H/ARB/14/05/0016","Edelweiss Arbitrage Fund",0.9,0.12,0.05,1.15,2.22,0.33,0.12,0.05,1.05,1.55
 "EDEL/O/O/FOO/11/01/0010","Edelweiss ASEAN Equity Off-shore Fund",1.18,0.0,0.0,0.2,1.38,0.67,0.0,0.0,0.12,0.79
 "EDEL/O/H/BAF/09/06/0009","Edelweiss Balanced Advantage Fund",1.46,0.04,0.01,0.39,1.9,0.5,0.04,0.01,0.23,0.78
@@ -559,6 +559,7 @@
 "EDEL/O/O/OET/24/11/0065","Edelweiss BSE Capital Markets & Insurance ETF",0.23,0.03,0.01,0.26,0.53,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/OIN/25/02/0069","Edelweiss BSE Internet Economy Index Fund",0.9,0.01,0.0,0.24,1.15,0.41,0.01,0.0,0.16,0.58
 "EDEL/O/O/EET/26/07/0083","Edelweiss BSE Largemid (60:40) Stable Dividend 50 ETF",0.14,0.02,0.01,0.51,0.68,0.0,0.0,0.0,0.0,0.0
+"EDEL/O/O/EET/26/11/0087","Edelweiss BSE Midcap 150 Momentum 30 ETF",0.3,0.0,0.0,0.05,0.35,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/EET/25/09/0074","Edelweiss BSE SENSEX ETF",0.07,0.0,0.0,0.04,0.11,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/OET/26/07/0082","Edelweiss BSE Top 10 Bank ETF",0.1,0.05,0.03,1.12,1.3,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/E/THE/24/01/0060","Edelweiss Business Cycle Fund",1.84,0.17,0.01,0.69,2.71,0.58,0.17,0.01,0.49,1.25
@@ -590,7 +591,7 @@
 "EDEL/O/O/FOO/20/09/0034","Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund",0.9,0.01,0.0,0.2,1.11,0.44,0.01,0.0,0.12,0.57
 "EDEL/O/E/MAA/23/05/0054","Edelweiss Multi Asset Allocation Fund",0.71,0.05,0.02,0.36,1.14,0.43,0.05,0.02,0.31,0.81
 "EDEL/O/O/FOD/25/07/0071","Edelweiss Multi Asset Omni Fund of Fund",1.3,0.0,0.0,0.21,1.51,0.07,0.0,0.0,0.02,0.09
-"EDEL/O/E/MCF/23/08/0055","Edelweiss Multi Cap Fund",1.65,0.05,0.0,0.38,2.08,0.44,0.05,0.0,0.17,0.66
+"EDEL/O/E/MCF/23/08/0055","Edelweiss Multi Cap Fund",1.64,0.05,0.0,0.38,2.07,0.44,0.05,0.0,0.17,0.66
 "EDEL/O/O/EIN/21/07/0037","Edelweiss Nifty 100 Quality 30 Index Fund",0.9,0.02,0.0,0.28,1.2,0.37,0.02,0.0,0.18,0.57
 "EDEL/O/O/DET/25/09/0073","Edelweiss Nifty 1D Rate Liquid ETF - Growth",0.18,0.0,0.01,0.03,0.22,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/EET/25/09/0075","Edelweiss Nifty 50 ETF",0.05,0.0,0.0,0.05,0.1,0.0,0.0,0.0,0.0,0.0
@@ -609,7 +610,7 @@
 "EDEL/O/O/EIN/26/07/0084","Edelweiss Nifty Reits & Realty Index Fund",0.9,0.03,0.02,0.78,1.73,0.3,0.03,0.02,0.67,1.02
 "EDEL/O/O/EIN/22/09/0047","Edelweiss Nifty Smallcap 250 Index Fund",0.73,0.01,0.0,0.26,1.0,0.21,0.01,0.0,0.17,0.39
 "EDEL/O/O/EET/24/09/0063","Edelweiss Nifty500 Multicap Momentum Quality 50 ETF",0.31,0.03,0.01,0.32,0.67,0.0,0.0,0.0,0.0,0.0
-"EDEL/O/O/EIN/24/09/0062","Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund",0.9,0.02,0.01,0.38,1.31,0.35,0.02,0.01,0.28,0.66
+"EDEL/O/O/EIN/24/09/0062","Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund",0.9,0.02,0.01,0.38,1.31,0.34,0.02,0.01,0.28,0.65
 "EDEL/O/D/ONF/19/03/0024","Edelweiss Overnight Fund",0.1,0.0,0.04,0.02,0.16,0.06,0.0,0.04,0.01,0.11
 "EDEL/O/E/OES/17/12/0021","Edelweiss Recently Listed IPO Fund",1.82,0.14,0.01,0.64,2.61,0.77,0.14,0.01,0.46,1.38
 "EDEL/O/O/OET/23/10/0057","Edelweiss Silver ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
@@ -1285,7 +1286,7 @@
 "LICM/O/S/CHI/01/09/0008","LIC MF Children's Fund",2.09,0.16,0.01,0.61,2.87,1.39,0.16,0.01,0.57,2.13
 "LICM/O/H/CHF/98/04/0005","LIC MF Conservative Hybrid Fund",1.82,0.04,0.0,0.35,2.21,1.31,0.04,0.0,0.3,1.65
 "LICM/O/E/THE/25/09/0031","LIC MF Consumption Fund",2.1,0.11,0.01,0.53,2.75,0.77,0.11,0.01,0.35,1.24
-"LICM/O/E/DYF/18/09/0021","LIC MF Dividend Yield Fund",2.03,0.07,0.0,0.42,2.52,0.71,0.07,0.0,0.26,1.04
+"LICM/O/E/DYF/18/09/0021","LIC MF Dividend Yield Fund",2.02,0.07,0.0,0.42,2.51,0.7,0.07,0.0,0.26,1.03
 "LICM/O/E/ELS/97/01/0004","LIC MF ELSS Tax Saver Fund",1.91,0.1,0.01,0.47,2.49,0.88,0.1,0.01,0.35,1.34
 "LICM/O/H/ESF/10/11/0005","LIC MF Equity Savings Fund",1.99,0.11,0.02,0.67,2.79,1.11,0.11,0.02,0.58,1.82
 "LICM/O/E/FCF/93/01/0002","LIC MF Flexi Cap Fund",1.88,0.19,0.01,0.71,2.79,0.92,0.19,0.01,0.57,1.69
@@ -1295,10 +1296,10 @@
 "LICM/O/O/GET/11/09/0007","LIC MF Gold Exchange Traded Fund",0.38,0.0,0.0,0.07,0.45,0.0,0.0,0.0,0.0,0.0
 "LICM/O/E/SEC/18/09/0022","LIC MF Healthcare Fund",2.1,0.1,0.01,0.54,2.75,0.97,0.1,0.01,0.37,1.45
 "LICM/O/E/THE/07/11/0014","LIC MF Infrastructure Fund",1.87,0.14,0.01,0.56,2.58,0.67,0.14,0.01,0.42,1.24
-"LICM/O/E/LMF/14/12/0016","LIC MF Large & Mid Cap Fund",1.67,0.21,0.01,0.65,2.54,0.55,0.21,0.01,0.55,1.32
+"LICM/O/E/LMF/14/12/0016","LIC MF Large & Mid Cap Fund",1.67,0.21,0.01,0.65,2.54,0.55,0.21,0.01,0.54,1.31
 "LICM/O/E/LCF/94/07/0003","LIC MF Large Cap Fund",1.83,0.11,0.01,0.51,2.46,0.85,0.11,0.01,0.38,1.35
 "LICM/O/D/LIF/02/02/0009","LIC MF Liquid Fund",0.17,0.0,0.0,0.03,0.2,0.11,0.0,0.0,0.02,0.13
-"LICM/O/E/THE/24/09/0029","LIC MF Manufacturing Fund",2.04,0.18,0.01,0.63,2.86,0.79,0.18,0.01,0.51,1.49
+"LICM/O/E/THE/24/09/0029","LIC MF Manufacturing Fund",2.03,0.18,0.01,0.63,2.85,0.78,0.18,0.01,0.51,1.48
 "LICM/O/D/MLD/99/02/0006","LIC MF Medium to Long Term Fund",0.53,0.01,0.0,0.08,0.62,0.18,0.01,0.0,0.03,0.22
 "LICM/O/E/MIF/16/12/0016","LIC MF Mid Cap Fund",2.1,0.21,0.01,0.75,3.07,1.15,0.21,0.01,0.61,1.98
 "LICM/O/D/MMF/22/06/0026","LIC MF Money Market Fund",0.33,0.0,0.0,0.05,0.38,0.14,0.0,0.0,0.02,0.16
