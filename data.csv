@@ -443,10 +443,10 @@
 "CANA/O/D/USD/03/03/0007","Canara Robeco Ultra Short Term Fund",0.8,0.0,0.0,0.12,0.92,0.31,0.0,0.0,0.05,0.36
 "CANA/O/D/LOW/04/12/0009","Canara Robeco Ultra Short to Short Term Fund",0.39,0.0,0.0,0.06,0.45,0.18,0.0,0.0,0.03,0.21
 "CANA/O/E/VAF/21/02/0021","Canara Robeco Value Fund",1.86,0.03,0.0,0.34,2.23,0.66,0.03,0.0,0.17,0.86
-"CMND/O/H/ARB/26/01/0004","Capitalmind Arbitrage Fund",0.86,0.14,0.08,1.15,2.23,0.18,0.14,0.08,1.05,1.45
-"CMND/O/E /FCF/25/06/0001","Capitalmind Flexi Cap Fund",2.09,0.11,0.02,0.93,3.15,0.84,0.11,0.02,0.74,1.71
+"CMND/O/H/ARB/26/01/0004","Capitalmind Arbitrage Fund",0.86,0.15,0.08,1.22,2.31,0.18,0.15,0.08,1.12,1.53
+"CMND/O/E /FCF/25/06/0001","Capitalmind Flexi Cap Fund",2.09,0.11,0.02,0.92,3.14,0.84,0.11,0.02,0.72,1.69
 "CMND/O/D/LIF/25/11/0002","Capitalmind Liquid Fund",0.25,0.0,0.01,0.04,0.3,0.08,0.0,0.01,0.01,0.1
-"CMND/O/H/MAA/26/01/0003","Capitalmind Multi Asset Allocation Fund",1.8,0.09,0.02,0.71,2.62,0.5,0.09,0.02,0.51,1.12
+"CMND/O/H/MAA/26/01/0003","Capitalmind Multi Asset Allocation Fund",1.8,0.08,0.02,0.67,2.57,0.5,0.08,0.02,0.48,1.08
 "CARN/O/D/LIF/26/09/0001","Carnelian Liquid Fund",0.18,0.0,0.04,0.03,0.25,0.16,0.0,0.04,0.03,0.23
 "CARN/O/E/SCF/26/09/0002","Carnelian Small Cap Fund",1.87,0.38,0.06,2.22,4.53,0.73,0.38,0.06,2.02,3.19
 "CHMF/O/O /GET/25/10/0001","Choice Gold ETF",0.0,0.0,0.0,0.0,0.0,0.43,0.0,0.0,0.08,0.51
@@ -1682,34 +1682,34 @@
 "OLDB/O/H/ARB/25/10/0002","Old Bridge Arbitrage Fund",0.84,0.11,0.04,0.89,1.88,0.12,0.11,0.04,0.76,1.03
 "OLDB/O/E/FCF/25/11/0003","Old Bridge Flexi Cap Fund",2.07,0.13,0.01,0.71,2.92,0.97,0.13,0.01,0.52,1.63
 "OLDB/O/E/MCF/23/11/0001","Old Bridge Focused Fund",1.6,0.04,0.0,0.4,2.04,0.84,0.04,0.0,0.26,1.14
-"PPFA/O/H/ARB/23/09/0005","Parag Parikh Arbitrage Fund",0.53,0.11,0.1,0.73,1.47,0.19,0.11,0.1,0.67,1.07
-"PPFA/O/H/CHF/21/04/0004","Parag Parikh Conservative Hybrid Fund",0.54,0.01,0.0,0.11,0.66,0.24,0.01,0.0,0.06,0.31
+"PPFA/O/H/ARB/23/09/0005","Parag Parikh Arbitrage Fund",0.53,0.1,0.1,0.72,1.45,0.19,0.1,0.1,0.66,1.05
+"PPFA/O/H/CHF/21/04/0004","Parag Parikh Conservative Hybrid Fund",0.54,0.0,0.0,0.11,0.65,0.24,0.0,0.0,0.06,0.3
 "PPFA/O/H/DAA/24/01/0006","Parag Parikh Dynamic Asset Allocation Fund",0.53,0.02,0.01,0.18,0.74,0.23,0.02,0.01,0.13,0.39
-"PPFA/O/E/ELS/19/02/0003","Parag Parikh ELSS Tax Saver Fund",1.54,0.01,0.0,0.29,1.84,0.54,0.01,0.0,0.11,0.66
-"PPFA/O/E/FCF/13/04/0001","Parag Parikh Flexi Cap Fund",1.04,0.01,0.0,0.24,1.29,0.52,0.01,0.0,0.15,0.68
-"PPFA/O/E/LCF/25/11/0007","Parag Parikh Large Cap Fund",0.48,0.02,0.0,0.2,0.7,0.14,0.02,0.0,0.14,0.3
+"PPFA/O/E/ELS/19/02/0003","Parag Parikh ELSS Tax Saver Fund",1.54,0.01,0.0,0.3,1.85,0.54,0.01,0.0,0.12,0.67
+"PPFA/O/E/FCF/13/04/0001","Parag Parikh Flexi Cap Fund",1.04,0.01,0.0,0.23,1.28,0.52,0.01,0.0,0.14,0.67
+"PPFA/O/E/LCF/25/11/0007","Parag Parikh Large Cap Fund",0.48,0.02,0.0,0.19,0.69,0.14,0.02,0.0,0.13,0.29
 "PPFA/O/D/LIF/18/04/0002","Parag Parikh Liquid Fund",0.17,0.0,0.01,0.03,0.21,0.09,0.0,0.01,0.01,0.11
-"PGIM/O/H/AHF/04/01/0006","PGIM India Aggressive Hybrid Equity Fund",2.09,0.03,0.0,0.44,2.56,0.86,0.03,0.0,0.22,1.11
-"PGIM/O/H/ARB/14/06/0016","PGIM India Arbitrage Fund",0.89,0.12,0.04,0.96,2.01,0.31,0.12,0.04,0.85,1.32
-"PGIM/O/H/BAF/20/09/0022","PGIM India Balanced Advantage Fund",2.05,0.05,0.0,0.46,2.56,0.69,0.05,0.0,0.22,0.96
+"PGIM/O/H/AHF/04/01/0006","PGIM India Aggressive Hybrid Equity Fund",2.09,0.03,0.0,0.43,2.55,0.86,0.03,0.0,0.21,1.1
+"PGIM/O/H/ARB/14/06/0016","PGIM India Arbitrage Fund",0.89,0.14,0.04,0.99,2.06,0.31,0.14,0.04,0.88,1.37
+"PGIM/O/H/BAF/20/09/0022","PGIM India Balanced Advantage Fund",2.05,0.05,0.0,0.47,2.57,0.69,0.05,0.0,0.23,0.97
 "PGIM/O/D/CBF/02/12/0002","PGIM India Corporate Bond Fund",0.88,0.0,0.01,0.16,1.05,0.31,0.0,0.01,0.05,0.37
 "PGIM/O/O/DIN/23/01/0025","PGIM India CRISIL IBX Gilt Index - APR 2028 Fund",0.61,0.0,0.0,0.11,0.72,0.46,0.0,0.0,0.08,0.54
 "PGIM/O/D/DBF/11/10/0012","PGIM India Dynamic Term Fund",1.45,0.0,0.02,0.26,1.73,0.42,0.0,0.02,0.07,0.51
-"PGIM/O/E/ELS/15/05/0017","PGIM India ELSS Tax Saver Fund",2.04,0.06,0.0,0.47,2.57,0.77,0.06,0.0,0.24,1.07
+"PGIM/O/E/ELS/15/05/0017","PGIM India ELSS Tax Saver Fund",2.04,0.05,0.0,0.46,2.55,0.77,0.05,0.0,0.23,1.05
 "PGIM/O/O/FOO/07/07/0009","PGIM India Emerging Markets Equity Fund of Fund",1.35,0.0,0.0,0.24,1.59,0.48,0.0,0.0,0.08,0.56
-"PGIM/O/H/ESF/04/01/0007","PGIM India Equity Savings Fund",1.1,0.08,0.02,0.54,1.74,0.56,0.08,0.02,0.45,1.11
-"PGIM/O/E/FCF/13/12/0015","PGIM India Flexi Cap Fund",1.56,0.08,0.0,0.44,2.08,0.5,0.08,0.0,0.25,0.83
+"PGIM/O/H/ESF/04/01/0007","PGIM India Equity Savings Fund",1.1,0.09,0.02,0.55,1.76,0.56,0.09,0.02,0.46,1.13
+"PGIM/O/E/FCF/13/12/0015","PGIM India Flexi Cap Fund",1.56,0.07,0.0,0.42,2.05,0.5,0.07,0.0,0.23,0.8
 "PGIM/O/D/GIL/08/09/0010","PGIM India Gilt Fund",1.25,0.0,0.02,0.22,1.49,0.45,0.0,0.02,0.08,0.55
 "PGIM/O/O/FOO/10/02/0011","PGIM India Global Equity Opportunities Fund of Fund",1.27,0.0,0.0,0.22,1.49,0.49,0.0,0.0,0.08,0.57
 "PGIM/O/O/FOO/21/09/0024","PGIM India Global Select Real Estate Securities Fund of Fund",1.37,0.0,0.01,0.24,1.62,0.68,0.0,0.01,0.12,0.81
 "PGIM/O/E/SEC/24/07/0029","PGIM India Healthcare Fund",2.1,0.05,0.0,0.48,2.63,0.67,0.05,0.0,0.23,0.95
-"PGIM/O/E/LMF/23/07/0026","PGIM India Large and Midcap Fund",1.99,0.04,0.0,0.44,2.47,0.6,0.04,0.0,0.19,0.83
+"PGIM/O/E/LMF/23/07/0026","PGIM India Large and Midcap Fund",1.99,0.04,0.0,0.43,2.46,0.6,0.04,0.0,0.18,0.82
 "PGIM/O/E/LCF/02/12/0003","PGIM India Large Cap Fund",2.08,0.04,0.0,0.45,2.57,0.79,0.04,0.0,0.22,1.05
 "PGIM/O/D/LIF/02/12/0001","PGIM India Liquid Fund",0.19,0.0,0.0,0.03,0.22,0.1,0.0,0.0,0.01,0.11
-"PGIM/O/E/MIF/13/08/0014","PGIM India Midcap Fund",1.48,0.08,0.0,0.41,1.97,0.51,0.08,0.0,0.24,0.83
+"PGIM/O/E/MIF/13/08/0014","PGIM India Midcap Fund",1.48,0.07,0.0,0.41,1.96,0.51,0.07,0.0,0.24,0.82
 "PGIM/O/D/MMF/19/12/0021","PGIM India Money Market Fund",0.33,0.0,0.0,0.06,0.39,0.15,0.0,0.0,0.02,0.17
-"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",2.0,0.06,0.01,0.52,2.59,0.52,0.06,0.01,0.25,0.84
-"PGIM/O/E/MCF/24/07/0028","PGIM India Multi Cap Fund",2.08,0.05,0.0,0.46,2.59,0.59,0.05,0.0,0.19,0.83
+"PGIM/O/H/MAA/25/08/0030","PGIM India Multi Asset Allocation Fund",2.0,0.05,0.01,0.51,2.57,0.52,0.05,0.01,0.24,0.82
+"PGIM/O/E/MCF/24/07/0028","PGIM India Multi Cap Fund",2.08,0.04,0.0,0.46,2.58,0.59,0.04,0.0,0.19,0.82
 "PGIM/O/D/ONF/19/02/0020","PGIM India Overnight Fund",0.14,0.0,0.03,0.03,0.2,0.12,0.0,0.03,0.03,0.18
 "PGIM/O/S/RET/23/09/0027","PGIM India Retirement Fund",2.1,0.04,0.0,0.44,2.58,0.86,0.04,0.0,0.22,1.12
 "PGIM/O/E/SCF/21/06/0023","PGIM India Small Cap Fund",1.78,0.08,0.01,0.48,2.35,0.57,0.08,0.01,0.26,0.92
@@ -1755,14 +1755,14 @@
 "QTMM/O/D/DBF/15/03/0009","Quantum Dynamic Term Fund",0.84,0.0,0.02,0.12,0.98,0.41,0.0,0.02,0.07,0.5
 "QTMM/O/E/ELS/08/11/0005","Quantum ELSS Tax Saver Fund",1.78,0.03,0.0,0.3,2.11,0.76,0.03,0.0,0.18,0.97
 "QTMM/O/E/OES/19/03/0010","Quantum ESG Best In Class Strategy Fund",1.85,0.04,0.0,0.25,2.14,0.89,0.04,0.0,0.23,1.16
-"QTMM/O/E/THE/24/10/0014","Quantum Ethical Fund",1.85,0.05,0.0,0.35,2.25,0.93,0.05,0.0,0.25,1.23
-"QTMM/O/E/FCF/26/06/0015","Quantum Flexi Cap Fund",2.0,0.28,0.02,0.91,3.21,0.47,0.28,0.02,0.66,1.43
+"QTMM/O/E/THE/24/10/0014","Quantum Ethical Fund",1.85,0.04,0.0,0.35,2.24,0.93,0.04,0.0,0.25,1.22
+"QTMM/O/E/FCF/26/06/0015","Quantum Flexi Cap Fund",2.0,0.2,0.02,0.76,2.98,0.47,0.2,0.02,0.51,1.2
 "QTMM/O/D/GET/07/12/0003","Quantum Gold ETF",0.0,0.0,0.0,0.0,0.0,0.58,0.0,0.0,0.1,0.68
 "QTMM/O/E/FOD/11/03/0007","Quantum Gold ETF FoF",0.1,0.01,0.0,0.02,0.13,0.03,0.01,0.0,0.02,0.06
 "QTMM/O/O/LIF/06/03/0002","Quantum Liquid Fund",0.22,0.0,0.0,0.03,0.25,0.13,0.0,0.0,0.02,0.15
 "QTMM/O/E/FOD/12/05/0008","Quantum Multi Asset Active FoF",0.4,0.01,0.0,0.06,0.47,0.08,0.01,0.0,0.03,0.12
-"QTMM/O/H/MAA/23/09/0013","Quantum Multi Asset Allocation Fund",1.68,0.01,0.0,0.19,1.88,0.45,0.01,0.0,0.11,0.57
-"QTMM/O/E/EET/07/12/0004","Quantum Nifty 50 ETF",0.0,0.0,0.0,0.0,0.0,0.05,0.01,0.0,0.02,0.08
+"QTMM/O/H/MAA/23/09/0013","Quantum Multi Asset Allocation Fund",1.68,0.02,0.0,0.2,1.9,0.45,0.02,0.0,0.12,0.59
+"QTMM/O/E/EET/07/12/0004","Quantum Nifty 50 ETF",0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,0.02,0.07
 "QTMM/O/O/FOD/22/02/0011","Quantum Nifty 50 ETF FoF",0.1,0.01,0.0,0.02,0.13,0.02,0.01,0.0,0.0,0.03
 "QTMM/O/E/SCF/23/09/0012","Quantum Small Cap Fund",1.84,0.05,0.01,0.33,2.23,0.75,0.05,0.01,0.23,1.04
 "QTMM/O/E/OES/06/02/0001","Quantum Value Fund",1.79,0.03,0.0,0.3,2.12,0.99,0.03,0.0,0.23,1.25
@@ -2173,29 +2173,29 @@
 "UTIM/O/D/USD/03/08/0018","UTI Ultra Short Term Fund",0.9,0.01,0.0,0.12,1.03,0.29,0.01,0.0,0.05,0.35
 "UTIM/O/D/LOW/99/07/0010","UTI Ultra Short to Short Term Fund",0.55,0.01,0.0,0.09,0.65,0.31,0.01,0.0,0.05,0.37
 "UTIM/O/E/VAF/05/06/0025","UTI Value Fund",1.51,0.03,0.0,0.31,1.85,1.03,0.03,0.0,0.25,1.31
-"WHIT/O/H/AHF/26/05/0023","WhiteOak Capital Aggressive Hybrid Fund",1.99,0.09,0.01,0.65,2.74,0.5,0.09,0.01,0.38,0.98
-"WHIT/O/H/ARB/24/05/0017","WhiteOak Capital Arbitrage Fund",1.04,0.17,0.07,1.7,2.98,0.37,0.17,0.07,1.58,2.19
+"WHIT/O/H/AHF/26/05/0023","WhiteOak Capital Aggressive Hybrid Fund",1.99,0.08,0.01,0.61,2.69,0.5,0.08,0.01,0.34,0.93
+"WHIT/O/H/ARB/24/05/0017","WhiteOak Capital Arbitrage Fund",1.04,0.16,0.06,1.6,2.86,0.36,0.16,0.06,1.47,2.05
 "WHIT/O/H/BAF/22/10/0008","WhiteOak Capital Balanced Advantage Fund",1.72,0.04,0.01,0.47,2.24,0.53,0.04,0.01,0.26,0.84
 "WHIT/O/H/BHF/23/08/0012","WhiteOak Capital Balanced Hybrid Fund",1.85,0.02,0.0,0.39,2.26,0.54,0.02,0.0,0.15,0.71
-"WHIT/O/E/THE/23/10/0014","WhiteOak Capital Banking & Financial Services Fund",2.04,0.09,0.01,0.61,2.75,0.63,0.09,0.01,0.36,1.09
-"WHIT/O/E/THE/25/12/0022","WhiteOak Capital Consumption Opportunities Fund",2.1,0.07,0.01,0.57,2.75,0.62,0.07,0.01,0.3,1.0
-"WHIT/O/E/COF/26/09/0026","WhiteOak Capital Contra Fund",2.1,0.0,0.0,0.37,2.47,0.45,0.0,0.0,0.08,0.53
-"WHIT/O/E/SEC/24/09/0018","WhiteOak Capital Digital Bharat Fund",2.09,0.09,0.02,0.83,3.03,0.61,0.09,0.02,0.56,1.28
-"WHIT/O/O /FOD/26/07/0025","WhiteOak Capital Diversified Equity Small Cap Active FoF",1.05,0.0,0.0,0.24,1.29,0.17,0.0,0.0,0.08,0.25
-"WHIT/O/E/DYF/26/06/0024","WhiteOak Capital Dividend Yield Fund",1.5,0.08,0.03,0.97,2.58,0.41,0.08,0.03,0.77,1.29
-"WHIT/O/E/ELS/22/06/0006","WhiteOak Capital ELSS Tax Saver Fund",2.09,0.04,0.0,0.48,2.61,0.64,0.04,0.0,0.22,0.9
-"WHIT/O/H/ESF/25/01/0021","WhiteOak Capital Equity Savings Fund",2.0,0.09,0.03,0.86,2.98,0.78,0.09,0.03,0.64,1.54
-"WHIT/O/E/THE/24/09/0019","WhiteOak Capital ESG Best-In-Class Strategy Fund",2.1,0.04,0.01,0.5,2.65,0.7,0.04,0.01,0.25,1.0
-"WHIT/O/E/FCF/22/03/0004","WhiteOak Capital Flexi Cap Fund",1.49,0.06,0.01,0.5,2.06,0.47,0.06,0.01,0.31,0.85
+"WHIT/O/E/THE/23/10/0014","WhiteOak Capital Banking & Financial Services Fund",2.04,0.08,0.01,0.61,2.74,0.63,0.08,0.01,0.36,1.08
+"WHIT/O/E/THE/25/12/0022","WhiteOak Capital Consumption Opportunities Fund",2.1,0.06,0.01,0.56,2.73,0.62,0.06,0.01,0.3,0.99
+"WHIT/O/E/COF/26/09/0026","WhiteOak Capital Contra Fund",2.1,0.99,0.12,4.45,7.66,0.45,0.99,0.12,4.15,5.71
+"WHIT/O/E/SEC/24/09/0018","WhiteOak Capital Digital Bharat Fund",2.09,0.09,0.02,0.81,3.01,0.61,0.09,0.02,0.54,1.26
+"WHIT/O/O /FOD/26/07/0025","WhiteOak Capital Diversified Equity Small Cap Active FoF",1.05,0.0,0.0,0.22,1.27,0.17,0.0,0.0,0.06,0.23
+"WHIT/O/E/DYF/26/06/0024","WhiteOak Capital Dividend Yield Fund",1.5,0.07,0.02,0.82,2.41,0.41,0.07,0.02,0.62,1.12
+"WHIT/O/E/ELS/22/06/0006","WhiteOak Capital ELSS Tax Saver Fund",2.09,0.03,0.0,0.47,2.59,0.64,0.03,0.0,0.21,0.88
+"WHIT/O/H/ESF/25/01/0021","WhiteOak Capital Equity Savings Fund",2.0,0.09,0.03,0.85,2.97,0.78,0.09,0.03,0.63,1.53
+"WHIT/O/E/THE/24/09/0019","WhiteOak Capital ESG Best-In-Class Strategy Fund",2.1,0.04,0.01,0.5,2.65,0.7,0.04,0.01,0.24,0.99
+"WHIT/O/E/FCF/22/03/0004","WhiteOak Capital Flexi Cap Fund",1.49,0.05,0.01,0.5,2.05,0.47,0.05,0.01,0.31,0.84
 "WHIT/O/E/LMF/23/10/0013","WhiteOak Capital Large & Mid Cap Fund",1.69,0.06,0.01,0.57,2.33,0.48,0.06,0.01,0.35,0.9
-"WHIT/O/E/LCF/22/06/0007","WhiteOak Capital Large Cap Fund",1.82,0.06,0.01,0.56,2.45,0.52,0.06,0.01,0.33,0.92
+"WHIT/O/E/LCF/22/06/0007","WhiteOak Capital Large Cap Fund",1.82,0.05,0.01,0.56,2.44,0.52,0.05,0.01,0.32,0.9
 "WHIT/O/D/LIF/18/11/0001","WhiteOak Capital Liquid Fund",0.2,0.0,0.0,0.03,0.23,0.13,0.0,0.0,0.02,0.15
 "WHIT/O/E/MIF/22/05/0005","WhiteOak Capital Mid Cap Fund",1.51,0.08,0.02,0.62,2.23,0.45,0.08,0.02,0.43,0.98
 "WHIT/O/H/MAA/23/02/0010","WhiteOak Capital Multi Asset Allocation Fund",1.23,0.04,0.01,0.36,1.64,0.38,0.04,0.01,0.21,0.64
-"WHIT/O/E/MCF/23/08/0011","WhiteOak Capital Multi Cap Fund",1.6,0.06,0.01,0.53,2.2,0.5,0.06,0.01,0.34,0.91
-"WHIT/O/E/SEC/23/12/0015","WhiteOak Capital Pharma and Healthcare Fund",1.87,0.12,0.01,0.64,2.64,0.5,0.12,0.01,0.39,1.02
+"WHIT/O/E/MCF/23/08/0011","WhiteOak Capital Multi Cap Fund",1.6,0.06,0.01,0.53,2.2,0.5,0.06,0.01,0.33,0.9
+"WHIT/O/E/SEC/23/12/0015","WhiteOak Capital Pharma and Healthcare Fund",1.87,0.12,0.01,0.65,2.65,0.5,0.12,0.01,0.4,1.03
 "WHIT/O/E/THE/24/11/0020","WhiteOak Capital Quality Equity Fund",2.07,0.04,0.01,0.53,2.65,0.68,0.04,0.01,0.28,1.01
-"WHIT/O/E/THE/24/04/0016","WhiteOak Capital Special Opportunities Fund",1.72,0.22,0.02,0.9,2.86,0.52,0.22,0.02,0.69,1.45
+"WHIT/O/E/THE/24/04/0016","WhiteOak Capital Special Opportunities Fund",1.72,0.21,0.02,0.88,2.83,0.52,0.21,0.02,0.67,1.42
 "WHIT/O/D/USD/18/11/0002","WhiteOak Capital Ultra Short Term Fund",0.69,0.01,0.0,0.12,0.82,0.26,0.01,0.0,0.04,0.31
 "ZERO/O/H/ARB/26/06/0024","Zerodha Case Arbitrage Fund",0.0,0.0,0.0,0.0,0.0,0.17,0.15,0.06,1.52,1.9
 "ZERO/O/O/EIN/25/08/0015","Zerodha Case BSE SENSEX Index Fund",0.0,0.0,0.0,0.0,0.0,0.29,0.02,0.0,0.15,0.46
