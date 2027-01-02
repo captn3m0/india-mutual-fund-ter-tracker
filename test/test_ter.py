@@ -1,5 +1,5 @@
 from datetime import date, datetime
-from src import FINAL_HEADERS, parse_ter, read_ter_rows, canonical_name, generate_diff, write_csv, check_row_count
+from src import FINAL_HEADERS, parse_ter, read_ter_rows, canonical_name, generate_diff, write_csv, check_row_count, sort_rows
 from src.feed import parse_log
 import io
 import openpyxl
@@ -50,6 +50,10 @@ class TestTer:
         ])
         assert list(rows) == ["Tata Gilt Fund"]
         assert rows["Tata Gilt Fund"][-1] == 0.25
+
+    def test_sort_rows_missing_code(self):
+        rows = [["B1", "Same Fund"], [None, "Same Fund"], ["A1", "Another Fund"]]
+        assert [row[0] for row in sort_rows(rows)] == ["A1", None, "B1"]
 
     def test_missing_columns(self):
         book = openpyxl.Workbook()
