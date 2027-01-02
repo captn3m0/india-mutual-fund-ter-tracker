@@ -264,6 +264,13 @@ def check_row_count(old_file, data, max_drop=MAX_ROW_DROP):
         )
 
 
+def sort_rows(data):
+    # Rows are [code, name, ...] and code is None for schemes without
+    # an NSDL code, so sort it as "" instead of comparing None with
+    # str when two schemes share a name.
+    return sorted(data, key=lambda row: (row[1].lower(), row[0] or ""))
+
+
 def write_csv(filename, data, headers=FINAL_HEADERS):
     with open(filename, "w", newline="", encoding="utf-8") as csvfile:
         spamwriter = csv.writer(
