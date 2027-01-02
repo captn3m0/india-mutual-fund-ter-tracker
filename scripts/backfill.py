@@ -15,7 +15,7 @@ from datetime import date, datetime, time, timedelta, timezone
 
 import requests
 
-from src import FINAL_HEADERS, PLANS, fetch_ter_xlsx, generate_diff, parse_ter, read_ter_rows, write_csv
+from src import FINAL_HEADERS, PLANS, fetch_ter_xlsx, generate_diff, parse_ter, read_ter_rows, sort_rows, write_csv
 
 V1_FIELDS = [
     "Base TER (%)",
@@ -77,7 +77,7 @@ def snapshots(months, start, end):
     while day <= end:
         window = [m for m in (prev_month_start(day), month_start(day)) if (m >= V2_START) == (day >= V2_START)]
         rows = [r for m in window for r in months[m] if r[2].date() <= day]
-        data = sorted((row[1:] for row in parse_ter(rows).values()), key=lambda row: (row[1].lower(), row[0] or ""))
+        data = sort_rows(row[1:] for row in parse_ter(rows).values())
         yield day, data if day >= V2_START else [row[1:] for row in data]
         day += timedelta(days=1)
 
