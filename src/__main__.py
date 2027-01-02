@@ -1,5 +1,5 @@
 import requests
-from . import get_ters, write_csv, generate_diff, check_row_count
+from . import get_ters, write_csv, generate_diff, check_row_count, sort_rows
 import sys
 
 FILENAME = "data.csv"
@@ -9,7 +9,7 @@ session.headers["User-Agent"] = (
 )
 
 data = get_ters(session)
-data = sorted(data, key=lambda row: (row[1].lower(), row[0]))
+data = sort_rows(data)
 check_row_count(FILENAME, data)
 write_csv(FILENAME, data)
 # Pass a second argument for the old file version
