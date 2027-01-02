@@ -415,7 +415,7 @@
 "EDEL/O/D/DET/20/07/0030","Bharat Bond ETF- April 2031",0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,0.0,0.02
 "EDEL/O/O/FOD/19/12/0028","Bharat Bond FoF - April 2030",0.03,0.0,0.0,0.01,0.04,0.03,0.0,0.0,0.01,0.04
 "EDEL/O/O/FOD/20/07/0032","Bharat Bond FoF- April 2031",0.03,0.0,0.0,0.01,0.04,0.03,0.0,0.0,0.01,0.04
-"CANA/O/H/BHF/93/02/0002","Canara Robeco Aggressive Hybrid Fund",1.48,0.02,0.0,0.27,1.77,0.53,0.02,0.0,0.12,0.67
+"CANA/O/H/BHF/93/02/0002","Canara Robeco Aggressive Hybrid Fund",1.48,0.02,0.0,0.28,1.78,0.53,0.02,0.0,0.12,0.67
 "CANA/O/H/ARB/26/10/0029","Canara Robeco Arbitrage Fund",0.93,0.37,0.1,2.93,4.33,0.23,0.37,0.1,2.81,3.51
 "CANA/O/H/BAF/24/04/0026","Canara Robeco Balanced Advantage Fund",1.92,0.05,0.01,0.43,2.41,0.76,0.05,0.01,0.24,1.06
 "CANA/O/E/SEC/26/01/0028","Canara Robeco Banking and Financial Services Fund",2.06,0.07,0.0,0.5,2.63,0.7,0.07,0.0,0.27,1.04
@@ -425,24 +425,24 @@
 "CANA/O/D/CBF/13/11/0016","Canara Robeco Corporate Bond Fund",0.85,0.0,0.0,0.15,1.0,0.34,0.0,0.0,0.06,0.4
 "CANA/O/D/DBF/09/02/0012","Canara Robeco Dynamic Term Fund",1.44,0.01,0.01,0.25,1.71,0.61,0.01,0.01,0.11,0.74
 "CANA/O/E/ELS/93/03/0003","Canara Robeco ELSS - Tax Saver Fund",1.52,0.02,0.0,0.31,1.85,0.56,0.02,0.0,0.15,0.73
-"CANA/O/E/FCF/03/07/0008","Canara Robeco Flexi Cap Fund",1.46,0.04,0.0,0.3,1.8,0.49,0.04,0.0,0.15,0.68
+"CANA/O/E/FCF/03/07/0008","Canara Robeco Flexi Cap Fund",1.46,0.04,0.0,0.33,1.83,0.49,0.04,0.0,0.15,0.68
 "CANA/O/E/FOC/21/02/0020","Canara Robeco Focused Fund",1.67,0.06,0.0,0.4,2.13,0.51,0.06,0.0,0.21,0.78
 "CANA/O/D/GIL/99/10/0004","Canara Robeco Gilt Fund",1.05,0.0,0.0,0.19,1.24,0.37,0.0,0.0,0.06,0.43
-"CANA/O/E/THE/05/08/0011","Canara Robeco Infrastructure Fund",1.96,0.04,0.0,0.39,2.39,0.92,0.04,0.0,0.24,1.2
-"CANA/O/E/LMF/05/02/0010","Canara Robeco Large and Mid Cap Fund",1.37,0.05,0.0,0.34,1.76,0.54,0.05,0.0,0.2,0.79
-"CANA/O/E/LCF/10/03/0014","Canara Robeco Large Cap Fund",1.43,0.03,0.0,0.29,1.75,0.47,0.03,0.0,0.13,0.63
+"CANA/O/E/THE/05/08/0011","Canara Robeco Infrastructure Fund",1.96,0.04,0.0,0.41,2.41,0.92,0.04,0.0,0.24,1.2
+"CANA/O/E/LMF/05/02/0010","Canara Robeco Large and Mid Cap Fund",1.37,0.05,0.0,0.35,1.77,0.54,0.05,0.0,0.2,0.79
+"CANA/O/E/LCF/10/03/0014","Canara Robeco Large Cap Fund",1.43,0.03,0.0,0.3,1.76,0.47,0.03,0.0,0.13,0.63
 "CANA/O/D/LIF/02/01/0005","Canara Robeco Liquid Fund",0.14,0.0,0.0,0.02,0.16,0.07,0.0,0.0,0.01,0.08
-"CANA/O/E/THE/23/12/0025","Canara Robeco Manufacturing Fund",1.82,0.08,0.0,0.42,2.32,0.75,0.08,0.0,0.28,1.11
+"CANA/O/E/THE/23/12/0025","Canara Robeco Manufacturing Fund",1.82,0.08,0.0,0.44,2.34,0.75,0.08,0.0,0.28,1.11
 "CANA/O/D/MLD/02/05/0006","Canara Robeco Medium to Long Term Fund",1.59,0.0,0.0,0.25,1.84,0.61,0.0,0.0,0.11,0.72
-"CANA/O/E/MIF/21/12/0023","Canara Robeco Mid Cap Fund",1.59,0.08,0.0,0.42,2.09,0.53,0.08,0.0,0.26,0.87
-"CANA/O/H/MAA/25/02/0027","Canara Robeco Multi Asset Allocation Fund",1.79,0.07,0.01,0.43,2.3,0.64,0.07,0.01,0.26,0.98
-"CANA/O/E/MCF/23/02/0024","Canara Robeco Multi Cap Fund",1.57,0.05,0.0,0.35,1.97,0.44,0.05,0.0,0.18,0.67
+"CANA/O/E/MIF/21/12/0023","Canara Robeco Mid Cap Fund",1.59,0.08,0.0,0.43,2.1,0.53,0.08,0.0,0.26,0.87
+"CANA/O/H/MAA/25/02/0027","Canara Robeco Multi Asset Allocation Fund",1.79,0.07,0.01,0.44,2.31,0.64,0.07,0.01,0.26,0.98
+"CANA/O/E/MCF/23/02/0024","Canara Robeco Multi Cap Fund",1.57,0.05,0.0,0.37,1.99,0.44,0.05,0.0,0.18,0.67
 "CANA/O/D/ONF/19/06/0019","Canara Robeco Overnight Fund",0.09,0.0,0.0,0.01,0.1,0.07,0.0,0.0,0.01,0.08
 "CANA/O/D/SDF/10/10/0015","Canara Robeco Short Term Fund",0.85,0.0,0.0,0.14,0.99,0.33,0.0,0.0,0.06,0.39
-"CANA/O/E/SCF/18/12/0018","Canara Robeco Small Cap Fund",1.46,0.06,0.0,0.36,1.88,0.48,0.06,0.0,0.21,0.75
+"CANA/O/E/SCF/18/12/0018","Canara Robeco Small Cap Fund",1.46,0.06,0.0,0.38,1.9,0.48,0.06,0.0,0.21,0.75
 "CANA/O/D/USD/03/03/0007","Canara Robeco Ultra Short Term Fund",0.8,0.0,0.0,0.12,0.92,0.31,0.0,0.0,0.05,0.36
 "CANA/O/D/LOW/04/12/0009","Canara Robeco Ultra Short to Short Term Fund",0.39,0.0,0.0,0.06,0.45,0.18,0.0,0.0,0.03,0.21
-"CANA/O/E/VAF/21/02/0021","Canara Robeco Value Fund",1.86,0.03,0.0,0.34,2.23,0.66,0.03,0.0,0.17,0.86
+"CANA/O/E/VAF/21/02/0021","Canara Robeco Value Fund",1.86,0.03,0.0,0.37,2.26,0.66,0.03,0.0,0.17,0.86
 "CMND/O/H/ARB/26/01/0004","Capitalmind Arbitrage Fund",0.86,0.15,0.08,1.22,2.31,0.18,0.15,0.08,1.12,1.53
 "CMND/O/E /FCF/25/06/0001","Capitalmind Flexi Cap Fund",2.09,0.11,0.02,0.92,3.14,0.84,0.11,0.02,0.72,1.69
 "CMND/O/D/LIF/25/11/0002","Capitalmind Liquid Fund",0.25,0.0,0.01,0.04,0.3,0.08,0.0,0.01,0.01,0.1
@@ -852,10 +852,10 @@
 "HSBC/O/D/DIN/22/03/0029","HSBC CRISIL IBX 50:50 Gilt Plus SDL APR 2028 Index Fund",0.35,0.0,0.0,0.06,0.41,0.14,0.0,0.0,0.03,0.17
 "HSBC/O/D/DIN/23/01/0035","HSBC CRISIL IBX Gilt June 2027 Index Fund",0.3,0.0,0.0,0.05,0.35,0.13,0.0,0.0,0.02,0.15
 "LTMF/O/D/DBF/06/07/0011","HSBC Dynamic Term Fund",0.77,0.01,0.01,0.13,0.92,0.23,0.01,0.01,0.04,0.29
-"LTMF/O/E/ELS/05/09/0009","HSBC ELSS Tax Saver Fund",1.63,0.02,0.0,0.32,1.97,0.95,0.02,0.0,0.2,1.17
+"LTMF/O/E/ELS/05/09/0009","HSBC ELSS Tax Saver Fund",1.63,0.02,0.0,0.32,1.97,0.96,0.02,0.0,0.2,1.18
 "LTMF/O/H/ESF/11/03/0020","HSBC Equity Savings Fund",1.38,0.13,0.03,0.78,2.32,0.47,0.13,0.03,0.61,1.24
 "HSBC/O/E/SEC/24/12/0039","HSBC Financial Services Fund",1.93,0.03,0.0,0.41,2.37,0.72,0.03,0.0,0.2,0.95
-"HSBC/O/E/FCF/04/01/0005","HSBC Flexi Cap Fund",1.57,0.06,0.0,0.41,2.04,0.9,0.06,0.0,0.29,1.25
+"HSBC/O/E/FCF/04/01/0005","HSBC Flexi Cap Fund",1.57,0.06,0.0,0.41,2.04,0.91,0.06,0.0,0.29,1.26
 "HSBC/O/E/FOC/20/03/0025","HSBC Focused Fund",1.77,0.06,0.0,0.45,2.28,0.78,0.06,0.0,0.27,1.11
 "LTMF/O/D/GIL/00/03/0004","HSBC Gilt Fund",1.34,0.01,0.01,0.24,1.6,0.41,0.01,0.01,0.07,0.5
 "HSBC/O/O/FOO/07/08/0012","HSBC Global Emerging Markets Fund",1.22,0.0,0.0,0.22,1.44,0.71,0.0,0.0,0.12,0.83
@@ -868,7 +868,7 @@
 "HSBC/O/E/LCF/02/08/0003","HSBC Large Cap Fund",1.77,0.06,0.0,0.45,2.28,1.01,0.06,0.0,0.31,1.38
 "HSBC/O/D/LIF/02/08/0001","HSBC Liquid Fund",0.19,0.0,0.0,0.03,0.22,0.11,0.0,0.0,0.02,0.13
 "LTMF/O/D/MDF/15/01/0026","HSBC Medium Term Fund",0.94,0.01,0.0,0.17,1.12,0.32,0.01,0.0,0.05,0.38
-"HSBC/O/D/MLD/02/08/0002","HSBC Medium to Long Term Fund",1.09,0.02,0.01,0.19,1.31,0.46,0.02,0.01,0.08,0.57
+"HSBC/O/D/MLD/02/08/0002","HSBC Medium to Long Term Fund",1.09,0.02,0.01,0.19,1.31,0.47,0.02,0.01,0.08,0.58
 "LTMF/O/E/MIF/04/06/0006","HSBC Midcap Fund",1.42,0.12,0.01,0.55,2.1,0.5,0.12,0.01,0.39,1.02
 "LTMF/O/D/MMF/05/08/0008","HSBC Money Market Fund",0.29,0.01,0.0,0.05,0.35,0.12,0.01,0.0,0.02,0.15
 "HSBC/O/O/FOD/13/12/0017","HSBC Multi Asset Active FoF (Erstwhile HSBC Managed Solutions India - Moderate Fund)",1.19,0.0,0.0,0.21,1.4,0.46,0.0,0.0,0.08,0.54
@@ -881,7 +881,7 @@
 "LTMF/O/E/SCF/14/02/0023","HSBC Small Cap Fund",1.42,0.03,0.0,0.32,1.77,0.55,0.03,0.0,0.16,0.74
 "HSBC/O/D/USD/19/12/0024","HSBC Ultra Short Term Fund",0.31,0.01,0.0,0.05,0.37,0.14,0.01,0.0,0.02,0.17
 "LTMF/O/D/LOW/10/10/0019","HSBC Ultra Short to Short Term Fund",0.86,0.01,0.0,0.15,1.02,0.33,0.01,0.0,0.06,0.4
-"LTMF/O/E/VAF/09/09/0016","HSBC Value Fund",1.45,0.04,0.0,0.36,1.85,0.62,0.04,0.0,0.21,0.87
+"LTMF/O/E/VAF/09/09/0016","HSBC Value Fund",1.45,0.04,0.0,0.36,1.85,0.63,0.04,0.0,0.21,0.88
 "ICIC/O/D/GTN/14/06/0050","ICICI Prudential 10 Year Constant Maturity Gilt Fund",0.38,0.0,0.01,0.07,0.46,0.24,0.0,0.01,0.04,0.29
 "ICIC/O/E/THE/25/01/0196","ICICI Prudential Active Momentum Fund",1.76,0.17,0.02,0.86,2.81,0.83,0.17,0.02,0.75,1.77
 "ICIC/O/O/FOD/03/10/0022","ICICI Prudential Aggressive Hybrid Active FoF",1.31,0.0,0.0,0.21,1.52,0.36,0.0,0.0,0.07,0.43
@@ -2051,9 +2051,9 @@
 "TRUS/O/D/ONF/21/09/0004","TRUSTMF Overnight Fund",0.11,0.0,0.03,0.01,0.15,0.06,0.0,0.03,0.01,0.1
 "TRUS/O/D/SDF/20/07/0003","TRUSTMF Short Term Fund",0.62,0.02,0.01,0.08,0.73,0.2,0.02,0.01,0.04,0.27
 "TRUS/O/E/SCF/24/07/0011","TRUSTMF Small Cap Fund",1.61,0.29,0.01,0.89,2.8,0.38,0.29,0.01,0.67,1.35
-"UNFI/O/H/DAA/25/01/0001","Unifi Dynamic Asset Allocation Fund",1.29,0.06,0.02,0.63,2.0,0.79,0.06,0.02,0.54,1.41
-"UNFI/O/E/FCF/25/03/0002","Unifi Flexi Cap Fund",2.1,0.06,0.0,0.54,2.7,1.0,0.06,0.0,0.36,1.42
-"UNFI/O/D/LIF/25/04/0003","Unifi Liquid Fund",0.13,0.0,0.0,0.02,0.15,0.08,0.0,0.0,0.01,0.09
+"UNFI/O/H/DAA/25/01/0001","Unifi Dynamic Asset Allocation Fund",1.29,0.06,0.02,0.62,1.99,0.79,0.06,0.02,0.53,1.4
+"UNFI/O/E/FCF/25/03/0002","Unifi Flexi Cap Fund",2.1,0.06,0.0,0.53,2.69,1.0,0.06,0.0,0.35,1.41
+"UNFI/O/D/LIF/25/04/0003","Unifi Liquid Fund",0.13,0.0,0.01,0.02,0.16,0.08,0.0,0.01,0.01,0.1
 "UNIN/O/E/THE/24/08/0027","Union Active Momentum Fund",2.07,0.43,0.03,1.47,4.0,0.87,0.43,0.03,1.25,2.58
 "UNIN/O/H/AHF/20/03/0017","Union Aggressive Hybrid Fund",2.03,0.08,0.01,0.57,2.69,0.92,0.08,0.01,0.37,1.38
 "UNIN/O/H/ARB/18/12/0011","Union Arbitrage Fund",0.87,0.14,0.05,1.34,2.4,0.33,0.14,0.05,1.25,1.77
